@@ -1,8 +1,8 @@
 {
  "slug": "las-culturistas",
  "name": "Las Culturistas",
- "updated": "2026-11-28",
- "built": "2026-11-28",
+ "updated": "2026-12-02",
+ "built": "2026-12-02",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/935c500f-8bb0-436b-ba7f-ae2700391b49/podcast.rss",
  "website": "https://twitter.com/LasCulturistas",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/image.jpg?t=1794944259&size=Large",
@@ -19,7 +19,7 @@
    "phrase": "feel like",
    "count": 170,
    "episodes": 9,
-   "z": 14.51,
+   "z": 14.65,
    "moments": [
     {
      "episode": "9011616ba8aa",
@@ -37,7 +37,7 @@
    "phrase": "oh my god",
    "count": 101,
    "episodes": 9,
-   "z": 12.51,
+   "z": 12.41,
    "moments": [
     {
      "episode": "9011616ba8aa",
@@ -55,7 +55,7 @@
    "phrase": "you guys",
    "count": 127,
    "episodes": 9,
-   "z": 10.23,
+   "z": 11.02,
    "moments": [
     {
      "episode": "9011616ba8aa",
@@ -73,7 +73,7 @@
    "phrase": "time it's",
    "count": 36,
    "episodes": 8,
-   "z": 9.84,
+   "z": 9.85,
    "moments": [
     {
      "episode": "5f31195192f3",
@@ -91,7 +91,7 @@
    "phrase": "so funny",
    "count": 35,
    "episodes": 9,
-   "z": 8.96,
+   "z": 9.15,
    "moments": [
     {
      "episode": "9011616ba8aa",
@@ -109,7 +109,7 @@
    "phrase": "you heard",
    "count": 28,
    "episodes": 9,
-   "z": 7.88,
+   "z": 7.9,
    "moments": [
     {
      "episode": "9011616ba8aa",
@@ -124,28 +124,10 @@
    ]
   },
   {
-   "phrase": "i loved",
-   "count": 26,
-   "episodes": 7,
-   "z": 7.51,
-   "moments": [
-    {
-     "episode": "9011616ba8aa",
-     "at": 622,
-     "quote": "Well, I loved it so much. Yeah, yeah, yeah."
-    },
-    {
-     "episode": "750e15c2317c",
-     "at": 2156,
-     "quote": "I loved it. Mario Galaxy. Really good stuff."
-    }
-   ]
-  },
-  {
    "phrase": "one minute",
    "count": 21,
    "episodes": 9,
-   "z": 7.47,
+   "z": 7.26,
    "moments": [
     {
      "episode": "9011616ba8aa",
@@ -156,6 +138,24 @@
      "episode": "5f31195192f3",
      "at": 4555,
      "quote": "That's one minute."
+    }
+   ]
+  },
+  {
+   "phrase": "i loved",
+   "count": 26,
+   "episodes": 7,
+   "z": 7.21,
+   "moments": [
+    {
+     "episode": "9011616ba8aa",
+     "at": 622,
+     "quote": "Well, I loved it so much. Yeah, yeah, yeah."
+    },
+    {
+     "episode": "750e15c2317c",
+     "at": 2156,
+     "quote": "I loved it. Mario Galaxy. Really good stuff."
     }
    ]
   },
@@ -181,7 +181,7 @@
    "phrase": "my hands",
    "count": 19,
    "episodes": 9,
-   "z": 6.98,
+   "z": 7.1,
    "moments": [
     {
      "episode": "9011616ba8aa",
@@ -199,7 +199,7 @@
    "phrase": "i'm playing",
    "count": 17,
    "episodes": 8,
-   "z": 6.77,
+   "z": 6.75,
    "moments": [
     {
      "episode": "5f31195192f3",
@@ -214,20 +214,20 @@
    ]
   },
   {
-   "phrase": "we love",
-   "count": 29,
-   "episodes": 8,
-   "z": 6.76,
+   "phrase": "me right now",
+   "count": 16,
+   "episodes": 9,
+   "z": 6.57,
    "moments": [
     {
      "episode": "9011616ba8aa",
-     "at": 796,
-     "quote": "I've always had the thing with you. We love watching"
+     "at": 3730,
+     "quote": "Me right now?"
     },
     {
-     "episode": "750e15c2317c",
-     "at": 102,
-     "quote": "We love you."
+     "episode": "5f31195192f3",
+     "at": 11,
+     "quote": "watching me right now, I am holding in my hands"
     }
    ]
   }
@@ -239,52 +239,52 @@
   {
    "topic": "Movies, TV and entertainment",
    "per_10k": 39.6,
-   "vs_average": 1.64
+   "vs_average": 1.75
   },
   {
    "topic": "Family and relationships",
    "per_10k": 23.0,
-   "vs_average": 0.74
+   "vs_average": 0.76
   },
   {
    "topic": "Music",
    "per_10k": 20.4,
-   "vs_average": 2.43
+   "vs_average": 2.32
   },
   {
    "topic": "Religion and spirituality",
    "per_10k": 13.5,
-   "vs_average": 1.5
+   "vs_average": 1.36
   },
   {
    "topic": "Food and drink",
    "per_10k": 8.6,
-   "vs_average": 0.89
+   "vs_average": 0.88
   },
   {
    "topic": "Health and medicine",
    "per_10k": 8.2,
-   "vs_average": 0.86
+   "vs_average": 0.87
   },
   {
    "topic": "Politics and government",
    "per_10k": 7.4,
-   "vs_average": 0.57
+   "vs_average": 0.61
   },
   {
    "topic": "Business and money",
    "per_10k": 7.3,
-   "vs_average": 0.27
+   "vs_average": 0.28
   },
   {
    "topic": "Sports",
    "per_10k": 7.0,
-   "vs_average": 0.17
+   "vs_average": 0.18
   },
   {
    "topic": "Technology and AI",
    "per_10k": 4.6,
-   "vs_average": 0.34
+   "vs_average": 0.32
   },
   {
    "topic": "History",
@@ -294,17 +294,17 @@
   {
    "topic": "Climate and environment",
    "per_10k": 2.6,
-   "vs_average": 1.06
+   "vs_average": 0.96
   },
   {
    "topic": "Science",
    "per_10k": 1.8,
-   "vs_average": 0.58
+   "vs_average": 0.52
   },
   {
    "topic": "Crime and justice",
    "per_10k": 1.4,
-   "vs_average": 0.11
+   "vs_average": 0.12
   }
  ],
  "episodes": [

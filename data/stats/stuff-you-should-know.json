@@ -1,53 +1,53 @@
 {
  "slug": "stuff-you-should-know",
  "name": "Stuff You Should Know",
- "updated": "2026-11-28",
- "built": "2026-11-28",
+ "updated": "2026-12-02",
+ "built": "2026-12-02",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/44710ecc-10bb-48d1-93c7-ae270180c33e/podcast.rss",
  "website": "https://www.iheart.com/podcast/105-stuff-you-should-know-26940277/",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/image.jpg?t=1749759419&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-11-05",
- "latest_episode": "2026-11-26",
- "words_analyzed": 62876,
+ "first_episode": "2026-11-10",
+ "latest_episode": "2026-12-01",
+ "words_analyzed": 64149,
  "pace_wpm": 170.7,
- "minutes_median": 43.9,
+ "minutes_median": 44.9,
  "questions_per_100_sentences": 7.0,
- "variety": 0.4562,
+ "variety": 0.4521,
  "signature_phrases": [
   {
    "phrase": "yeah for sure",
    "count": 29,
    "episodes": 9,
-   "z": 11.13,
+   "z": 11.07,
    "moments": [
+    {
+     "episode": "2923b7fcc2f2",
+     "at": 275,
+     "quote": "Yeah, for sure. And Regen Ag is coming along and saying, yeah,"
+    },
     {
      "episode": "66c9a5a2e634",
      "at": 1429,
      "quote": "Yeah, for sure. So that was a big hit in"
-    },
-    {
-     "episode": "6ed3e6be28c3",
-     "at": 205,
-     "quote": "Yeah, for sure. I mean, everything from keratin, which apparently"
     }
    ]
   },
   {
    "phrase": "i guess",
-   "count": 66,
+   "count": 71,
    "episodes": 9,
-   "z": 9.42,
+   "z": 10.04,
    "moments": [
+    {
+     "episode": "2923b7fcc2f2",
+     "at": 625,
+     "quote": "a result. And so we've lost, I guess, according to"
+    },
     {
      "episode": "66c9a5a2e634",
      "at": 200,
      "quote": "are just heavy hitters, I guess, if you were in"
-    },
-    {
-     "episode": "1094f72614d7",
-     "at": 374,
-     "quote": "million of them. They're out there somewhere. And I guess"
     }
    ]
   },
@@ -55,61 +55,133 @@
    "phrase": "take a break",
    "count": 14,
    "episodes": 7,
-   "z": 7.31,
+   "z": 7.66,
    "moments": [
+    {
+     "episode": "2923b7fcc2f2",
+     "at": 911,
+     "quote": "should take a break first, though. What do you say, Chuck?"
+    },
     {
      "episode": "6ed3e6be28c3",
      "at": 824,
      "quote": "Should we take a break? Oh, yeah."
-    },
-    {
-     "episode": "d02325b3b225",
-     "at": 705,
-     "quote": "All right, let's take a break, and we'll be right back."
     }
    ]
   },
   {
    "phrase": "like hey",
-   "count": 27,
+   "count": 29,
    "episodes": 6,
-   "z": 6.59,
+   "z": 6.75,
    "moments": [
+    {
+     "episode": "2923b7fcc2f2",
+     "at": 1903,
+     "quote": "drag them to an area. They're like, hey, this is great."
+    },
     {
      "episode": "1094f72614d7",
      "at": 326,
      "quote": "they're like, hey, we got all these, you know, almost"
+    }
+   ]
+  },
+  {
+   "phrase": "all that stuff",
+   "count": 13,
+   "episodes": 5,
+   "z": 6.63,
+   "moments": [
+    {
+     "episode": "2923b7fcc2f2",
+     "at": 1051,
+     "quote": "People think it can be stinky and all that stuff."
+    },
+    {
+     "episode": "6ed3e6be28c3",
+     "at": 1445,
+     "quote": "like grabbing a barbell. I just, I hate all that stuff."
+    }
+   ]
+  },
+  {
+   "phrase": "we mentioned",
+   "count": 9,
+   "episodes": 5,
+   "z": 6.11,
+   "moments": [
+    {
+     "episode": "2923b7fcc2f2",
+     "at": 1708,
+     "quote": "improving soil health. And, you know, we mentioned monocultures and"
+    },
+    {
+     "episode": "6ed3e6be28c3",
+     "at": 2578,
+     "quote": "This is about the Canadian tuxedo that we mentioned in"
+    }
+   ]
+  },
+  {
+   "phrase": "i mentioned",
+   "count": 12,
+   "episodes": 7,
+   "z": 6.1,
+   "moments": [
+    {
+     "episode": "2923b7fcc2f2",
+     "at": 2145,
+     "quote": "I mentioned early earlier in Act One, I think, About"
     },
     {
      "episode": "d02325b3b225",
-     "at": 131,
-     "quote": "also it feels like the script was, he was like, hey,"
+     "at": 894,
+     "quote": "with that one. And I mentioned earlier, you know, it's"
     }
    ]
   },
   {
    "phrase": "stuff like",
-   "count": 23,
+   "count": 21,
    "episodes": 7,
-   "z": 6.53,
+   "z": 5.94,
    "moments": [
+    {
+     "episode": "2923b7fcc2f2",
+     "at": 283,
+     "quote": "of bad stuff. Like we have to take a real"
+    },
     {
      "episode": "66c9a5a2e634",
      "at": 3384,
      "quote": "packs and stuff like that. Pepsi stuff points. I think"
+    }
+   ]
+  },
+  {
+   "phrase": "favorite shows",
+   "count": 10,
+   "episodes": 10,
+   "z": 5.82,
+   "moments": [
+    {
+     "episode": "2923b7fcc2f2",
+     "at": 2886,
+     "quote": "or wherever you listen to your favorite shows."
     },
     {
-     "episode": "1094f72614d7",
-     "at": 333,
-     "quote": "probably do stuff like study sea currents. We can probably"
+     "episode": "66c9a5a2e634",
+     "at": 3844,
+     "quote": "your favorite shows."
     }
    ]
   },
   {
    "phrase": "mentioned earlier",
-   "count": 9,
-   "episodes": 7,
-   "z": 6.23,
+   "count": 8,
+   "episodes": 6,
+   "z": 5.78,
    "moments": [
     {
      "episode": "6ed3e6be28c3",
@@ -124,28 +196,10 @@
    ]
   },
   {
-   "phrase": "i mentioned",
-   "count": 11,
-   "episodes": 7,
-   "z": 6.1,
-   "moments": [
-    {
-     "episode": "d02325b3b225",
-     "at": 894,
-     "quote": "with that one. And I mentioned earlier, you know, it's"
-    },
-    {
-     "episode": "7a85c3087f46",
-     "at": 468,
-     "quote": "That's right. So I mentioned earlier that these water droplets"
-    }
-   ]
-  },
-  {
    "phrase": "we take",
    "count": 9,
    "episodes": 6,
-   "z": 5.72,
+   "z": 5.68,
    "moments": [
     {
      "episode": "66c9a5a2e634",
@@ -160,74 +214,20 @@
    ]
   },
   {
-   "phrase": "we mentioned",
-   "count": 7,
-   "episodes": 4,
-   "z": 5.49,
+   "phrase": "if you want",
+   "count": 19,
+   "episodes": 7,
+   "z": 5.43,
    "moments": [
     {
-     "episode": "6ed3e6be28c3",
-     "at": 2578,
-     "quote": "This is about the Canadian tuxedo that we mentioned in"
+     "episode": "2923b7fcc2f2",
+     "at": 952,
+     "quote": "If you want to hear a really in-depth episode about composting,"
     },
-    {
-     "episode": "d02325b3b225",
-     "at": 1586,
-     "quote": "All right, we mentioned the ADA, which was sort of"
-    }
-   ]
-  },
-  {
-   "phrase": "very quickly",
-   "count": 9,
-   "episodes": 4,
-   "z": 5.06,
-   "moments": [
     {
      "episode": "66c9a5a2e634",
-     "at": 481,
-     "quote": "It became very quickly the most popular drink all over Atlanta."
-    },
-    {
-     "episode": "8c96fe1e9677",
-     "at": 253,
-     "quote": "case because they found the bodies very quickly. Very sadly,"
-    }
-   ]
-  },
-  {
-   "phrase": "your favorite",
-   "count": 11,
-   "episodes": 10,
-   "z": 5.0,
-   "moments": [
-    {
-     "episode": "66c9a5a2e634",
-     "at": 3844,
-     "quote": "your favorite shows."
-    },
-    {
-     "episode": "1094f72614d7",
-     "at": 716,
-     "quote": "or wherever you listen to your favorite shows."
-    }
-   ]
-  },
-  {
-   "phrase": "it turns out",
-   "count": 10,
-   "episodes": 6,
-   "z": 4.95,
-   "moments": [
-    {
-     "episode": "66c9a5a2e634",
-     "at": 186,
-     "quote": "Yes. It turns out that basically the whole point of"
-    },
-    {
-     "episode": "6ed3e6be28c3",
-     "at": 1764,
-     "quote": "That's our filtration system. But also it turns out the"
+     "at": 1831,
+     "quote": "And if you want to talk about great product placement,"
     }
    ]
   }
@@ -238,33 +238,28 @@
  "topics": [
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 26.1,
-   "vs_average": 1.08
+   "per_10k": 24.8,
+   "vs_average": 1.1
   },
   {
    "topic": "Business and money",
-   "per_10k": 22.3,
-   "vs_average": 0.84
-  },
-  {
-   "topic": "Politics and government",
-   "per_10k": 20.4,
-   "vs_average": 1.56
-  },
-  {
-   "topic": "Crime and justice",
-   "per_10k": 19.9,
-   "vs_average": 1.63
+   "per_10k": 23.7,
+   "vs_average": 0.9
   },
   {
    "topic": "Food and drink",
-   "per_10k": 18.3,
-   "vs_average": 1.89
+   "per_10k": 21.4,
+   "vs_average": 2.19
+  },
+  {
+   "topic": "Crime and justice",
+   "per_10k": 18.4,
+   "vs_average": 1.56
   },
   {
    "topic": "Family and relationships",
-   "per_10k": 15.0,
-   "vs_average": 0.48
+   "per_10k": 14.7,
+   "vs_average": 0.49
   },
   {
    "topic": "Health and medicine",
@@ -272,42 +267,60 @@
    "vs_average": 1.29
   },
   {
-   "topic": "History",
-   "per_10k": 7.2,
-   "vs_average": 1.15
+   "topic": "Politics and government",
+   "per_10k": 9.7,
+   "vs_average": 0.79
   },
   {
    "topic": "Science",
-   "per_10k": 5.7,
-   "vs_average": 1.83
+   "per_10k": 6.1,
+   "vs_average": 1.75
+  },
+  {
+   "topic": "History",
+   "per_10k": 6.1,
+   "vs_average": 0.98
   },
   {
    "topic": "Sports",
-   "per_10k": 3.8,
-   "vs_average": 0.09
+   "per_10k": 5.0,
+   "vs_average": 0.13
+  },
+  {
+   "topic": "Climate and environment",
+   "per_10k": 3.4,
+   "vs_average": 1.27
   },
   {
    "topic": "Religion and spirituality",
    "per_10k": 2.7,
-   "vs_average": 0.3
-  },
-  {
-   "topic": "Music",
-   "per_10k": 2.1,
-   "vs_average": 0.25
+   "vs_average": 0.27
   },
   {
    "topic": "Technology and AI",
    "per_10k": 1.9,
-   "vs_average": 0.14
+   "vs_average": 0.13
   },
   {
-   "topic": "Climate and environment",
-   "per_10k": 1.0,
-   "vs_average": 0.39
+   "topic": "Music",
+   "per_10k": 1.9,
+   "vs_average": 0.21
   }
  ],
  "episodes": [
+  {
+   "id": "2923b7fcc2f2",
+   "title": "Can Regenerative Farming Save The Planet?",
+   "date": "2026-12-01",
+   "link": "https://omny.fm/shows/stuff-you-should-know-1/can-regenerative-farming-save-the-planet",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/db5c4ec1-415c-45c4-a8fb-b5010145a3a8/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/db5c4ec1-415c-45c4-a8fb-b5010145a3a8/transcript?format=WebVTT&t=1794599515",
+   "minutes": 48.1,
+   "words": 8145,
+   "wpm": 169.3,
+   "questions_per_100_sentences": 5.0,
+   "variety": 0.4433
+  },
   {
    "id": "66c9a5a2e634",
    "title": "SYSK Live in Akron, Ohio",
@@ -424,19 +437,6 @@
    "wpm": 166.5,
    "questions_per_100_sentences": 6.5,
    "variety": 0.4582
-  },
-  {
-   "id": "49a0db36d8a0",
-   "title": "The Wilmington Massacre",
-   "date": "2026-11-05",
-   "link": "https://omny.fm/shows/stuff-you-should-know-1/the-wilmington-massacre",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/99503c59-d34b-4493-949c-b4f8013dd5cc/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/99503c59-d34b-4493-949c-b4f8013dd5cc/transcript?format=WebVTT&t=1793820667",
-   "minutes": 42.7,
-   "words": 6872,
-   "wpm": 161.1,
-   "questions_per_100_sentences": 3.3,
-   "variety": 0.4622
   }
  ]
 }

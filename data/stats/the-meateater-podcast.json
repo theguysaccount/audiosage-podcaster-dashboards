@@ -1,17 +1,17 @@
 {
  "slug": "the-meateater-podcast",
  "name": "The MeatEater Podcast",
- "updated": "2026-11-28",
- "built": "2026-11-28",
+ "updated": "2026-12-02",
+ "built": "2026-12-02",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/63aba8bc-2dc8-4f89-807a-ae280065a7cd/3892b9a1-a960-4f9e-bee7-ae280065a7db/podcast.rss",
  "website": "https://themeateater.com/listen/meateater",
  "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/63aba8bc-2dc8-4f89-807a-ae280065a7cd/3892b9a1-a960-4f9e-bee7-ae280065a7db/image.jpg?t=1788302418&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-11-06",
- "latest_episode": "2026-11-26",
- "words_analyzed": 124076,
- "pace_wpm": 159.9,
- "minutes_median": 78.2,
+ "first_episode": "2026-11-09",
+ "latest_episode": "2026-11-30",
+ "words_analyzed": 129479,
+ "pace_wpm": 162.1,
+ "minutes_median": 83.2,
  "questions_per_100_sentences": 9.2,
  "variety": 0.4565,
  "signature_phrases": [
@@ -19,7 +19,7 @@
    "phrase": "went back",
    "count": 20,
    "episodes": 5,
-   "z": 6.86,
+   "z": 6.54,
    "moments": [
     {
      "episode": "2620b8505a95",
@@ -34,20 +34,20 @@
    ]
   },
   {
-   "phrase": "my buddy",
-   "count": 14,
-   "episodes": 7,
-   "z": 6.32,
+   "phrase": "my kids",
+   "count": 23,
+   "episodes": 6,
+   "z": 6.35,
    "moments": [
     {
-     "episode": "94782af9659d",
-     "at": 272,
-     "quote": "I text my buddy who still lives there."
+     "episode": "9f05902e4b9f",
+     "at": 1210,
+     "quote": "let my kids do. Right, right. I would never ever"
     },
     {
-     "episode": "2620b8505a95",
-     "at": 2946,
-     "quote": "knocked everything. I'm just, you know, look at my buddy."
+     "episode": "94782af9659d",
+     "at": 1509,
+     "quote": "i have my kids shoot turkey the 22 turkey goes"
     }
    ]
   },
@@ -70,136 +70,118 @@
    ]
   },
   {
-   "phrase": "yeah man",
-   "count": 15,
-   "episodes": 4,
-   "z": 6.04,
+   "phrase": "my buddy",
+   "count": 13,
+   "episodes": 7,
+   "z": 6.02,
    "moments": [
     {
-     "episode": "2620b8505a95",
-     "at": 2211,
-     "quote": "these things that I, that I haven't done. So like, yeah, man,"
+     "episode": "9f05902e4b9f",
+     "at": 5124,
+     "quote": "real lesson for me is so my buddy has a"
     },
     {
-     "episode": "aa3476cb21d6",
-     "at": 3057,
-     "quote": "No, this is a much better format. Yeah, man."
+     "episode": "94782af9659d",
+     "at": 272,
+     "quote": "I text my buddy who still lives there."
     }
    ]
   },
   {
-   "phrase": "meat eater",
-   "count": 25,
-   "episodes": 8,
-   "z": 5.71,
+   "phrase": "my wife",
+   "count": 27,
+   "episodes": 6,
+   "z": 5.97,
    "moments": [
     {
-     "episode": "94782af9659d",
-     "at": 1646,
-     "quote": "on all Meat Eater tees and hoodies. That's the best"
+     "episode": "9f05902e4b9f",
+     "at": 1123,
+     "quote": "to i used to always tell my wife that i"
     },
     {
-     "episode": "3044b09a5e61",
-     "at": 10,
-     "quote": "Welcome to Meat Eater Trivia, the only game show where"
+     "episode": "2620b8505a95",
+     "at": 3345,
+     "quote": "Yeah. So my wife has no, she doesn't, she don't"
     }
    ]
   },
   {
    "phrase": "what year",
-   "count": 11,
-   "episodes": 4,
-   "z": 5.6,
+   "count": 12,
+   "episodes": 5,
+   "z": 5.8,
    "moments": [
+    {
+     "episode": "9f05902e4b9f",
+     "at": 1183,
+     "quote": "about what year did you start bow hunting 92. Okay."
+    },
     {
      "episode": "3044b09a5e61",
      "at": 2042,
      "quote": "hunting what year did the animated film Bambi come out"
+    }
+   ]
+  },
+  {
+   "phrase": "meat eater",
+   "count": 24,
+   "episodes": 8,
+   "z": 5.61,
+   "moments": [
+    {
+     "episode": "9f05902e4b9f",
+     "at": 8,
+     "quote": "This is the meat-eater podcast coming at you shirtless, severely bug-bitten,"
     },
     {
-     "episode": "144c764fa3d9",
-     "at": 2594,
-     "quote": "What year was the Chernobyl nuclear disaster? Brody, do you"
+     "episode": "94782af9659d",
+     "at": 1646,
+     "quote": "on all Meat Eater tees and hoodies. That's the best"
+    }
+   ]
+  },
+  {
+   "phrase": "like man",
+   "count": 23,
+   "episodes": 7,
+   "z": 5.55,
+   "moments": [
+    {
+     "episode": "9f05902e4b9f",
+     "at": 551,
+     "quote": "her and I shot. And I'm like, man, it looked"
+    },
+    {
+     "episode": "2620b8505a95",
+     "at": 323,
+     "quote": "was like, man, he's gone over the deep end with this."
     }
    ]
   },
   {
    "phrase": "go ahead",
-   "count": 30,
-   "episodes": 6,
-   "z": 5.29,
+   "count": 33,
+   "episodes": 7,
+   "z": 5.54,
    "moments": [
+    {
+     "episode": "9f05902e4b9f",
+     "at": 72,
+     "quote": "like an adherent to only mechanicals, but go ahead."
+    },
     {
      "episode": "3044b09a5e61",
      "at": 394,
      "quote": "Is everybody ready? Colorado, Maine, Minnesota, Idaho. Go ahead and"
-    },
-    {
-     "episode": "2620b8505a95",
-     "at": 939,
-     "quote": "Let's go ahead and get some sleep. And so they're"
-    }
-   ]
-  },
-  {
-   "phrase": "big old",
-   "count": 10,
-   "episodes": 6,
-   "z": 5.24,
-   "moments": [
-    {
-     "episode": "94782af9659d",
-     "at": 981,
-     "quote": "when you have a big old wall of oaks on"
-    },
-    {
-     "episode": "aa3476cb21d6",
-     "at": 4894,
-     "quote": "There's a big old sack of Menhaden. They catch a"
-    }
-   ]
-  },
-  {
-   "phrase": "how many",
-   "count": 33,
-   "episodes": 9,
-   "z": 5.18,
-   "moments": [
-    {
-     "episode": "94782af9659d",
-     "at": 2231,
-     "quote": "had that skull radiocarbon dated. How many times has that happened?"
-    },
-    {
-     "episode": "3044b09a5e61",
-     "at": 639,
-     "quote": "is via Shallon Teachy. How many teaspoons are in a tablespoon?"
-    }
-   ]
-  },
-  {
-   "phrase": "he goes",
-   "count": 24,
-   "episodes": 5,
-   "z": 5.02,
-   "moments": [
-    {
-     "episode": "2620b8505a95",
-     "at": 1000,
-     "quote": "the blind, and I'm like, David, it's really cold. He goes,"
-    },
-    {
-     "episode": "aa3476cb21d6",
-     "at": 3263,
-     "quote": "meetings in Westminster, Colorado. He goes on to say this"
     }
    ]
   },
   {
    "phrase": "national park",
-   "count": 14,
-   "episodes": 6,
-   "z": 4.87,
+   "count": 13,
+   "episodes": 5,
+   "z": 5.43,
    "moments": [
     {
      "episode": "94782af9659d",
@@ -214,20 +196,38 @@
    ]
   },
   {
-   "phrase": "my wife",
-   "count": 25,
+   "phrase": "he goes",
+   "count": 24,
    "episodes": 5,
-   "z": 4.79,
+   "z": 5.2,
    "moments": [
     {
      "episode": "2620b8505a95",
-     "at": 3345,
-     "quote": "Yeah. So my wife has no, she doesn't, she don't"
+     "at": 1000,
+     "quote": "the blind, and I'm like, David, it's really cold. He goes,"
     },
     {
      "episode": "aa3476cb21d6",
-     "at": 2840,
-     "quote": "her ears are going to be fine. And my wife,"
+     "at": 3263,
+     "quote": "meetings in Westminster, Colorado. He goes on to say this"
+    }
+   ]
+  },
+  {
+   "phrase": "got away",
+   "count": 10,
+   "episodes": 4,
+   "z": 5.19,
+   "moments": [
+    {
+     "episode": "9f05902e4b9f",
+     "at": 156,
+     "quote": "something with your bow that then got away. Right. And"
+    },
+    {
+     "episode": "e7a1d41f8be8",
+     "at": 511,
+     "quote": "I got away from all those old, you know, longtime"
     }
    ]
   }
@@ -238,76 +238,89 @@
  "topics": [
   {
    "topic": "Family and relationships",
-   "per_10k": 27.8,
-   "vs_average": 0.9
+   "per_10k": 29.5,
+   "vs_average": 0.98
   },
   {
    "topic": "Business and money",
-   "per_10k": 17.7,
-   "vs_average": 0.66
+   "per_10k": 17.0,
+   "vs_average": 0.65
   },
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 16.7,
-   "vs_average": 0.69
+   "per_10k": 15.4,
+   "vs_average": 0.68
   },
   {
    "topic": "Sports",
-   "per_10k": 13.1,
-   "vs_average": 0.32
-  },
-  {
-   "topic": "Politics and government",
-   "per_10k": 10.9,
-   "vs_average": 0.83
+   "per_10k": 13.5,
+   "vs_average": 0.34
   },
   {
    "topic": "Crime and justice",
-   "per_10k": 10.6,
-   "vs_average": 0.87
+   "per_10k": 10.5,
+   "vs_average": 0.89
+  },
+  {
+   "topic": "Politics and government",
+   "per_10k": 10.3,
+   "vs_average": 0.85
   },
   {
    "topic": "Music",
-   "per_10k": 10.1,
-   "vs_average": 1.2
+   "per_10k": 9.9,
+   "vs_average": 1.12
   },
   {
    "topic": "Food and drink",
-   "per_10k": 8.9,
-   "vs_average": 0.91
-  },
-  {
-   "topic": "Religion and spirituality",
-   "per_10k": 7.4,
+   "per_10k": 8.0,
    "vs_average": 0.82
   },
   {
+   "topic": "Religion and spirituality",
+   "per_10k": 6.7,
+   "vs_average": 0.68
+  },
+  {
    "topic": "Technology and AI",
-   "per_10k": 6.0,
-   "vs_average": 0.44
+   "per_10k": 5.7,
+   "vs_average": 0.39
   },
   {
    "topic": "Science",
    "per_10k": 5.0,
-   "vs_average": 1.6
+   "vs_average": 1.45
   },
   {
    "topic": "History",
    "per_10k": 4.8,
-   "vs_average": 0.78
-  },
-  {
-   "topic": "Climate and environment",
-   "per_10k": 4.8,
-   "vs_average": 1.99
+   "vs_average": 0.77
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 4.0,
-   "vs_average": 0.43
+   "per_10k": 4.2,
+   "vs_average": 0.45
+  },
+  {
+   "topic": "Climate and environment",
+   "per_10k": 4.1,
+   "vs_average": 1.52
   }
  ],
  "episodes": [
+  {
+   "id": "9f05902e4b9f",
+   "title": "Ep. 967: Shooting Bucks, Training Dogs, and Raising Kids with Tony Peterson",
+   "date": "2026-11-30",
+   "link": "https://omny.fm/shows/the-meateater-podcast-1/ep-967",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/63aba8bc-2dc8-4f89-807a-ae280065a7cd/2a0d1eb0-7b31-449a-b218-b50c013b5fb9/audio.mp3?utm_source=Podcast&in_playlist=3892b9a1-a960-4f9e-bee7-ae280065a7db",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/2a0d1eb0-7b31-449a-b218-b50c013b5fb9/transcript?format=WebVTT&t=1795548165",
+   "minutes": 96.7,
+   "words": 17035,
+   "wpm": 176.1,
+   "questions_per_100_sentences": 8.2,
+   "variety": 0.3982
+  },
   {
    "id": "94782af9659d",
    "title": "Ep. 966: Friendly Fire in the Deer Woods",
@@ -424,19 +437,6 @@
    "wpm": 181.5,
    "questions_per_100_sentences": 9.3,
    "variety": 0.4041
-  },
-  {
-   "id": "16df33e4d529",
-   "title": "Ep. 957: Cal's Bucket List Hunt | 12 in '26",
-   "date": "2026-11-06",
-   "link": "https://omny.fm/shows/the-meateater-podcast-1/ep-957-cals-bucket-list-hunt-12-in-26",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/63aba8bc-2dc8-4f89-807a-ae280065a7cd/50322184-547e-4b4d-9727-b4f70167e712/audio.mp3?utm_source=Podcast&in_playlist=3892b9a1-a960-4f9e-bee7-ae280065a7db",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/50322184-547e-4b4d-9727-b4f70167e712/transcript?format=WebVTT&t=1793743432",
-   "minutes": 74.5,
-   "words": 11632,
-   "wpm": 156.2,
-   "questions_per_100_sentences": 7.7,
-   "variety": 0.4359
   }
  ]
 }

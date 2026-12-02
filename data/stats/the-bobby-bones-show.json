@@ -1,233 +1,233 @@
 {
  "slug": "the-bobby-bones-show",
  "name": "The Bobby Bones Show",
- "updated": "2026-11-28",
- "built": "2026-11-28",
+ "updated": "2026-12-02",
+ "built": "2026-12-02",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a4a372db-132b-4b16-8f9c-ae27017c48cd/473a2576-d031-4145-922c-ae27017c48d6/podcast.rss",
  "website": "https://www.iheart.com/podcast/139-bobby-bones-show-25100459/",
  "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a4a372db-132b-4b16-8f9c-ae27017c48cd/473a2576-d031-4145-922c-ae27017c48d6/image.jpg?t=1744354088&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-11-20",
- "latest_episode": "2026-11-27",
- "words_analyzed": 103166,
- "pace_wpm": 194.2,
- "minutes_median": 57.6,
+ "first_episode": "2026-11-24",
+ "latest_episode": "2026-12-01",
+ "words_analyzed": 100827,
+ "pace_wpm": 196.4,
+ "minutes_median": 56.2,
  "questions_per_100_sentences": 12.6,
- "variety": 0.4216,
+ "variety": 0.4223,
  "signature_phrases": [
   {
-   "phrase": "you guys",
-   "count": 108,
-   "episodes": 10,
-   "z": 10.4,
-   "moments": [
-    {
-     "episode": "9857c895ebe1",
-     "at": 63,
-     "quote": "So shout out, Massachusetts. You guys are doing great. A"
-    },
-    {
-     "episode": "daae4ac76fa8",
-     "at": 1919,
-     "quote": "Are so thankful that you guys were here today. Just"
-    }
-   ]
-  },
-  {
-   "phrase": "my wife",
-   "count": 36,
-   "episodes": 8,
-   "z": 8.73,
-   "moments": [
-    {
-     "episode": "9857c895ebe1",
-     "at": 508,
-     "quote": "Convince my wife I'm going to go play golf for"
-    },
-    {
-     "episode": "daae4ac76fa8",
-     "at": 804,
-     "quote": "since my wife because she's like, I don't want to"
-    }
-   ]
-  },
-  {
    "phrase": "oh my gosh",
-   "count": 25,
-   "episodes": 8,
-   "z": 8.5,
-   "moments": [
-    {
-     "episode": "daae4ac76fa8",
-     "at": 932,
-     "quote": "Oh, my gosh."
-    },
-    {
-     "episode": "6351b5ebda72",
-     "at": 2419,
-     "quote": "Oh, my gosh."
-    }
-   ]
-  },
-  {
-   "phrase": "like hey",
-   "count": 38,
-   "episodes": 10,
-   "z": 7.3,
-   "moments": [
-    {
-     "episode": "9857c895ebe1",
-     "at": 948,
-     "quote": "Yeah, an airline. And they're like, hey, you can fly it."
-    },
-    {
-     "episode": "daae4ac76fa8",
-     "at": 725,
-     "quote": "she gets on her phone and is like, hey, I"
-    }
-   ]
-  },
-  {
-   "phrase": "wake up",
    "count": 26,
-   "episodes": 10,
-   "z": 7.19,
+   "episodes": 8,
+   "z": 8.85,
    "moments": [
     {
-     "episode": "9857c895ebe1",
-     "at": 0,
-     "quote": "Wake up, you wake up in the morning."
+     "episode": "5e00c2f4ee2f",
+     "at": 707,
+     "quote": "friends is, oh my gosh, I got cancer. Guess what?"
     },
     {
-     "episode": "daae4ac76fa8",
-     "at": 0,
-     "quote": "Wake up, you wake up in the morning. And then"
+     "episode": "a31ea8ac542f",
+     "at": 1134,
+     "quote": "Oh my gosh, Amy."
     }
    ]
   },
   {
    "phrase": "good one",
-   "count": 22,
-   "episodes": 5,
-   "z": 7.08,
+   "count": 29,
+   "episodes": 7,
+   "z": 8.65,
    "moments": [
     {
-     "episode": "9857c895ebe1",
-     "at": 1142,
-     "quote": "Crazy. Good one. Lunchbox. Yeah."
+     "episode": "5e00c2f4ee2f",
+     "at": 49,
+     "quote": "It was a good one, though. I saw it. And"
     },
     {
-     "episode": "6351b5ebda72",
-     "at": 753,
-     "quote": "Pick up this show. This is a good one. This trash."
+     "episode": "a31ea8ac542f",
+     "at": 319,
+     "quote": "Think of Me, Keith Urban. It's a good one. Go ahead."
     }
    ]
   },
   {
-   "phrase": "something good",
-   "count": 13,
-   "episodes": 5,
-   "z": 6.5,
+   "phrase": "you guys",
+   "count": 84,
+   "episodes": 10,
+   "z": 7.73,
    "moments": [
     {
-     "episode": "9857c895ebe1",
-     "at": 573,
-     "quote": "That was Tell Me Something Good."
+     "episode": "5e00c2f4ee2f",
+     "at": 97,
+     "quote": "you guys ever watch that?"
     },
     {
-     "episode": "daae4ac76fa8",
-     "at": 710,
-     "quote": "Tell me something good."
+     "episode": "a31ea8ac542f",
+     "at": 38,
+     "quote": "doesn't say anything, and then just goes, so you guys"
     }
    ]
   },
   {
-   "phrase": "that's cool",
-   "count": 15,
-   "episodes": 5,
-   "z": 6.45,
+   "phrase": "like hey",
+   "count": 39,
+   "episodes": 10,
+   "z": 7.25,
    "moments": [
     {
-     "episode": "6351b5ebda72",
-     "at": 59,
-     "quote": "was amazing. Yeah, that's cool. It was amazing."
+     "episode": "5e00c2f4ee2f",
+     "at": 894,
+     "quote": "then things come up like, hey, it was really good"
     },
     {
-     "episode": "4d4e2044e857",
-     "at": 1871,
-     "quote": "That's cool."
+     "episode": "a31ea8ac542f",
+     "at": 2273,
+     "quote": "myself when they eventually got married, like, hey, Bobby met"
+    }
+   ]
+  },
+  {
+   "phrase": "number one",
+   "count": 36,
+   "episodes": 7,
+   "z": 6.51,
+   "moments": [
+    {
+     "episode": "a31ea8ac542f",
+     "at": 213,
+     "quote": "Me a Birmingham was never a number one song. What"
+    },
+    {
+     "episode": "02b6afa456db",
+     "at": 184,
+     "quote": "its way closer to number one."
+    }
+   ]
+  },
+  {
+   "phrase": "i appreciate",
+   "count": 21,
+   "episodes": 6,
+   "z": 6.4,
+   "moments": [
+    {
+     "episode": "5e00c2f4ee2f",
+     "at": 1079,
+     "quote": "Mike, I appreciate you."
+    },
+    {
+     "episode": "02b6afa456db",
+     "at": 2653,
+     "quote": "I appreciate what you stand for. I like some of"
+    }
+   ]
+  },
+  {
+   "phrase": "i just wanted",
+   "count": 17,
+   "episodes": 7,
+   "z": 6.31,
+   "moments": [
+    {
+     "episode": "5e00c2f4ee2f",
+     "at": 2275,
+     "quote": "I just wanted, you were coming after me, and so"
+    },
+    {
+     "episode": "a31ea8ac542f",
+     "at": 491,
+     "quote": "wasn't about it. I just wanted to be on the bus."
     }
    ]
   },
   {
    "phrase": "next one",
-   "count": 13,
-   "episodes": 6,
-   "z": 6.41,
+   "count": 11,
+   "episodes": 5,
+   "z": 6.03,
    "moments": [
+    {
+     "episode": "2e6be601d35f",
+     "at": 1291,
+     "quote": "two more here. What's the next one?"
+    },
     {
      "episode": "6351b5ebda72",
      "at": 1538,
      "quote": "opened it one by one. All right, next one."
-    },
-    {
-     "episode": "e868399218ab",
-     "at": 137,
-     "quote": "Ray, hit the next one, please."
     }
    ]
   },
   {
    "phrase": "good job",
    "count": 18,
-   "episodes": 6,
-   "z": 6.14,
+   "episodes": 7,
+   "z": 6.01,
    "moments": [
     {
-     "episode": "9857c895ebe1",
-     "at": 1277,
-     "quote": "Yeah, he bought them all. Good job, dude. Nicolas Cage"
+     "episode": "5e00c2f4ee2f",
+     "at": 1433,
+     "quote": "That's funny. Okay, good job."
     },
     {
-     "episode": "daae4ac76fa8",
-     "at": 243,
-     "quote": "You're doing a good job of summing it up."
+     "episode": "a31ea8ac542f",
+     "at": 1262,
+     "quote": "Good job, dude."
     }
    ]
   },
   {
-   "phrase": "that's funny",
-   "count": 11,
-   "episodes": 8,
-   "z": 5.96,
+   "phrase": "happy thanksgiving",
+   "count": 12,
+   "episodes": 4,
+   "z": 6.01,
    "moments": [
     {
-     "episode": "9857c895ebe1",
-     "at": 1270,
-     "quote": "That's funny."
+     "episode": "a31ea8ac542f",
+     "at": 3436,
+     "quote": "listener and love the show. Happy Thanksgiving, y'all."
     },
     {
-     "episode": "daae4ac76fa8",
-     "at": 1546,
-     "quote": "Tip jar is hilarious. Like just for the joke, that's funny. Amy,"
+     "episode": "2e6be601d35f",
+     "at": 588,
+     "quote": "Happy Thanksgiving."
     }
    ]
   },
   {
-   "phrase": "five seconds",
-   "count": 11,
+   "phrase": "hey man",
+   "count": 14,
    "episodes": 5,
-   "z": 5.79,
+   "z": 5.88,
    "moments": [
     {
-     "episode": "daae4ac76fa8",
-     "at": 104,
-     "quote": "I'm in. Five seconds."
+     "episode": "5e00c2f4ee2f",
+     "at": 747,
+     "quote": "Yeah, trying to be cool about, hey, man, I pray"
     },
     {
-     "episode": "e868399218ab",
-     "at": 908,
-     "quote": "Five seconds."
+     "episode": "a31ea8ac542f",
+     "at": 2957,
+     "quote": "Have you talked to God and said, hey, man, my"
+    }
+   ]
+  },
+  {
+   "phrase": "so dumb",
+   "count": 11,
+   "episodes": 7,
+   "z": 5.78,
+   "moments": [
+    {
+     "episode": "5e00c2f4ee2f",
+     "at": 630,
+     "quote": "So dumb."
+    },
+    {
+     "episode": "a31ea8ac542f",
+     "at": 1151,
+     "quote": "Eddie. Amy, you're so dumb. Unanswered prayers."
     }
    ]
   }
@@ -238,76 +238,128 @@
  "topics": [
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 43.3,
-   "vs_average": 1.79
+   "per_10k": 39.0,
+   "vs_average": 1.72
   },
   {
    "topic": "Family and relationships",
-   "per_10k": 34.9,
-   "vs_average": 1.12
-  },
-  {
-   "topic": "Sports",
-   "per_10k": 20.5,
-   "vs_average": 0.5
+   "per_10k": 33.0,
+   "vs_average": 1.1
   },
   {
    "topic": "Music",
-   "per_10k": 20.0,
-   "vs_average": 2.37
+   "per_10k": 26.9,
+   "vs_average": 3.05
+  },
+  {
+   "topic": "Sports",
+   "per_10k": 16.7,
+   "vs_average": 0.42
   },
   {
    "topic": "Food and drink",
-   "per_10k": 14.8,
-   "vs_average": 1.53
-  },
-  {
-   "topic": "Business and money",
-   "per_10k": 9.8,
-   "vs_average": 0.37
-  },
-  {
-   "topic": "Health and medicine",
-   "per_10k": 8.0,
-   "vs_average": 0.85
-  },
-  {
-   "topic": "Crime and justice",
-   "per_10k": 6.7,
-   "vs_average": 0.55
+   "per_10k": 15.1,
+   "vs_average": 1.55
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 5.6,
-   "vs_average": 0.62
+   "per_10k": 12.2,
+   "vs_average": 1.23
+  },
+  {
+   "topic": "Business and money",
+   "per_10k": 7.9,
+   "vs_average": 0.3
+  },
+  {
+   "topic": "Health and medicine",
+   "per_10k": 7.8,
+   "vs_average": 0.83
   },
   {
    "topic": "Politics and government",
-   "per_10k": 4.7,
-   "vs_average": 0.36
+   "per_10k": 5.2,
+   "vs_average": 0.42
   },
   {
-   "topic": "Technology and AI",
-   "per_10k": 3.9,
-   "vs_average": 0.29
+   "topic": "Crime and justice",
+   "per_10k": 4.6,
+   "vs_average": 0.39
   },
   {
    "topic": "History",
+   "per_10k": 2.9,
+   "vs_average": 0.46
+  },
+  {
+   "topic": "Technology and AI",
    "per_10k": 2.8,
-   "vs_average": 0.45
+   "vs_average": 0.19
   },
   {
    "topic": "Science",
-   "per_10k": 1.8,
-   "vs_average": 0.59
+   "per_10k": 0.9,
+   "vs_average": 0.26
   },
   {
    "topic": "Climate and environment",
-   "per_10k": 1.2,
-   "vs_average": 0.48
+   "per_10k": 0.9,
+   "vs_average": 0.33
   }
  ],
  "episodes": [
+  {
+   "id": "5e00c2f4ee2f",
+   "title": "TUES PT 2: Bobby Almost Got Scammed + Listener Unloads On Lunchbox + Tuesday Reviewsday!",
+   "date": "2026-12-01",
+   "link": "https://omny.fm/shows/the-bobby-bones-show/tues-pt-2-bobby-almost-got-scammed-listener-unloads-on-lunchbox-tuesday-reviewsday",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a4a372db-132b-4b16-8f9c-ae27017c48cd/134095a6-43a8-4890-aee1-b513012c5b01/audio.mp3?utm_source=Podcast&in_playlist=473a2576-d031-4145-922c-ae27017c48d6",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/134095a6-43a8-4890-aee1-b513012c5b01/transcript?format=WebVTT&t=1796149183",
+   "minutes": 55.6,
+   "words": 11116,
+   "wpm": 199.8,
+   "questions_per_100_sentences": 12.0,
+   "variety": 0.4123
+  },
+  {
+   "id": "a31ea8ac542f",
+   "title": "TUES PT 1: Lunchbox Calls Out Eddie For Faking Prayers + Drama Over Amy's New Dude + Cryptic Country Game",
+   "date": "2026-12-01",
+   "link": "https://omny.fm/shows/the-bobby-bones-show/tues-pt-1-lunchbox-calls-out-eddie-for-faking-prayers-drama-over-amys-new-dude-cryptic-country-game",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a4a372db-132b-4b16-8f9c-ae27017c48cd/60f9eb22-9695-4904-82cc-b513010580fb/audio.mp3?utm_source=Podcast&in_playlist=473a2576-d031-4145-922c-ae27017c48d6",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/60f9eb22-9695-4904-82cc-b513010580fb/transcript?format=WebVTT&t=1796140677",
+   "minutes": 58.7,
+   "words": 12134,
+   "wpm": 206.8,
+   "questions_per_100_sentences": 13.9,
+   "variety": 0.4085
+  },
+  {
+   "id": "02b6afa456db",
+   "title": "MON PT 2: Craig Morgan On His Military Career, Breaking His Back, And “That’s What I Love About Sunday”",
+   "date": "2026-11-30",
+   "link": "https://omny.fm/shows/the-bobby-bones-show/mon-pt-2-craig-morgan-on-his-military-career-breaking-his-back-and-that-s-what-i-love-about-sunday",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a4a372db-132b-4b16-8f9c-ae27017c48cd/038480c6-ce77-47b4-9df1-b5120112b82f/audio.mp3?utm_source=Podcast&in_playlist=473a2576-d031-4145-922c-ae27017c48d6",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/038480c6-ce77-47b4-9df1-b5120112b82f/transcript?format=WebVTT&t=1796057598",
+   "minutes": 44.9,
+   "words": 8902,
+   "wpm": 198.2,
+   "questions_per_100_sentences": 12.1,
+   "variety": 0.422
+  },
+  {
+   "id": "2e6be601d35f",
+   "title": "MON PT 1: Bobby's Best And Worst Of Thanksgiving + Bombshell Dropped On Amy's Boyfriend + Christmas Wheel: Day 3",
+   "date": "2026-11-30",
+   "link": "https://omny.fm/shows/the-bobby-bones-show/mon-pt-1-bobbys-best-and-worst-of-thanksgiving-bombshell-dropped-on-amys-boyfriend-christmas-wheel-day-3",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a4a372db-132b-4b16-8f9c-ae27017c48cd/4b47d08d-aa24-4fa3-b62a-b51201123395/audio.mp3?utm_source=Podcast&in_playlist=473a2576-d031-4145-922c-ae27017c48d6",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/4b47d08d-aa24-4fa3-b62a-b51201123395/transcript?format=WebVTT&t=1796062389",
+   "minutes": 49.3,
+   "words": 10134,
+   "wpm": 205.6,
+   "questions_per_100_sentences": 13.7,
+   "variety": 0.4237
+  },
   {
    "id": "9857c895ebe1",
    "title": "FRI PT 1: Things That Officially Make You Old + The Show's Dream Day + Fun Fact Friday!",
@@ -385,58 +437,6 @@
    "wpm": 194.6,
    "questions_per_100_sentences": 14.3,
    "variety": 0.4074
-  },
-  {
-   "id": "3c67fbd28a67",
-   "title": "MON PT 2: Bobby Addresses An Uncomfortable Situation + Bobby Gets An Early Christmas Gift That Backfires + Show Member Busted Driving Dangerously!",
-   "date": "2026-11-23",
-   "link": "https://omny.fm/shows/the-bobby-bones-show/mon-pt-2-bobby-addresses-an-uncomfortable-situation-bobby-gets-an-early-christmas-gift-that-backfires-show-member-busted-driving-dangerously",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a4a372db-132b-4b16-8f9c-ae27017c48cd/e83ababa-94c4-47bc-be68-b50b0128c30b/audio.mp3?utm_source=Podcast&in_playlist=473a2576-d031-4145-922c-ae27017c48d6",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/e83ababa-94c4-47bc-be68-b50b0128c30b/transcript?format=WebVTT&t=1795457076",
-   "minutes": 48.9,
-   "words": 9885,
-   "wpm": 202.2,
-   "questions_per_100_sentences": 12.6,
-   "variety": 0.4206
-  },
-  {
-   "id": "a70a5ae78834",
-   "title": "MON PT 1: Amy Would NEVER Date A Guy Like This! + Abby Uninvites Show Member From Her Wedding + Purchases That Changed Our Lives!",
-   "date": "2026-11-23",
-   "link": "https://omny.fm/shows/the-bobby-bones-show/bbs-pod-pt1-112326-final",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a4a372db-132b-4b16-8f9c-ae27017c48cd/5207f8a2-c9f6-4a9c-8a92-b50b010869f3/audio.mp3?utm_source=Podcast&in_playlist=473a2576-d031-4145-922c-ae27017c48d6",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/5207f8a2-c9f6-4a9c-8a92-b50b010869f3/transcript?format=WebVTT&t=1795450107",
-   "minutes": 58.8,
-   "words": 11915,
-   "wpm": 202.6,
-   "questions_per_100_sentences": 14.8,
-   "variety": 0.4177
-  },
-  {
-   "id": "d9c6148135fd",
-   "title": "FRI PT 2: Why Did Bobby Turn Down A Big Show Trip? + Amy Nervous About Thanksgiving Travel + Did Bobby Have A Medical Procedure Done?",
-   "date": "2026-11-20",
-   "link": "https://omny.fm/shows/the-bobby-bones-show/fri-pt-2-why-did-bobby-turn-down-a-big-show-trip-amy-nervous-about-thanksgiving-travel-did-bobby-have-a-medical-procedure-done",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a4a372db-132b-4b16-8f9c-ae27017c48cd/852e016a-a83e-4cbe-9471-b5080111a349/audio.mp3?utm_source=Podcast&in_playlist=473a2576-d031-4145-922c-ae27017c48d6",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/852e016a-a83e-4cbe-9471-b5080111a349/transcript?format=WebVTT&t=1795193180",
-   "minutes": 60.8,
-   "words": 12183,
-   "wpm": 200.4,
-   "questions_per_100_sentences": 12.0,
-   "variety": 0.4154
-  },
-  {
-   "id": "305a6ce39d54",
-   "title": "FRI PT 1: Why Wasn't Morgan Wallen At The CMAs? + We Deep Dive Into GTA 6  + Easy Trivia!",
-   "date": "2026-11-20",
-   "link": "https://omny.fm/shows/the-bobby-bones-show/fri-pt-1-why-wasnt-morgan-wallen-at-the-cmas-we-deep-dive-into-gta-6-easy-trivia",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a4a372db-132b-4b16-8f9c-ae27017c48cd/9423d18d-a8e7-451e-b2d1-b5080115bb3b/audio.mp3?utm_source=Podcast&in_playlist=473a2576-d031-4145-922c-ae27017c48d6",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/9423d18d-a8e7-451e-b2d1-b5080115bb3b/transcript?format=WebVTT&t=1795194021",
-   "minutes": 57.0,
-   "words": 10642,
-   "wpm": 186.6,
-   "questions_per_100_sentences": 12.0,
-   "variety": 0.4329
   }
  ]
 }

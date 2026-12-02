@@ -1,61 +1,97 @@
 {
  "slug": "behind-the-bastards",
  "name": "Behind the Bastards",
- "updated": "2026-11-28",
- "built": "2026-11-28",
+ "updated": "2026-12-02",
+ "built": "2026-12-02",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/e5f91208-cc7e-4726-a312-ae280140ad11/d64f756d-6d5e-4fae-b24f-ae280140ad36/podcast.rss",
  "website": "https://www.iheart.com/podcast/105-behind-the-bastards-29236323/",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e5f91208-cc7e-4726-a312-ae280140ad11/image.jpg?t=1749761552&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-10-20",
- "latest_episode": "2026-11-19",
- "words_analyzed": 131185,
+ "first_episode": "2026-10-22",
+ "latest_episode": "2026-12-01",
+ "words_analyzed": 133023,
  "pace_wpm": 194.0,
- "minutes_median": 68.9,
+ "minutes_median": 69.9,
  "questions_per_100_sentences": 10.8,
  "variety": 0.4919,
  "signature_phrases": [
   {
-   "phrase": "he gets",
-   "count": 38,
-   "episodes": 10,
-   "z": 8.59,
-   "moments": [
-    {
-     "episode": "f57455cda6f0",
-     "at": 604,
-     "quote": "So he gets shot in this hunting accident, and he"
-    },
-    {
-     "episode": "d46805e5b8d4",
-     "at": 272,
-     "quote": "even sentenced. He gets sentenced like the week this comes out. Yeah."
-    }
-   ]
-  },
-  {
    "phrase": "period of time",
-   "count": 28,
-   "episodes": 6,
-   "z": 8.57,
+   "count": 39,
+   "episodes": 7,
+   "z": 9.99,
    "moments": [
+    {
+     "episode": "63d04a0b8dca",
+     "at": 947,
+     "quote": "less in this period of time. During this time, you"
+    },
     {
      "episode": "d46805e5b8d4",
      "at": 633,
      "quote": "in Lunga Lunga for an unclear period of time. I"
+    }
+   ]
+  },
+  {
+   "phrase": "he gets",
+   "count": 47,
+   "episodes": 10,
+   "z": 9.92,
+   "moments": [
+    {
+     "episode": "63d04a0b8dca",
+     "at": 1822,
+     "quote": "He gets to study a lot during that time, but"
     },
     {
-     "episode": "7dfe703646ed",
-     "at": 705,
-     "quote": "pretty young for studio executives in this period of time"
+     "episode": "f57455cda6f0",
+     "at": 604,
+     "quote": "So he gets shot in this hunting accident, and he"
+    }
+   ]
+  },
+  {
+   "phrase": "his family",
+   "count": 29,
+   "episodes": 7,
+   "z": 7.6,
+   "moments": [
+    {
+     "episode": "63d04a0b8dca",
+     "at": 1387,
+     "quote": "of his family. In a piece hosted by EBSCO, author"
+    },
+    {
+     "episode": "f57455cda6f0",
+     "at": 454,
+     "quote": "contrasted to his family life. His father was dirt poor."
+    }
+   ]
+  },
+  {
+   "phrase": "he starts",
+   "count": 25,
+   "episodes": 9,
+   "z": 7.41,
+   "moments": [
+    {
+     "episode": "63d04a0b8dca",
+     "at": 2156,
+     "quote": "six when he starts memorizing these books. He is pounding,"
+    },
+    {
+     "episode": "f57455cda6f0",
+     "at": 836,
+     "quote": "It's crazy stuff. So he starts preaching about these visions"
     }
    ]
   },
   {
    "phrase": "guy who",
-   "count": 36,
-   "episodes": 10,
-   "z": 8.1,
+   "count": 33,
+   "episodes": 9,
+   "z": 7.4,
    "moments": [
     {
      "episode": "f57455cda6f0",
@@ -70,146 +106,92 @@
    ]
   },
   {
-   "phrase": "he starts",
-   "count": 26,
-   "episodes": 9,
-   "z": 7.6,
+   "phrase": "his first",
+   "count": 23,
+   "episodes": 8,
+   "z": 7.11,
    "moments": [
     {
-     "episode": "f57455cda6f0",
-     "at": 836,
-     "quote": "It's crazy stuff. So he starts preaching about these visions"
+     "episode": "63d04a0b8dca",
+     "at": 1178,
+     "quote": "these different names in my head. That's his first name."
     },
     {
-     "episode": "d46805e5b8d4",
-     "at": 751,
-     "quote": "years in the city driving, he starts, because there's a"
-    }
-   ]
-  },
-  {
-   "phrase": "his life",
-   "count": 26,
-   "episodes": 6,
-   "z": 7.21,
-   "moments": [
-    {
      "episode": "f57455cda6f0",
-     "at": 480,
-     "quote": "his life story, the KKK are the good guys. And"
-    },
-    {
-     "episode": "7dfe703646ed",
-     "at": 3263,
-     "quote": "they could save his life and they couldn't."
+     "at": 765,
+     "quote": "in the 50s that his first prophecy had been in 1931."
     }
    ]
   },
   {
    "phrase": "may have",
-   "count": 28,
+   "count": 27,
    "episodes": 8,
-   "z": 6.94,
+   "z": 7.05,
    "moments": [
+    {
+     "episode": "63d04a0b8dca",
+     "at": 795,
+     "quote": "there may have been as many as 400 million people"
+    },
     {
      "episode": "f57455cda6f0",
      "at": 1891,
      "quote": "may have tailored his message personally. Some people clearly are"
-    },
-    {
-     "episode": "d46805e5b8d4",
-     "at": 318,
-     "quote": "For his cold, yeah. So Paul may have been born"
-    }
-   ]
-  },
-  {
-   "phrase": "white people",
-   "count": 21,
-   "episodes": 4,
-   "z": 6.9,
-   "moments": [
-    {
-     "episode": "f57455cda6f0",
-     "at": 3447,
-     "quote": "flour from white people. Whenever I had no food, I"
-    },
-    {
-     "episode": "ce27eba15bfc",
-     "at": 614,
-     "quote": "against these white people to make more money is. does"
-    }
-   ]
-  },
-  {
-   "phrase": "he started",
-   "count": 24,
-   "episodes": 10,
-   "z": 6.89,
-   "moments": [
-    {
-     "episode": "f57455cda6f0",
-     "at": 197,
-     "quote": "he started his cult? Probably not. But you know what?"
-    },
-    {
-     "episode": "d46805e5b8d4",
-     "at": 807,
-     "quote": "us joined his ministry until he started preaching outside the Bible."
-    }
-   ]
-  },
-  {
-   "phrase": "part two",
-   "count": 18,
-   "episodes": 7,
-   "z": 6.87,
-   "moments": [
-    {
-     "episode": "d46805e5b8d4",
-     "at": 854,
-     "quote": "I'll talk in part two about a little more of"
-    },
-    {
-     "episode": "7dfe703646ed",
-     "at": 4,
-     "quote": "Welcome back to Behind the Bastards. This is part two"
     }
    ]
   },
   {
    "phrase": "his dad",
-   "count": 19,
-   "episodes": 6,
-   "z": 6.78,
+   "count": 22,
+   "episodes": 7,
+   "z": 7.02,
    "moments": [
+    {
+     "episode": "63d04a0b8dca",
+     "at": 1398,
+     "quote": "because his dad was like the head man in his"
+    },
     {
      "episode": "f57455cda6f0",
      "at": 460,
      "quote": "his dad distilled illegal booze for Al Capone. He was"
-    },
-    {
-     "episode": "d46805e5b8d4",
-     "at": 459,
-     "quote": "his dad does not take them back. He doesn't have"
     }
    ]
   },
   {
-   "phrase": "we'll talk",
-   "count": 23,
+   "phrase": "his life",
+   "count": 27,
    "episodes": 7,
-   "z": 6.73,
+   "z": 6.79,
    "moments": [
+    {
+     "episode": "63d04a0b8dca",
+     "at": 1199,
+     "quote": "During his life, when he's in charge of a sizable"
+    },
+    {
+     "episode": "f57455cda6f0",
+     "at": 480,
+     "quote": "his life story, the KKK are the good guys. And"
+    }
+   ]
+  },
+  {
+   "phrase": "we'll talk about",
+   "count": 17,
+   "episodes": 6,
+   "z": 6.19,
+   "moments": [
+    {
+     "episode": "63d04a0b8dca",
+     "at": 202,
+     "quote": "who should definitely be there. And we'll talk about the"
+    },
     {
      "episode": "f57455cda6f0",
      "at": 2503,
      "quote": "We'll talk about it. He does say he's going to"
-    },
-    {
-     "episode": "d46805e5b8d4",
-     "at": 1797,
-     "quote": "We'll talk more about that in part two. And he's"
     }
    ]
   },
@@ -217,17 +199,35 @@
    "phrase": "we're back",
    "count": 20,
    "episodes": 10,
-   "z": 6.44,
+   "z": 6.1,
    "moments": [
+    {
+     "episode": "63d04a0b8dca",
+     "at": 1602,
+     "quote": "We're back. Oh, I'm so glad corruption is different in"
+    },
     {
      "episode": "f57455cda6f0",
      "at": 1646,
      "quote": "to these ads. And we're back. I hope you're all"
+    }
+   ]
+  },
+  {
+   "phrase": "jesus christ",
+   "count": 16,
+   "episodes": 5,
+   "z": 6.09,
+   "moments": [
+    {
+     "episode": "63d04a0b8dca",
+     "at": 226,
+     "quote": "himself the natural brother of Jesus Christ during the mid-1800s"
     },
     {
-     "episode": "d46805e5b8d4",
-     "at": 1518,
-     "quote": "or something. And we're back. So by no later than 2016,"
+     "episode": "f57455cda6f0",
+     "at": 1782,
+     "quote": "for the return of Jesus Christ, right? So he starts"
     }
    ]
   }
@@ -238,53 +238,48 @@
  "topics": [
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 40.0,
-   "vs_average": 1.66
-  },
-  {
-   "topic": "Business and money",
-   "per_10k": 36.4,
-   "vs_average": 1.37
+   "per_10k": 39.9,
+   "vs_average": 1.77
   },
   {
    "topic": "Family and relationships",
-   "per_10k": 36.0,
-   "vs_average": 1.16
+   "per_10k": 39.5,
+   "vs_average": 1.31
   },
   {
-   "topic": "Politics and government",
-   "per_10k": 23.6,
-   "vs_average": 1.81
-  },
-  {
-   "topic": "Crime and justice",
-   "per_10k": 20.5,
-   "vs_average": 1.68
+   "topic": "Business and money",
+   "per_10k": 33.5,
+   "vs_average": 1.28
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 18.8,
-   "vs_average": 2.09
+   "per_10k": 24.8,
+   "vs_average": 2.51
   },
   {
-   "topic": "Health and medicine",
-   "per_10k": 13.8,
-   "vs_average": 1.46
+   "topic": "Politics and government",
+   "per_10k": 24.7,
+   "vs_average": 2.03
   },
   {
-   "topic": "Sports",
-   "per_10k": 10.1,
-   "vs_average": 0.25
+   "topic": "Crime and justice",
+   "per_10k": 19.2,
+   "vs_average": 1.64
   },
   {
    "topic": "History",
-   "per_10k": 9.8,
-   "vs_average": 1.59
+   "per_10k": 13.7,
+   "vs_average": 2.21
   },
   {
-   "topic": "Technology and AI",
-   "per_10k": 7.3,
-   "vs_average": 0.54
+   "topic": "Health and medicine",
+   "per_10k": 13.5,
+   "vs_average": 1.43
+  },
+  {
+   "topic": "Sports",
+   "per_10k": 8.9,
+   "vs_average": 0.22
   },
   {
    "topic": "Food and drink",
@@ -292,22 +287,40 @@
    "vs_average": 0.73
   },
   {
+   "topic": "Technology and AI",
+   "per_10k": 5.1,
+   "vs_average": 0.35
+  },
+  {
    "topic": "Music",
-   "per_10k": 4.4,
-   "vs_average": 0.53
+   "per_10k": 4.0,
+   "vs_average": 0.45
   },
   {
    "topic": "Science",
-   "per_10k": 3.3,
-   "vs_average": 1.05
+   "per_10k": 3.7,
+   "vs_average": 1.06
   },
   {
    "topic": "Climate and environment",
    "per_10k": 1.8,
-   "vs_average": 0.72
+   "vs_average": 0.67
   }
  ],
  "episodes": [
+  {
+   "id": "63d04a0b8dca",
+   "title": "Part One: How Jesus Christ's Chinese Brother Killed 20 Million(+) People",
+   "date": "2026-12-01",
+   "link": "https://omny.fm/shows/behind-the-bastards/part-one-how-jesus-christs-chinese-brother-killed-20-million-people",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e5f91208-cc7e-4726-a312-ae280140ad11/4896edf6-e38f-4986-a20e-b511016cbfa0/audio.mp3?utm_source=Podcast&in_playlist=d64f756d-6d5e-4fae-b24f-ae280140ad36",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/4896edf6-e38f-4986-a20e-b511016cbfa0/transcript?format=WebVTT&t=1795990526",
+   "minutes": 77.4,
+   "words": 14913,
+   "wpm": 192.8,
+   "questions_per_100_sentences": 14.8,
+   "variety": 0.4752
+  },
   {
    "id": "f57455cda6f0",
    "title": "Part Two: Pastor Paul Mackenzie: Kenya's Doomsday Starvation Cult Leader",
@@ -424,19 +437,6 @@
    "wpm": 192.8,
    "questions_per_100_sentences": 9.8,
    "variety": 0.5019
-  },
-  {
-   "id": "2431cf3c9a4e",
-   "title": "Part One:  How Nuisance Streamers and Rage-Baiting Ate the Internet",
-   "date": "2026-10-20",
-   "link": "https://omny.fm/shows/behind-the-bastards/part-one-how-nuisance-streamers-and-rage-baiting-ate-the-internet",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e5f91208-cc7e-4726-a312-ae280140ad11/0d4ed69c-6d66-4f2d-b5a4-b4e8015a2bff/audio.mp3?utm_source=Podcast&in_playlist=d64f756d-6d5e-4fae-b24f-ae280140ad36",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/0d4ed69c-6d66-4f2d-b5a4-b4e8015a2bff/transcript?format=WebVTT&t=1792444201",
-   "minutes": 68.3,
-   "words": 13075,
-   "wpm": 191.4,
-   "questions_per_100_sentences": 12.8,
-   "variety": 0.4855
   }
  ]
 }

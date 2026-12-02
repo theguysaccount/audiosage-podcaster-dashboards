@@ -1,233 +1,233 @@
 {
  "slug": "the-herd",
  "name": "The Herd with Colin Cowherd",
- "updated": "2026-11-28",
- "built": "2026-11-28",
+ "updated": "2026-12-02",
+ "built": "2026-12-02",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/1508ddb2-0c9a-42f6-aafe-ae3300346aa9/bf391792-153e-41b3-9d3d-ae3300346ad8/podcast.rss",
  "website": "https://www.iheart.com/podcast/the-herd-w-colin-cowherd-27332740/",
  "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/1508ddb2-0c9a-42f6-aafe-ae3300346aa9/bf391792-153e-41b3-9d3d-ae3300346ad8/image.jpg?t=1788379017&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-11-23",
- "latest_episode": "2026-11-27",
- "words_analyzed": 67885,
- "pace_wpm": 174.2,
+ "first_episode": "2026-11-25",
+ "latest_episode": "2026-12-01",
+ "words_analyzed": 68047,
+ "pace_wpm": 174.5,
  "minutes_median": 41.8,
- "questions_per_100_sentences": 7.9,
- "variety": 0.4677,
+ "questions_per_100_sentences": 6.5,
+ "variety": 0.4774,
  "signature_phrases": [
   {
    "phrase": "fox sports radio",
-   "count": 85,
+   "count": 77,
    "episodes": 10,
-   "z": 18.07,
+   "z": 17.42,
    "moments": [
     {
-     "episode": "058d2a3236a7",
+     "episode": "ee06cc1343af",
      "at": 2,
      "quote": "catch us live every weekday on Fox Sports Radio and"
     },
     {
-     "episode": "978a71848d0e",
+     "episode": "2ddf658f28dd",
      "at": 2,
      "quote": "catch us live every weekday on Fox Sports Radio and"
-    }
-   ]
-  },
-  {
-   "phrase": "super bowl",
-   "count": 43,
-   "episodes": 9,
-   "z": 11.27,
-   "moments": [
-    {
-     "episode": "058d2a3236a7",
-     "at": 354,
-     "quote": "We got a Super Bowl not long ago. Our quarterback's"
-    },
-    {
-     "episode": "978a71848d0e",
-     "at": 1634,
-     "quote": "Like, we're just not sure. Guy's got a Super Bowl ring."
-    }
-   ]
-  },
-  {
-   "phrase": "green bay",
-   "count": 39,
-   "episodes": 8,
-   "z": 10.66,
-   "moments": [
-    {
-     "episode": "978a71848d0e",
-     "at": 643,
-     "quote": "There was questions about this stuff in green Bay. None"
-    },
-    {
-     "episode": "8e9d10347215",
-     "at": 2472,
-     "quote": "locker room. He thought he was still in Green Bay."
-    }
-   ]
-  },
-  {
-   "phrase": "josh allen",
-   "count": 29,
-   "episodes": 9,
-   "z": 10.58,
-   "moments": [
-    {
-     "episode": "058d2a3236a7",
-     "at": 809,
-     "quote": "thirties temperatures in Buffalo, low scoring affair, but it's Josh Allen."
-    },
-    {
-     "episode": "8e9d10347215",
-     "at": 1214,
-     "quote": "I don't know if anybody's noticed or not, Josh Allen"
-    }
-   ]
-  },
-  {
-   "phrase": "college football",
-   "count": 29,
-   "episodes": 8,
-   "z": 10.57,
-   "moments": [
-    {
-     "episode": "978a71848d0e",
-     "at": 2256,
-     "quote": "up this weekend in college football between Ohio State and Michigan."
-    },
-    {
-     "episode": "8e9d10347215",
-     "at": 155,
-     "quote": "you got rivalry weekend continued in college football. You get"
-    }
-   ]
-  },
-  {
-   "phrase": "last year",
-   "count": 44,
-   "episodes": 9,
-   "z": 10.31,
-   "moments": [
-    {
-     "episode": "058d2a3236a7",
-     "at": 1557,
-     "quote": "back to last year. And he thought, well, this is,"
-    },
-    {
-     "episode": "978a71848d0e",
-     "at": 500,
-     "quote": "was his last year it's why it's ending it's why"
-    }
-   ]
-  },
-  {
-   "phrase": "kansas city",
-   "count": 28,
-   "episodes": 6,
-   "z": 10.0,
-   "moments": [
-    {
-     "episode": "978a71848d0e",
-     "at": 1399,
-     "quote": "against the Chiefs earlier this year. Kansas City had, what,"
-    },
-    {
-     "episode": "387edf0ea89d",
-     "at": 1228,
-     "quote": "like Kansas City, three days prep and you're on the road,"
-    }
-   ]
-  },
-  {
-   "phrase": "locker room",
-   "count": 23,
-   "episodes": 5,
-   "z": 9.48,
-   "moments": [
-    {
-     "episode": "978a71848d0e",
-     "at": 172,
-     "quote": "down on in the locker room. And everybody's literally, it"
-    },
-    {
-     "episode": "8e9d10347215",
-     "at": 1824,
-     "quote": "that locker room, I think this is going to get"
     }
    ]
   },
   {
    "phrase": "aaron rodgers",
-   "count": 46,
-   "episodes": 8,
-   "z": 9.4,
+   "count": 45,
+   "episodes": 9,
+   "z": 12.0,
    "moments": [
     {
-     "episode": "978a71848d0e",
-     "at": 129,
-     "quote": "here was Aaron Rodgers a couple of days ago on"
+     "episode": "ee06cc1343af",
+     "at": 988,
+     "quote": "and Aaron Rodgers, everybody's taking sides. Everybody's very emotional."
     },
     {
-     "episode": "8e9d10347215",
-     "at": 2208,
-     "quote": "let's just say... That what Aaron Rodgers laid out on"
+     "episode": "2ddf658f28dd",
+     "at": 731,
+     "quote": "So the Aaron Rodgers thing, I mean, I think I"
     }
    ]
   },
   {
-   "phrase": "brock purdy",
-   "count": 28,
-   "episodes": 7,
-   "z": 9.29,
+   "phrase": "college football",
+   "count": 33,
+   "episodes": 9,
+   "z": 11.44,
    "moments": [
     {
-     "episode": "e68ea0dd3b08",
-     "at": 1859,
-     "quote": "Brock Purdy will not practice today."
+     "episode": "ee06cc1343af",
+     "at": 394,
+     "quote": "be a key indicator. It's not the final college football"
     },
     {
-     "episode": "387edf0ea89d",
-     "at": 1406,
-     "quote": "Brandon Ayuk, the Niners, Shani, Brock Purdy. That's like any,"
+     "episode": "2ddf658f28dd",
+     "at": 2076,
+     "quote": "let's go to college football."
+    }
+   ]
+  },
+  {
+   "phrase": "mike mccarthy",
+   "count": 37,
+   "episodes": 8,
+   "z": 11.11,
+   "moments": [
+    {
+     "episode": "ee06cc1343af",
+     "at": 895,
+     "quote": "Mike McCarthy spoke yesterday. That's around the corner."
+    },
+    {
+     "episode": "2ddf658f28dd",
+     "at": 842,
+     "quote": "Mike McCarthy and say, if you don't give up play calling,"
+    }
+   ]
+  },
+  {
+   "phrase": "locker room",
+   "count": 30,
+   "episodes": 8,
+   "z": 10.77,
+   "moments": [
+    {
+     "episode": "ee06cc1343af",
+     "at": 1130,
+     "quote": "has presence in the locker room. He's very well-respected. has"
+    },
+    {
+     "episode": "2ddf658f28dd",
+     "at": 745,
+     "quote": "a couple of Packer players in the locker room in"
+    }
+   ]
+  },
+  {
+   "phrase": "ohio state",
+   "count": 25,
+   "episodes": 6,
+   "z": 9.86,
+   "moments": [
+    {
+     "episode": "ee06cc1343af",
+     "at": 569,
+     "quote": "And if you look at USC's last three games, Ohio State, Indiana, UCLA,"
+    },
+    {
+     "episode": "7a89510e6da8",
+     "at": 401,
+     "quote": "him in position. Ohio State, remember that Big Ten championship game?"
     }
    ]
   },
   {
    "phrase": "us live",
-   "count": 20,
+   "count": 22,
    "episodes": 10,
-   "z": 8.9,
+   "z": 9.1,
    "moments": [
     {
-     "episode": "058d2a3236a7",
+     "episode": "ee06cc1343af",
      "at": 2,
      "quote": "catch us live every weekday on Fox Sports Radio and"
     },
     {
-     "episode": "978a71848d0e",
+     "episode": "2ddf658f28dd",
      "at": 2,
      "quote": "catch us live every weekday on Fox Sports Radio and"
     }
    ]
   },
   {
-   "phrase": "tony fusco",
-   "count": 20,
+   "phrase": "last year",
+   "count": 35,
    "episodes": 10,
-   "z": 8.76,
+   "z": 8.98,
    "moments": [
     {
-     "episode": "058d2a3236a7",
-     "at": 734,
-     "quote": "the Paulie and Tony Fusco show. Fox Sports Radio asked"
+     "episode": "ee06cc1343af",
+     "at": 685,
+     "quote": "there's no proof in the last two years. Remember, last year,"
     },
     {
-     "episode": "978a71848d0e",
-     "at": 949,
-     "quote": "the Paulie and Tony Fusco show. Fox Sports Radio asked"
+     "episode": "2ddf658f28dd",
+     "at": 122,
+     "quote": "years combined. Last year, they'd get leads they couldn't hold them."
+    }
+   ]
+  },
+  {
+   "phrase": "live every",
+   "count": 20,
+   "episodes": 10,
+   "z": 8.8,
+   "moments": [
+    {
+     "episode": "ee06cc1343af",
+     "at": 2,
+     "quote": "catch us live every weekday on Fox Sports Radio and"
+    },
+    {
+     "episode": "2ddf658f28dd",
+     "at": 2,
+     "quote": "catch us live every weekday on Fox Sports Radio and"
+    }
+   ]
+  },
+  {
+   "phrase": "ben johnson",
+   "count": 19,
+   "episodes": 6,
+   "z": 8.68,
+   "moments": [
+    {
+     "episode": "ee06cc1343af",
+     "at": 1672,
+     "quote": "I mean, Ben Johnson, why did he take the Bears job?"
+    },
+    {
+     "episode": "2ddf658f28dd",
+     "at": 1306,
+     "quote": "tools in the world. Ben Johnson obviously is going to"
+    }
+   ]
+  },
+  {
+   "phrase": "super bowl",
+   "count": 31,
+   "episodes": 9,
+   "z": 8.63,
+   "moments": [
+    {
+     "episode": "ee06cc1343af",
+     "at": 119,
+     "quote": "won a Super Bowl. Now, I'm not saying both don't"
+    },
+    {
+     "episode": "2ddf658f28dd",
+     "at": 241,
+     "quote": "eventually it may not be to the Super Bowl but"
+    }
+   ]
+  },
+  {
+   "phrase": "green bay",
+   "count": 25,
+   "episodes": 7,
+   "z": 8.6,
+   "moments": [
+    {
+     "episode": "2ddf658f28dd",
+     "at": 747,
+     "quote": "green Bay and, you know, they'd say, Aaron, you get"
+    },
+    {
+     "episode": "7a89510e6da8",
+     "at": 1150,
+     "quote": "in Green Bay. He was 24. He was sitting behind"
     }
    ]
   }
@@ -238,76 +238,154 @@
  "topics": [
   {
    "topic": "Sports",
-   "per_10k": 199.3,
-   "vs_average": 4.92
-  },
-  {
-   "topic": "Movies, TV and entertainment",
-   "per_10k": 14.9,
-   "vs_average": 0.62
-  },
-  {
-   "topic": "Business and money",
-   "per_10k": 10.6,
-   "vs_average": 0.4
-  },
-  {
-   "topic": "Family and relationships",
-   "per_10k": 8.4,
-   "vs_average": 0.27
+   "per_10k": 201.8,
+   "vs_average": 5.06
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 6.2,
-   "vs_average": 0.46
+   "per_10k": 11.8,
+   "vs_average": 0.81
   },
   {
-   "topic": "Climate and environment",
-   "per_10k": 3.7,
-   "vs_average": 1.52
+   "topic": "Movies, TV and entertainment",
+   "per_10k": 11.3,
+   "vs_average": 0.5
   },
   {
-   "topic": "Politics and government",
-   "per_10k": 2.7,
-   "vs_average": 0.2
+   "topic": "Business and money",
+   "per_10k": 7.8,
+   "vs_average": 0.3
+  },
+  {
+   "topic": "Family and relationships",
+   "per_10k": 6.8,
+   "vs_average": 0.22
   },
   {
    "topic": "Food and drink",
-   "per_10k": 2.7,
-   "vs_average": 0.27
+   "per_10k": 2.8,
+   "vs_average": 0.29
+  },
+  {
+   "topic": "Climate and environment",
+   "per_10k": 2.6,
+   "vs_average": 0.98
+  },
+  {
+   "topic": "Politics and government",
+   "per_10k": 2.5,
+   "vs_average": 0.21
   },
   {
    "topic": "History",
-   "per_10k": 2.5,
-   "vs_average": 0.4
-  },
-  {
-   "topic": "Religion and spirituality",
-   "per_10k": 2.2,
-   "vs_average": 0.25
-  },
-  {
-   "topic": "Crime and justice",
-   "per_10k": 1.8,
-   "vs_average": 0.14
-  },
-  {
-   "topic": "Science",
-   "per_10k": 1.5,
-   "vs_average": 0.47
+   "per_10k": 2.1,
+   "vs_average": 0.33
   },
   {
    "topic": "Health and medicine",
+   "per_10k": 1.8,
+   "vs_average": 0.19
+  },
+  {
+   "topic": "Science",
+   "per_10k": 1.3,
+   "vs_average": 0.38
+  },
+  {
+   "topic": "Crime and justice",
    "per_10k": 1.2,
-   "vs_average": 0.12
+   "vs_average": 0.1
+  },
+  {
+   "topic": "Religion and spirituality",
+   "per_10k": 0.9,
+   "vs_average": 0.09
   },
   {
    "topic": "Music",
-   "per_10k": 0.7,
-   "vs_average": 0.09
+   "per_10k": 0.6,
+   "vs_average": 0.07
   }
  ],
  "episodes": [
+  {
+   "id": "ee06cc1343af",
+   "title": "THE HERD – HOUR 1 – Baker Mayfield struggling | College Football Playoff Debate",
+   "date": "2026-12-01",
+   "link": "https://omny.fm/shows/the-herd-with-colin-cowherd/the-herd-hour-1-baker-mayfield-struggling-college-football-playoff-debate",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/1508ddb2-0c9a-42f6-aafe-ae3300346aa9/d71c93fe-a5bf-4462-8cae-b5130151982c/audio.mp3?utm_source=Podcast&in_playlist=bf391792-153e-41b3-9d3d-ae3300346ad8",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/d71c93fe-a5bf-4462-8cae-b5130151982c/transcript?format=WebVTT&t=1796157235",
+   "minutes": 42.7,
+   "words": 7235,
+   "wpm": 169.3,
+   "questions_per_100_sentences": 6.1,
+   "variety": 0.4785
+  },
+  {
+   "id": "2ddf658f28dd",
+   "title": "THE HERD – HOUR 2 – Herd Hierarchy: #1 49ers, #5 Chiefs | Nick Wright: Aaron Rodgers attempted a coup & failed",
+   "date": "2026-12-01",
+   "link": "https://omny.fm/shows/the-herd-with-colin-cowherd/the-herd-hour-2-herd-hierarchy-1-49ers-5-chiefs-nick-wright-aaron-rodgers-attempted-a-coup-failed",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/1508ddb2-0c9a-42f6-aafe-ae3300346aa9/54185d58-0226-4afd-a613-b51301530500/audio.mp3?utm_source=Podcast&in_playlist=bf391792-153e-41b3-9d3d-ae3300346ad8",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/54185d58-0226-4afd-a613-b51301530500/transcript?format=WebVTT&t=1796157456",
+   "minutes": 41.6,
+   "words": 7243,
+   "wpm": 174.0,
+   "questions_per_100_sentences": 6.0,
+   "variety": 0.4857
+  },
+  {
+   "id": "7a89510e6da8",
+   "title": "THE HERD – HOUR 3 – Fernando Mendoza has ELITE toughness",
+   "date": "2026-12-01",
+   "link": "https://omny.fm/shows/the-herd-with-colin-cowherd/the-herd-hour-3-fernando-mendoza-has-elite-toughness",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/1508ddb2-0c9a-42f6-aafe-ae3300346aa9/68934aee-90d6-420c-b472-b5130153da49/audio.mp3?utm_source=Podcast&in_playlist=bf391792-153e-41b3-9d3d-ae3300346ad8",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/68934aee-90d6-420c-b472-b5130153da49/transcript?format=WebVTT&t=1796157621",
+   "minutes": 31.9,
+   "words": 5966,
+   "wpm": 186.9,
+   "questions_per_100_sentences": 6.9,
+   "variety": 0.4771
+  },
+  {
+   "id": "6c67b427c1cf",
+   "title": "THE HERD – HOUR 3 – Greg Olsen: Kyle Shanahan is the Coach of the Year",
+   "date": "2026-11-30",
+   "link": "https://omny.fm/shows/the-herd-with-colin-cowherd/the-herd-hour-3-greg-olsen-kyle-shanahan-is-the-coach-of-the-year",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/1508ddb2-0c9a-42f6-aafe-ae3300346aa9/268e998d-ee8c-4d4d-8261-b5120152c554/audio.mp3?utm_source=Podcast&in_playlist=bf391792-153e-41b3-9d3d-ae3300346ad8",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/268e998d-ee8c-4d4d-8261-b5120152c554/transcript?format=WebVTT&t=1796070989",
+   "minutes": 32.8,
+   "words": 6212,
+   "wpm": 189.1,
+   "questions_per_100_sentences": 5.2,
+   "variety": 0.4799
+  },
+  {
+   "id": "08a52a46cebf",
+   "title": "THE HERD – HOUR 1 – 49ers are a juggernaut | Giants 4th quarter comeback",
+   "date": "2026-11-30",
+   "link": "https://omny.fm/shows/the-herd-with-colin-cowherd/the-herd-hour-1-49ers-are-a-juggernaut-giants-4th-quarter-comeback",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/1508ddb2-0c9a-42f6-aafe-ae3300346aa9/8342f148-44d0-44c1-ba27-b51201514d46/audio.mp3?utm_source=Podcast&in_playlist=bf391792-153e-41b3-9d3d-ae3300346ad8",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/8342f148-44d0-44c1-ba27-b51201514d46/transcript?format=WebVTT&t=1796070784",
+   "minutes": 41.9,
+   "words": 7328,
+   "wpm": 175.0,
+   "questions_per_100_sentences": 5.2,
+   "variety": 0.4911
+  },
+  {
+   "id": "fea082def48a",
+   "title": "THE HERD – HOUR 2 – Colin was right about Aaron Rodgers | Lincoln Riley on why USC should be in the playoff",
+   "date": "2026-11-30",
+   "link": "https://omny.fm/shows/the-herd-with-colin-cowherd/the-herd-hour-2-colin-was-right-about-aaron-rodgers-lincoln-riley-on-why-usc-should-be-in-the-playoff",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/1508ddb2-0c9a-42f6-aafe-ae3300346aa9/3c276cbe-bfbb-4396-bd7d-b51201521f74/audio.mp3?utm_source=Podcast&in_playlist=bf391792-153e-41b3-9d3d-ae3300346ad8",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/3c276cbe-bfbb-4396-bd7d-b51201521f74/transcript?format=WebVTT&t=1796070930",
+   "minutes": 40.9,
+   "words": 7753,
+   "wpm": 189.4,
+   "questions_per_100_sentences": 6.0,
+   "variety": 0.4776
+  },
   {
    "id": "058d2a3236a7",
    "title": "THE HERD - HOUR 1 - Let’s Compare L’s",
@@ -359,84 +437,6 @@
    "wpm": 178.8,
    "questions_per_100_sentences": 8.6,
    "variety": 0.4769
-  },
-  {
-   "id": "387edf0ea89d",
-   "title": "THE HERD – HOUR 1 – Aaron Rodgers BENCHED | Patrick Mahomes vs Josh Allen",
-   "date": "2026-11-25",
-   "link": "https://omny.fm/shows/the-herd-with-colin-cowherd/the-herd-hour-1-aaron-rodgers-benched-patrick-mahomes-vs-josh-allen",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/1508ddb2-0c9a-42f6-aafe-ae3300346aa9/57d172aa-83b6-4035-bad9-b50d015471ec/audio.mp3?utm_source=Podcast&in_playlist=bf391792-153e-41b3-9d3d-ae3300346ad8",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/57d172aa-83b6-4035-bad9-b50d015471ec/transcript?format=WebVTT&t=1795639728",
-   "minutes": 41.7,
-   "words": 6992,
-   "wpm": 167.8,
-   "questions_per_100_sentences": 5.8,
-   "variety": 0.4793
-  },
-  {
-   "id": "5ccb41b77f6b",
-   "title": "THE HERD – HOUR 2 – Blazing 5: Bears at Lions, Chiefs at Bills, Giants at Colts | Josh Allen vs Chiefs Defense",
-   "date": "2026-11-25",
-   "link": "https://omny.fm/shows/the-herd-with-colin-cowherd/the-herd-hour-2-blazing-5-bears-at-lions-chiefs-at-bills-giants-at-colts-josh-allen-vs-chiefs-defense",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/1508ddb2-0c9a-42f6-aafe-ae3300346aa9/47d0b4e2-4b8f-485e-9315-b50d01554e02/audio.mp3?utm_source=Podcast&in_playlist=bf391792-153e-41b3-9d3d-ae3300346ad8",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/47d0b4e2-4b8f-485e-9315-b50d01554e02/transcript?format=WebVTT&t=1795639751",
-   "minutes": 40.7,
-   "words": 7359,
-   "wpm": 180.9,
-   "questions_per_100_sentences": 5.0,
-   "variety": 0.4704
-  },
-  {
-   "id": "d48d8868337c",
-   "title": "THE HERD – HOUR 2 – Herd Hierarchy: #1 49ers, #2 Broncos, #9 Giants | Nick Wright on Patrick Mahomes vs Josh Allen",
-   "date": "2026-11-24",
-   "link": "https://omny.fm/shows/the-herd-with-colin-cowherd/the-herd-hour-2-herd-hierarchy-1-49ers-2-broncos-9-giants-nick-wright-on-patrick-mahomes-vs-josh-allen",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/1508ddb2-0c9a-42f6-aafe-ae3300346aa9/fb4ac184-61f5-4c66-b678-b50c0159c31e/audio.mp3?utm_source=Podcast&in_playlist=bf391792-153e-41b3-9d3d-ae3300346ad8",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/fb4ac184-61f5-4c66-b678-b50c0159c31e/transcript?format=WebVTT&t=1795554445",
-   "minutes": 42.8,
-   "words": 7464,
-   "wpm": 174.5,
-   "questions_per_100_sentences": 4.8,
-   "variety": 0.4869
-  },
-  {
-   "id": "3e8255cc8e74",
-   "title": "THE HERD – HOUR 1 – Bengals Blow It vs Commanders | Bears Built A Juggernaut",
-   "date": "2026-11-24",
-   "link": "https://omny.fm/shows/the-herd-with-colin-cowherd/the-herd-hour-1-bengals-blow-it-vs-commanders-bears-built-a-juggernaut",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/1508ddb2-0c9a-42f6-aafe-ae3300346aa9/73225ed8-5324-4a49-8dfc-b50c01590fc6/audio.mp3?utm_source=Podcast&in_playlist=bf391792-153e-41b3-9d3d-ae3300346ad8",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/73225ed8-5324-4a49-8dfc-b50c01590fc6/transcript?format=WebVTT&t=1795554413",
-   "minutes": 42.8,
-   "words": 7448,
-   "wpm": 174.0,
-   "questions_per_100_sentences": 5.6,
-   "variety": 0.491
-  },
-  {
-   "id": "14765765c63c",
-   "title": "THE HERD – HOUR 3 – Robert Griffin III: Brock Purdy Can Succeed Without Shanahan Now",
-   "date": "2026-11-24",
-   "link": "https://omny.fm/shows/the-herd-with-colin-cowherd/the-herd-hour-3-robert-griffin-iii-brock-purdy-can-succeed-without-shanahan-now",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/1508ddb2-0c9a-42f6-aafe-ae3300346aa9/23809e0c-056c-415d-b79d-b50c015b29bc/audio.mp3?utm_source=Podcast&in_playlist=bf391792-153e-41b3-9d3d-ae3300346ad8",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/23809e0c-056c-415d-b79d-b50c015b29bc/transcript?format=WebVTT&t=1795554457",
-   "minutes": 33.2,
-   "words": 6079,
-   "wpm": 183.2,
-   "questions_per_100_sentences": 9.9,
-   "variety": 0.4627
-  },
-  {
-   "id": "96e75f5dbb57",
-   "title": "THE HERD – HOUR 3 – Steve Young on Brock Purdy & Caleb Williams",
-   "date": "2026-11-23",
-   "link": "https://omny.fm/shows/the-herd-with-colin-cowherd/the-herd-hour-3-steve-young-on-brock-purdy-caleb-williams",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/1508ddb2-0c9a-42f6-aafe-ae3300346aa9/c6ee64f7-ecd1-4c3b-af66-b50b0151433f/audio.mp3?utm_source=Podcast&in_playlist=bf391792-153e-41b3-9d3d-ae3300346ad8",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/c6ee64f7-ecd1-4c3b-af66-b50b0151433f/transcript?format=WebVTT&t=1795466081",
-   "minutes": 33.9,
-   "words": 6233,
-   "wpm": 183.8,
-   "questions_per_100_sentences": 8.2,
-   "variety": 0.4606
   }
  ]
 }

@@ -1,71 +1,71 @@
 {
  "slug": "the-diary-of-a-ceo",
  "name": "The Diary of a CEO",
- "updated": "2026-11-28",
- "built": "2026-11-28",
+ "updated": "2026-12-02",
+ "built": "2026-12-02",
  "feed": "https://rss2.flightcast.com/xmsftuzjjykcmqwolaqn6mdn",
  "website": "https://steven.com/",
  "image": "https://assets.flightcast.com/workspaces/edpmsc3wdznn1aa2txug5e3p/podcasts/xmsftuzjjykcmqwolaqn6mdn/cs9v0tiwz4lv6yfo3vt6q6dx.png",
  "episodes_analyzed": 10,
- "first_episode": "2026-10-26",
- "latest_episode": "2026-11-26",
- "words_analyzed": 176281,
+ "first_episode": "2026-10-29",
+ "latest_episode": "2026-11-30",
+ "words_analyzed": 180773,
  "pace_wpm": 171.6,
- "minutes_median": 98.9,
- "questions_per_100_sentences": 11.6,
+ "minutes_median": 103.3,
+ "questions_per_100_sentences": 11.5,
  "variety": 0.4495,
  "signature_phrases": [
   {
    "phrase": "united states",
-   "count": 100,
+   "count": 98,
    "episodes": 8,
-   "z": 13.76,
+   "z": 13.32,
    "moments": [
+    {
+     "episode": "15b30c3bf61d",
+     "at": 4468,
+     "quote": "…we've had and hackings we've had are the AI escaping and implanting itself in the infrastructure of the United States."
+    },
     {
      "episode": "db034d0903f9",
      "at": 351,
      "quote": "The fact that you travel to the United States, there's two different states that pulled your information and sold it…"
-    },
-    {
-     "episode": "e224a68aab01",
-     "at": 4,
-     "quote": "In the history of the United States, no sector has ever been this big."
     }
    ]
   },
   {
    "phrase": "president trump",
-   "count": 38,
-   "episodes": 5,
-   "z": 8.94,
+   "count": 40,
+   "episodes": 6,
+   "z": 9.08,
    "moments": [
+    {
+     "episode": "15b30c3bf61d",
+     "at": 89,
+     "quote": "President Trump and Xi Jinping together could maybe solve the whole problem with a stroke of a pen."
+    },
     {
      "episode": "e224a68aab01",
      "at": 2128,
      "quote": "To get that done, I don't go to President Trump."
-    },
-    {
-     "episode": "71551ca49051",
-     "at": 5064,
-     "quote": "It's an interesting idea that Israel might be sort of controlling President Trump."
     }
    ]
   },
   {
-   "phrase": "years old",
-   "count": 70,
-   "episodes": 10,
-   "z": 8.32,
+   "phrase": "what happens",
+   "count": 49,
+   "episodes": 9,
+   "z": 7.8,
    "moments": [
     {
-     "episode": "db034d0903f9",
-     "at": 31,
-     "quote": "Because when I was nine years old, I joined hacking forums and there's not much that I haven't seen yet…"
+     "episode": "15b30c3bf61d",
+     "at": 49,
+     "quote": "And so the question is what happens if the AIs do 50 years of AI research in three months?"
     },
     {
-     "episode": "e224a68aab01",
-     "at": 44,
-     "quote": "…what happened to you and your wife, Valerie, when you were 35 years old, the loss of your son, Max."
+     "episode": "db034d0903f9",
+     "at": 1106,
+     "quote": "…they felt great, but what ended up happening is what happens to everybody, you find out that you wake up…"
     }
    ]
   },
@@ -73,7 +73,7 @@
    "phrase": "world war",
    "count": 36,
    "episodes": 4,
-   "z": 7.58,
+   "z": 7.15,
    "moments": [
     {
      "episode": "71551ca49051",
@@ -88,20 +88,74 @@
    ]
   },
   {
+   "phrase": "years old",
+   "count": 62,
+   "episodes": 10,
+   "z": 7.06,
+   "moments": [
+    {
+     "episode": "15b30c3bf61d",
+     "at": 4645,
+     "quote": "I founded my first company at 21 years old, and honestly, the pressure can be immense."
+    },
+    {
+     "episode": "db034d0903f9",
+     "at": 31,
+     "quote": "Because when I was nine years old, I joined hacking forums and there's not much that I haven't seen yet…"
+    }
+   ]
+  },
+  {
    "phrase": "most important",
    "count": 26,
    "episodes": 10,
-   "z": 7.23,
+   "z": 6.88,
    "moments": [
+    {
+     "episode": "15b30c3bf61d",
+     "at": 3504,
+     "quote": "Sam is saying that this is the most important thing OpenAI has published in a while."
+    },
     {
      "episode": "db034d0903f9",
      "at": 5723,
      "quote": "But I think the most important thing,"
+    }
+   ]
+  },
+  {
+   "phrase": "elon musk",
+   "count": 22,
+   "episodes": 6,
+   "z": 6.71,
+   "moments": [
+    {
+     "episode": "15b30c3bf61d",
+     "at": 395,
+     "quote": "…and many other very smart people in 2015, more than 10 years ago, including Elon Musk is in that photo."
     },
     {
      "episode": "e224a68aab01",
-     "at": 1104,
-     "quote": "I mean, let's focus on the two most important of the new companies, which would be Anthropic and OpenAI."
+     "at": 2735,
+     "quote": "…from Anthropic, Mark from Meta, Greg from OpenAI, and Elon Musk and Jensen Hyal went to the White House to…"
+    }
+   ]
+  },
+  {
+   "phrase": "donald trump",
+   "count": 23,
+   "episodes": 6,
+   "z": 6.51,
+   "moments": [
+    {
+     "episode": "15b30c3bf61d",
+     "at": 1798,
+     "quote": "I think I've got a video here of Donald Trump, which I'll throw up on the screen, reflecting on his…"
+    },
+    {
+     "episode": "e224a68aab01",
+     "at": 2735,
+     "quote": "…Jensen Hyal went to the White House to speak to Donald Trump and they signed this deal with Donald Trump."
     }
    ]
   },
@@ -109,89 +163,35 @@
    "phrase": "your brain",
    "count": 20,
    "episodes": 6,
-   "z": 6.55,
+   "z": 6.34,
    "moments": [
+    {
+     "episode": "15b30c3bf61d",
+     "at": 4680,
+     "quote": "With Function, you can check your brain health, your aging, your stress, and so much more."
+    },
     {
      "episode": "e5b86cd7cb00",
      "at": 70,
      "quote": "But if you really want to seduce your target, you need to program your brain to like this person."
-    },
-    {
-     "episode": "145d5dd50150",
-     "at": 160,
-     "quote": "…some magic development in the world of neuroscience that will save you when your brain isn't working like it should."
     }
    ]
   },
   {
-   "phrase": "what happens",
-   "count": 43,
-   "episodes": 9,
-   "z": 6.05,
+   "phrase": "ai companies",
+   "count": 18,
+   "episodes": 5,
+   "z": 6.15,
    "moments": [
+    {
+     "episode": "15b30c3bf61d",
+     "at": 841,
+     "quote": "…building AI and say it's unsustainable, and that all these AI companies are subsidizing our usage and that won't last."
+    },
     {
      "episode": "db034d0903f9",
-     "at": 1106,
-     "quote": "…they felt great, but what ended up happening is what happens to everybody, you find out that you wake up…"
-    },
-    {
-     "episode": "e224a68aab01",
-     "at": 206,
-     "quote": "So what happens in the pre-regulated world is you get like manias."
-    }
-   ]
-  },
-  {
-   "phrase": "donald trump",
-   "count": 21,
-   "episodes": 5,
-   "z": 6.02,
-   "moments": [
-    {
-     "episode": "e224a68aab01",
-     "at": 2735,
-     "quote": "…Jensen Hyal went to the White House to speak to Donald Trump and they signed this deal with Donald Trump."
-    },
-    {
-     "episode": "71551ca49051",
-     "at": 3028,
-     "quote": "You know, Donald Trump thinks that people who don't like him are fake news, right?"
-    }
-   ]
-  },
-  {
-   "phrase": "elon musk",
-   "count": 16,
-   "episodes": 5,
-   "z": 5.83,
-   "moments": [
-    {
-     "episode": "e224a68aab01",
-     "at": 2735,
-     "quote": "…from Anthropic, Mark from Meta, Greg from OpenAI, and Elon Musk and Jensen Hyal went to the White House to…"
-    },
-    {
-     "episode": "71551ca49051",
-     "at": 406,
-     "quote": "Elon Musk is a Republican, put over $400 million into this campaign."
-    }
-   ]
-  },
-  {
-   "phrase": "around the world",
-   "count": 17,
-   "episodes": 7,
-   "z": 5.69,
-   "moments": [
-    {
-     "episode": "db034d0903f9",
-     "at": 2364,
-     "quote": "Just on that point then, because we all gallivant around the world connecting to Wi-Fi networks."
-    },
-    {
-     "episode": "71551ca49051",
-     "at": 4201,
-     "quote": "into right-wing parties around the world, terrible parties."
+     "at": 1710,
+     "quote": "So we're working on all these companies, especially AI companies, are trying to find what's called Artificial General Intelligence, or…"
     }
    ]
   },
@@ -199,17 +199,17 @@
    "phrase": "important thing",
    "count": 15,
    "episodes": 8,
-   "z": 5.66,
+   "z": 5.49,
    "moments": [
+    {
+     "episode": "15b30c3bf61d",
+     "at": 3504,
+     "quote": "Sam is saying that this is the most important thing OpenAI has published in a while."
+    },
     {
      "episode": "db034d0903f9",
      "at": 1329,
      "quote": "…to do is freeze your credit and credit is an important thing to me in particular and to most people."
-    },
-    {
-     "episode": "71551ca49051",
-     "at": 5257,
-     "quote": "And I think that, for me, is the most important thing."
     }
    ]
   },
@@ -217,7 +217,7 @@
    "phrase": "what's called",
    "count": 15,
    "episodes": 4,
-   "z": 5.61,
+   "z": 5.41,
    "moments": [
     {
      "episode": "db034d0903f9",
@@ -237,83 +237,96 @@
  "guests": [],
  "topics": [
   {
-   "topic": "Business and money",
-   "per_10k": 56.1,
-   "vs_average": 2.11
+   "topic": "Technology and AI",
+   "per_10k": 51.2,
+   "vs_average": 3.52
   },
   {
-   "topic": "Technology and AI",
-   "per_10k": 38.7,
-   "vs_average": 2.88
+   "topic": "Business and money",
+   "per_10k": 51.2,
+   "vs_average": 1.95
   },
   {
    "topic": "Politics and government",
-   "per_10k": 32.9,
-   "vs_average": 2.52
+   "per_10k": 32.6,
+   "vs_average": 2.68
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 28.5,
+   "per_10k": 28.4,
    "vs_average": 3.01
   },
   {
    "topic": "Family and relationships",
-   "per_10k": 28.4,
-   "vs_average": 0.91
+   "per_10k": 25.1,
+   "vs_average": 0.84
   },
   {
    "topic": "History",
-   "per_10k": 14.9,
-   "vs_average": 2.4
-  },
-  {
-   "topic": "Sports",
-   "per_10k": 11.9,
-   "vs_average": 0.29
-  },
-  {
-   "topic": "Movies, TV and entertainment",
-   "per_10k": 11.7,
-   "vs_average": 0.49
+   "per_10k": 14.7,
+   "vs_average": 2.37
   },
   {
    "topic": "Crime and justice",
-   "per_10k": 11.3,
-   "vs_average": 0.92
+   "per_10k": 11.5,
+   "vs_average": 0.98
   },
   {
-   "topic": "Religion and spirituality",
-   "per_10k": 8.5,
-   "vs_average": 0.94
-  },
-  {
-   "topic": "Food and drink",
-   "per_10k": 4.8,
-   "vs_average": 0.5
+   "topic": "Movies, TV and entertainment",
+   "per_10k": 11.1,
+   "vs_average": 0.49
   },
   {
    "topic": "Science",
-   "per_10k": 4.7,
-   "vs_average": 1.5
+   "per_10k": 8.2,
+   "vs_average": 2.36
+  },
+  {
+   "topic": "Religion and spirituality",
+   "per_10k": 8.0,
+   "vs_average": 0.81
+  },
+  {
+   "topic": "Sports",
+   "per_10k": 7.1,
+   "vs_average": 0.18
+  },
+  {
+   "topic": "Food and drink",
+   "per_10k": 4.3,
+   "vs_average": 0.44
   },
   {
    "topic": "Climate and environment",
    "per_10k": 2.8,
-   "vs_average": 1.15
+   "vs_average": 1.03
   },
   {
    "topic": "Music",
    "per_10k": 0.6,
-   "vs_average": 0.07
+   "vs_average": 0.06
   }
  ],
  "episodes": [
   {
+   "id": "15b30c3bf61d",
+   "title": "Are We Building The Last Thing Humanity Will Ever Create? | Nate Soares",
+   "date": "2026-11-30",
+   "link": null,
+   "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M8ATTNEJNH9PEBAS9ZJASH81.mp3?fcv=tsdzexawsgy5r2d2mhi7yfzc",
+   "transcript": "https://rss.flightcast.com/transcripts/01M8ATTNEJNH9PEBAS9ZJASH81.vtt",
+   "minutes": 122.9,
+   "words": 22684,
+   "wpm": 184.6,
+   "questions_per_100_sentences": 11.7,
+   "variety": 0.434
+  },
+  {
    "id": "db034d0903f9",
-   "title": "Ethical Hacker Ryan Montgomery: 3 Ways to Stop Getting Hacked",
+   "title": "Are You Being Watched Right Now? The Hidden Cameras In Your Home!",
    "date": "2026-11-26",
    "link": null,
-   "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M73NYBZWRP2M8SXW5W2ZHVSP.mp3?fcv=ey4r339rdswhv3aax10njhwn",
+   "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M73NYBZWRP2M8SXW5W2ZHVSP.mp3?fcv=hq7hltylolg3timzbut3bcgx",
    "transcript": "https://rss.flightcast.com/transcripts/01M73NYBZWRP2M8SXW5W2ZHVSP.vtt",
    "minutes": 105.1,
    "words": 21303,
@@ -336,10 +349,10 @@
   },
   {
    "id": "71551ca49051",
-   "title": "Bernie Sanders: Why He Says Netanyahu Pushed Trump Into the Iran War",
+   "title": "Senator Bernie Sanders: Iran Wasn't Trump's Idea. Someone Else Pushed Him Into It!",
    "date": "2026-11-19",
    "link": null,
-   "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M719PD9WR55Y9X87NSQTFMXH.mp3?fcv=dxfmthh2zbd1xmds6jgkuewd",
+   "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M719PD9WR55Y9X87NSQTFMXH.mp3?fcv=n4hbseurji6d6rfoiebcd0uk",
    "transcript": "https://rss.flightcast.com/transcripts/01M719PD9WR55Y9X87NSQTFMXH.vtt",
    "minutes": 89.4,
    "words": 16622,
@@ -349,10 +362,10 @@
   },
   {
    "id": "e5b86cd7cb00",
-   "title": "$5 Billion In Chips: The NVIDIA Espionage Operation That Fooled Silicon Valley",
+   "title": "Ex-CIA Officer: Trump Knew About The China Spy And Didn't Care! | John Kiriakou & Aliia Roza",
    "date": "2026-11-16",
    "link": null,
-   "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M765ZSNB27M9KYEYV98QHT3M.mp3?fcv=k0h02y4mqjvtryggmh7l7elb",
+   "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M765ZSNB27M9KYEYV98QHT3M.mp3",
    "transcript": "https://rss.flightcast.com/transcripts/01M765ZSNB27M9KYEYV98QHT3M.vtt",
    "minutes": 124.1,
    "words": 20396,
@@ -388,10 +401,10 @@
   },
   {
    "id": "b0efd0a94817",
-   "title": "Prof Robert Pape: Rising Political Violence and the Risk of War Escalation",
+   "title": "Iran War Expert: If This Escalation Continues, 2027 Will Be Devastating! | Prof Robert Pape",
    "date": "2026-11-05",
    "link": null,
-   "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M653W8EP3Y02KJRDZYYCGE0N.mp3?fcv=g5gvqngfc05y0s0p0djbokd0",
+   "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M653W8EP3Y02KJRDZYYCGE0N.mp3",
    "transcript": "https://rss.flightcast.com/transcripts/01M653W8EP3Y02KJRDZYYCGE0N.vtt",
    "minutes": 89.2,
    "words": 13656,
@@ -401,10 +414,10 @@
   },
   {
    "id": "2a88b152185f",
-   "title": "James Talarico: Inequality, Political Corruption and the Middle Class",
+   "title": "James Talarico: America's Corrupt System Is Designed To Keep You Poor! | Texas Senate Candidate",
    "date": "2026-11-02",
    "link": null,
-   "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M5XRNCEJK9HGGCQQ268PCK6T.mp3?fcv=fp5oayam5d5fajlbwnf55dkf",
+   "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M5XRNCEJK9HGGCQQ268PCK6T.mp3",
    "transcript": "https://rss.flightcast.com/transcripts/01M5XRNCEJK9HGGCQQ268PCK6T.vtt",
    "minutes": 96.3,
    "words": 17308,
@@ -424,19 +437,6 @@
    "wpm": 170.8,
    "questions_per_100_sentences": 14.3,
    "variety": 0.4863
-  },
-  {
-   "id": "f13c3de191e9",
-   "title": "Mark Cuban: The Next Market Crash Is Where The Real Money Is Made!",
-   "date": "2026-10-26",
-   "link": null,
-   "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/episode.flightcast.com/01M53ASGWHBBHQJ0C8NDDD61AR.mp3",
-   "transcript": "https://rss.flightcast.com/transcripts/01M53ASGWHBBHQJ0C8NDDD61AR.vtt",
-   "minutes": 91.1,
-   "words": 18192,
-   "wpm": 199.8,
-   "questions_per_100_sentences": 13.2,
-   "variety": 0.446
   }
  ]
 }

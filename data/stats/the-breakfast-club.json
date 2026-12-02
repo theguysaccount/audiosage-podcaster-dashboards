@@ -1,233 +1,233 @@
 {
  "slug": "the-breakfast-club",
  "name": "The Breakfast Club",
- "updated": "2026-11-28",
- "built": "2026-11-28",
+ "updated": "2026-12-02",
+ "built": "2026-12-02",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/0660e13d-8aa3-45f5-90ef-ae33005f6621/podcast.rss",
  "website": "https://www.iheart.com/podcast/the-breakfast-club-24992238/",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/image.jpg?t=1749760462&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-11-09",
- "latest_episode": "2026-11-20",
- "words_analyzed": 216893,
+ "first_episode": "2026-11-10",
+ "latest_episode": "2026-12-01",
+ "words_analyzed": 216475,
  "pace_wpm": 212.2,
  "minutes_median": 102.5,
  "questions_per_100_sentences": 11.3,
  "variety": 0.4318,
  "signature_phrases": [
   {
-   "phrase": "i'm saying",
-   "count": 223,
-   "episodes": 10,
-   "z": 19.06,
-   "moments": [
-    {
-     "episode": "41b863b2b6e9",
-     "at": 48,
-     "quote": "Vice City baseball bat, you know what I'm saying?"
-    },
-    {
-     "episode": "fc82fa599106",
-     "at": 826,
-     "quote": "We actually got divorced. You know what I'm saying? No,"
-    }
-   ]
-  },
-  {
    "phrase": "good morning",
    "count": 293,
    "episodes": 10,
-   "z": 18.31,
+   "z": 20.17,
    "moments": [
+    {
+     "episode": "15e9b64a82f4",
+     "at": 5,
+     "quote": "Good morning USA!"
+    },
     {
      "episode": "41b863b2b6e9",
      "at": 26,
      "quote": "our beautiful listeners. Good morning, Jess Hilarious."
+    }
+   ]
+  },
+  {
+   "phrase": "i'm saying",
+   "count": 192,
+   "episodes": 10,
+   "z": 17.15,
+   "moments": [
+    {
+     "episode": "15e9b64a82f4",
+     "at": 1060,
+     "quote": "when you need it most. You know what I'm saying?"
     },
     {
-     "episode": "fc82fa599106",
-     "at": 7,
-     "quote": "Good morning, USA!"
+     "episode": "41b863b2b6e9",
+     "at": 48,
+     "quote": "Vice City baseball bat, you know what I'm saying?"
     }
    ]
   },
   {
    "phrase": "south carolina",
-   "count": 126,
+   "count": 124,
    "episodes": 10,
-   "z": 12.05,
+   "z": 12.89,
    "moments": [
+    {
+     "episode": "15e9b64a82f4",
+     "at": 6093,
+     "quote": "was home, you know, in South Carolina for the holidays, man,"
+    },
     {
      "episode": "41b863b2b6e9",
      "at": 991,
      "quote": "I'm from South Carolina."
-    },
-    {
-     "episode": "fc82fa599106",
-     "at": 5720,
-     "quote": "South Carolina. Well, turkey giveaway, rather."
-    }
-   ]
-  },
-  {
-   "phrase": "let's take",
-   "count": 59,
-   "episodes": 9,
-   "z": 10.25,
-   "moments": [
-    {
-     "episode": "41b863b2b6e9",
-     "at": 3794,
-     "quote": "comments about Baltimore. Let's take a listen."
-    },
-    {
-     "episode": "fc82fa599106",
-     "at": 1360,
-     "quote": "Ivy on their station in GTA 6. Let's take a listen."
-    }
-   ]
-  },
-  {
-   "phrase": "we come",
-   "count": 60,
-   "episodes": 10,
-   "z": 10.2,
-   "moments": [
-    {
-     "episode": "41b863b2b6e9",
-     "at": 1247,
-     "quote": "Now, we'll break it all down when we come back,"
-    },
-    {
-     "episode": "fc82fa599106",
-     "at": 606,
-     "quote": "Well, thank you, Mimi. Now, when we come back, get"
     }
    ]
   },
   {
    "phrase": "joining us",
-   "count": 61,
+   "count": 63,
    "episodes": 10,
-   "z": 9.93,
+   "z": 10.35,
    "moments": [
+    {
+     "episode": "15e9b64a82f4",
+     "at": 278,
+     "quote": "on the show, Erykah Badu will be joining us."
+    },
     {
      "episode": "41b863b2b6e9",
      "at": 154,
      "quote": "and Kai Fair will be joining us. You know, they're"
+    }
+   ]
+  },
+  {
+   "phrase": "we come",
+   "count": 58,
+   "episodes": 10,
+   "z": 9.91,
+   "moments": [
+    {
+     "episode": "15e9b64a82f4",
+     "at": 2285,
+     "quote": "Now, when we come back, Erykah Badu will be joining us."
     },
     {
-     "episode": "fc82fa599106",
-     "at": 172,
-     "quote": "Well, let's get the show cracking. Of course, today joining us,"
+     "episode": "41b863b2b6e9",
+     "at": 1247,
+     "quote": "Now, we'll break it all down when we come back,"
+    }
+   ]
+  },
+  {
+   "phrase": "let's take",
+   "count": 53,
+   "episodes": 9,
+   "z": 9.81,
+   "moments": [
+    {
+     "episode": "15e9b64a82f4",
+     "at": 1260,
+     "quote": "Let's take a listen to Tupac on issues with Biggie"
+    },
+    {
+     "episode": "41b863b2b6e9",
+     "at": 3794,
+     "quote": "comments about Baltimore. Let's take a listen."
     }
    ]
   },
   {
    "phrase": "shout out",
-   "count": 55,
+   "count": 54,
    "episodes": 10,
-   "z": 9.91,
+   "z": 9.64,
    "moments": [
+    {
+     "episode": "15e9b64a82f4",
+     "at": 1391,
+     "quote": "Yeah, shout out to Miss Erica Ford. Talked about, you know,"
+    },
     {
      "episode": "41b863b2b6e9",
      "at": 546,
      "quote": "Shout out to him."
-    },
-    {
-     "episode": "fc82fa599106",
-     "at": 3670,
-     "quote": "going to try to get there tonight. And shout out"
     }
    ]
   },
   {
    "phrase": "breakfast club",
-   "count": 250,
+   "count": 243,
    "episodes": 10,
-   "z": 9.75,
+   "z": 9.63,
    "moments": [
+    {
+     "episode": "15e9b64a82f4",
+     "at": 299,
+     "quote": "It's the Breakfast Club. Good morning. We playing Christmas music now, right? Yes,"
+    },
     {
      "episode": "41b863b2b6e9",
      "at": 215,
      "quote": "Wake your ass up. It's a Friday. It's the Breakfast Club."
-    },
-    {
-     "episode": "fc82fa599106",
-     "at": 207,
-     "quote": "let's get to the record at the Breakfast Club. Good morning. Morning, everybody."
-    }
-   ]
-  },
-  {
-   "phrase": "come back",
-   "count": 82,
-   "episodes": 10,
-   "z": 9.54,
-   "moments": [
-    {
-     "episode": "41b863b2b6e9",
-     "at": 1247,
-     "quote": "Now, we'll break it all down when we come back,"
-    },
-    {
-     "episode": "fc82fa599106",
-     "at": 606,
-     "quote": "Well, thank you, Mimi. Now, when we come back, get"
-    }
-   ]
-  },
-  {
-   "phrase": "i ain't",
-   "count": 75,
-   "episodes": 10,
-   "z": 9.22,
-   "moments": [
-    {
-     "episode": "41b863b2b6e9",
-     "at": 612,
-     "quote": "I ain't never heard of Solomon."
-    },
-    {
-     "episode": "fc82fa599106",
-     "at": 780,
-     "quote": "But I ain't going to say it's never too late."
-    }
-   ]
-  },
-  {
-   "phrase": "woke up",
-   "count": 42,
-   "episodes": 10,
-   "z": 8.58,
-   "moments": [
-    {
-     "episode": "41b863b2b6e9",
-     "at": 5892,
-     "quote": "Woke up, woke up, wake you up."
-    },
-    {
-     "episode": "fc82fa599106",
-     "at": 0,
-     "quote": "Woke up, woke up, wake you up, wake you up,"
     }
    ]
   },
   {
    "phrase": "talking about",
-   "count": 196,
+   "count": 204,
    "episodes": 10,
-   "z": 8.42,
+   "z": 9.26,
    "moments": [
+    {
+     "episode": "15e9b64a82f4",
+     "at": 803,
+     "quote": "Oh, you're talking about the sheep or what?"
+    },
     {
      "episode": "41b863b2b6e9",
      "at": 155,
      "quote": "talking about love and hip-hop, the final chapter, and the"
+    }
+   ]
+  },
+  {
+   "phrase": "come back",
+   "count": 76,
+   "episodes": 10,
+   "z": 9.08,
+   "moments": [
+    {
+     "episode": "15e9b64a82f4",
+     "at": 2285,
+     "quote": "Now, when we come back, Erykah Badu will be joining us."
     },
     {
-     "episode": "fc82fa599106",
-     "at": 188,
-     "quote": "Let's get the show cracking. Since we've been talking about GTA,"
+     "episode": "41b863b2b6e9",
+     "at": 1247,
+     "quote": "Now, we'll break it all down when we come back,"
+    }
+   ]
+  },
+  {
+   "phrase": "woke up",
+   "count": 43,
+   "episodes": 10,
+   "z": 8.77,
+   "moments": [
+    {
+     "episode": "15e9b64a82f4",
+     "at": 0,
+     "quote": "Woke up, woke up, wake you up, wake you up,"
+    },
+    {
+     "episode": "41b863b2b6e9",
+     "at": 5892,
+     "quote": "Woke up, woke up, wake you up."
+    }
+   ]
+  },
+  {
+   "phrase": "i ain't",
+   "count": 72,
+   "episodes": 10,
+   "z": 7.92,
+   "moments": [
+    {
+     "episode": "15e9b64a82f4",
+     "at": 213,
+     "quote": "I ain't gonna lie."
+    },
+    {
+     "episode": "41b863b2b6e9",
+     "at": 612,
+     "quote": "I ain't never heard of Solomon."
     }
    ]
   }
@@ -238,76 +238,89 @@
  "topics": [
   {
    "topic": "Family and relationships",
-   "per_10k": 41.4,
-   "vs_average": 1.33
-  },
-  {
-   "topic": "Politics and government",
-   "per_10k": 23.1,
-   "vs_average": 1.78
-  },
-  {
-   "topic": "Movies, TV and entertainment",
-   "per_10k": 21.9,
-   "vs_average": 0.91
+   "per_10k": 40.9,
+   "vs_average": 1.36
   },
   {
    "topic": "Business and money",
-   "per_10k": 20.7,
-   "vs_average": 0.78
+   "per_10k": 21.6,
+   "vs_average": 0.82
+  },
+  {
+   "topic": "Politics and government",
+   "per_10k": 21.0,
+   "vs_average": 1.73
+  },
+  {
+   "topic": "Movies, TV and entertainment",
+   "per_10k": 20.3,
+   "vs_average": 0.9
   },
   {
    "topic": "Music",
-   "per_10k": 18.6,
-   "vs_average": 2.21
+   "per_10k": 19.7,
+   "vs_average": 2.23
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 18.5,
-   "vs_average": 2.06
+   "per_10k": 18.3,
+   "vs_average": 1.85
   },
   {
    "topic": "Crime and justice",
-   "per_10k": 15.9,
-   "vs_average": 1.3
+   "per_10k": 16.4,
+   "vs_average": 1.39
   },
   {
    "topic": "Sports",
-   "per_10k": 11.7,
-   "vs_average": 0.29
+   "per_10k": 12.4,
+   "vs_average": 0.31
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 8.1,
-   "vs_average": 0.85
+   "per_10k": 8.2,
+   "vs_average": 0.87
   },
   {
    "topic": "Food and drink",
-   "per_10k": 7.7,
+   "per_10k": 7.8,
    "vs_average": 0.8
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 7.6,
-   "vs_average": 0.56
+   "per_10k": 5.8,
+   "vs_average": 0.4
   },
   {
    "topic": "History",
-   "per_10k": 5.4,
-   "vs_average": 0.88
+   "per_10k": 5.6,
+   "vs_average": 0.91
   },
   {
    "topic": "Climate and environment",
-   "per_10k": 1.7,
-   "vs_average": 0.7
+   "per_10k": 2.3,
+   "vs_average": 0.84
   },
   {
    "topic": "Science",
-   "per_10k": 1.5,
-   "vs_average": 0.49
+   "per_10k": 1.8,
+   "vs_average": 0.51
   }
  ],
  "episodes": [
+  {
+   "id": "15e9b64a82f4",
+   "title": "FULL SHOW: Rihanna Opens Up About LA Home Robbery & Getting Turned Down By Victoria’s Secret + Erykah Badu Interview",
+   "date": "2026-12-01",
+   "link": "https://omny.fm/shows/the-breakfast-club/full-show-rihanna-opens-up-about-la-home-robbery-getting-turned-down-by-victoria-s-secret-erykah-badu-interview",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/6889c4ed-f11b-4d1e-8496-b51300fd2e84/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/6889c4ed-f11b-4d1e-8496-b51300fd2e84/transcript?format=WebVTT&t=1796140328",
+   "minutes": 106.3,
+   "words": 21534,
+   "wpm": 202.5,
+   "questions_per_100_sentences": 11.1,
+   "variety": 0.4393
+  },
   {
    "id": "41b863b2b6e9",
    "title": "FULL SHOW: Marlon Humphrey Deactivated After ‘Criminals’ Comments About Baltimore City + Karlie Redd, Yandy Smith, Kie Fair & Erika Alexander & Precious Way Interview",
@@ -424,19 +437,6 @@
    "wpm": 208.0,
    "questions_per_100_sentences": 10.1,
    "variety": 0.4334
-  },
-  {
-   "id": "93d30425ba05",
-   "title": "FULL SHOW:  Druski Becomes First Content Creator To Host SNL + BigXThaPlug & Senator Raphael Warnock Interview",
-   "date": "2026-11-09",
-   "link": "https://omny.fm/shows/the-breakfast-club/full-show-druski-becomes-first-content-creator-to-host-snl-bigxthaplug-senator-raphael-warnock-interview",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/864ffb96-76a4-4ed0-8af8-b4fd0120a275/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/864ffb96-76a4-4ed0-8af8-b4fd0120a275/transcript?format=WebVTT&t=1794246152",
-   "minutes": 103.7,
-   "words": 21952,
-   "wpm": 211.6,
-   "questions_per_100_sentences": 11.1,
-   "variety": 0.4402
   }
  ]
 }

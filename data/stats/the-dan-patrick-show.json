@@ -1,233 +1,233 @@
 {
  "slug": "the-dan-patrick-show",
  "name": "The Dan Patrick Show",
- "updated": "2026-11-28",
- "built": "2026-11-28",
+ "updated": "2026-12-02",
+ "built": "2026-12-02",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/4818243e-950b-4fc4-8a22-ae320005bb09/podcast.rss",
  "website": "https://www.iheart.com/podcast/1119-the-dan-patrick-show-60330018/",
  "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/4818243e-950b-4fc4-8a22-ae320005bb09/image.jpg?t=1758907311&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-11-24",
- "latest_episode": "2026-11-27",
- "words_analyzed": 79284,
- "pace_wpm": 185.8,
- "minutes_median": 42.5,
- "questions_per_100_sentences": 10.8,
- "variety": 0.4647,
+ "first_episode": "2026-11-26",
+ "latest_episode": "2026-12-01",
+ "words_analyzed": 74273,
+ "pace_wpm": 173.6,
+ "minutes_median": 41.8,
+ "questions_per_100_sentences": 10.0,
+ "variety": 0.4547,
  "signature_phrases": [
   {
    "phrase": "aaron rodgers",
-   "count": 150,
-   "episodes": 9,
-   "z": 22.7,
+   "count": 71,
+   "episodes": 7,
+   "z": 16.62,
    "moments": [
     {
-     "episode": "1cab4a88a535",
-     "at": 855,
-     "quote": "the players are saying about Aaron Rodgers, Mike McCarthy, his future,"
+     "episode": "a711f788fecf",
+     "at": 356,
+     "quote": "Let the questions begin. Do you bring in Aaron Rodgers"
     },
     {
-     "episode": "459f680aac3c",
-     "at": 150,
-     "quote": "Aaron Rodgers going scorch earth against the Steelers after they've"
+     "episode": "ba84aa9a0a28",
+     "at": 1070,
+     "quote": "room with Aaron Rodgers and what he did. Let me"
     }
    ]
   },
   {
    "phrase": "sports radio",
-   "count": 93,
+   "count": 71,
    "episodes": 10,
-   "z": 18.04,
+   "z": 15.98,
    "moments": [
     {
-     "episode": "1cab4a88a535",
-     "at": 11,
-     "quote": "Welcome in on this Black Friday Fox Sports Radio. This"
+     "episode": "c902ec7e3162",
+     "at": 3,
+     "quote": "Sports Radio."
     },
     {
-     "episode": "459f680aac3c",
+     "episode": "478333c56d68",
      "at": 3,
      "quote": "Sports Radio."
     }
    ]
   },
   {
-   "phrase": "fox sports",
-   "count": 78,
-   "episodes": 10,
-   "z": 16.18,
+   "phrase": "mike mccarthy",
+   "count": 54,
+   "episodes": 8,
+   "z": 14.48,
    "moments": [
     {
-     "episode": "1cab4a88a535",
-     "at": 0,
-     "quote": "You are listening to the Dan Patrick Show on Fox Sports."
+     "episode": "478333c56d68",
+     "at": 1161,
+     "quote": "If you could ask Mike McCarthy one question, what would"
     },
     {
-     "episode": "459f680aac3c",
-     "at": 35,
-     "quote": "and Monty Bolaños, 5 p.m. Eastern here on Fox Sports Radio. Also,"
+     "episode": "a711f788fecf",
+     "at": 420,
+     "quote": "They did not do it right. Mike McCarthy didn't do"
     }
    ]
   },
   {
-   "phrase": "mike mccarthy",
-   "count": 47,
-   "episodes": 9,
-   "z": 13.13,
+   "phrase": "fox sports",
+   "count": 59,
+   "episodes": 10,
+   "z": 14.17,
    "moments": [
     {
-     "episode": "1cab4a88a535",
-     "at": 855,
-     "quote": "the players are saying about Aaron Rodgers, Mike McCarthy, his future,"
+     "episode": "c902ec7e3162",
+     "at": 928,
+     "quote": "on Fox Sports Radio and the iHeartRadio app. Hey, it's"
     },
     {
-     "episode": "459f680aac3c",
-     "at": 172,
-     "quote": "against Coach Mike McCarthy, who we won a Super Bowl"
+     "episode": "478333c56d68",
+     "at": 976,
+     "quote": "on Fox Sports Radio and the iHeartRadio app."
     }
    ]
   },
   {
    "phrase": "super bowl",
-   "count": 48,
+   "count": 46,
    "episodes": 10,
-   "z": 11.8,
+   "z": 12.35,
    "moments": [
     {
-     "episode": "1cab4a88a535",
-     "at": 338,
-     "quote": "going to win a Super Bowl and be the best"
+     "episode": "c902ec7e3162",
+     "at": 260,
+     "quote": "Josh Allen is to win a Super Bowl. Lamar Jackson"
     },
     {
-     "episode": "459f680aac3c",
-     "at": 172,
-     "quote": "against Coach Mike McCarthy, who we won a Super Bowl"
+     "episode": "478333c56d68",
+     "at": 1451,
+     "quote": "a Super Bowl."
     }
    ]
   },
   {
-   "phrase": "black friday",
-   "count": 34,
+   "phrase": "caleb williams",
+   "count": 32,
    "episodes": 4,
-   "z": 11.03,
+   "z": 11.06,
    "moments": [
     {
-     "episode": "1cab4a88a535",
-     "at": 11,
-     "quote": "Welcome in on this Black Friday Fox Sports Radio. This"
+     "episode": "ba84aa9a0a28",
+     "at": 2407,
+     "quote": "and knock down Chicago Bears. Big up to Caleb Williams"
     },
     {
      "episode": "459f680aac3c",
-     "at": 957,
-     "quote": "This is the Dan Patrick Show on your Black Friday."
-    }
-   ]
-  },
-  {
-   "phrase": "happy thanksgiving",
-   "count": 31,
-   "episodes": 7,
-   "z": 10.67,
-   "moments": [
-    {
-     "episode": "60277af38cc7",
-     "at": 2076,
-     "quote": "Happy Thanksgiving."
-    },
-    {
-     "episode": "09cfb258d5a9",
-     "at": 5,
-     "quote": "Oh, happy Thanksgiving, everybody. Happy Thanksgiving."
-    }
-   ]
-  },
-  {
-   "phrase": "rob parker",
-   "count": 26,
-   "episodes": 10,
-   "z": 9.69,
-   "moments": [
-    {
-     "episode": "1cab4a88a535",
-     "at": 18,
-     "quote": "He's Kerry Rhodes. I'm Rob Parker sitting in for Dan"
-    },
-    {
-     "episode": "459f680aac3c",
-     "at": 14,
-     "quote": "He's Kerry Rhodes. I'm Rob Parker sitting in for Dan"
+     "at": 1352,
+     "quote": "Let's go to Caleb Williams."
     }
    ]
   },
   {
    "phrase": "josh allen",
    "count": 25,
-   "episodes": 6,
-   "z": 9.07,
+   "episodes": 7,
+   "z": 9.85,
    "moments": [
     {
-     "episode": "1cab4a88a535",
-     "at": 323,
-     "quote": "think Josh Allen has, I don't want to say regressed,"
+     "episode": "c902ec7e3162",
+     "at": 169,
+     "quote": "if you're Joe Burrow or Trevor Lawrence or Josh Allen,"
     },
     {
-     "episode": "459f680aac3c",
-     "at": 117,
-     "quote": "go to 10-1. Not impressive at all. Josh Allen is"
+     "episode": "478333c56d68",
+     "at": 1584,
+     "quote": "Josh Allen try to be a hero."
     }
    ]
   },
   {
-   "phrase": "paulie and tony",
-   "count": 19,
-   "episodes": 10,
-   "z": 8.3,
+   "phrase": "danny g",
+   "count": 22,
+   "episodes": 7,
+   "z": 9.25,
    "moments": [
     {
-     "episode": "1cab4a88a535",
-     "at": 905,
-     "quote": "the Paulie and Tony Fusco show. Fox Sports Radio asked"
+     "episode": "c902ec7e3162",
+     "at": 956,
+     "quote": "Join me. And Danny G, every week as we break"
     },
     {
-     "episode": "459f680aac3c",
-     "at": 922,
-     "quote": "the Paulie and Tony Fusco show. Fox Sports Radio asked"
+     "episode": "478333c56d68",
+     "at": 1005,
+     "quote": "And Danny G, every week as we break down the madness,"
+    }
+   ]
+  },
+  {
+   "phrase": "head coach",
+   "count": 21,
+   "episodes": 8,
+   "z": 9.02,
+   "moments": [
+    {
+     "episode": "c902ec7e3162",
+     "at": 507,
+     "quote": "get a new head coach. They could have revamped everything."
+    },
+    {
+     "episode": "478333c56d68",
+     "at": 955,
+     "quote": "We'll talk to the former head coach, Jason Garrett, analyst"
+    }
+   ]
+  },
+  {
+   "phrase": "locker room",
+   "count": 24,
+   "episodes": 6,
+   "z": 9.0,
+   "moments": [
+    {
+     "episode": "a711f788fecf",
+     "at": 534,
+     "quote": "locker room. Yes, you want to bring this to somebody's attention."
+    },
+    {
+     "episode": "ba84aa9a0a28",
+     "at": 1075,
+     "quote": "just start there of airing what happens in the locker room."
     }
    ]
   },
   {
    "phrase": "last night",
-   "count": 40,
-   "episodes": 9,
-   "z": 8.07,
+   "count": 38,
+   "episodes": 8,
+   "z": 8.94,
    "moments": [
     {
-     "episode": "1cab4a88a535",
-     "at": 1600,
-     "quote": "10-1 after beating the Chiefs last night on Thanksgiving. I've"
+     "episode": "c902ec7e3162",
+     "at": 99,
+     "quote": "last night. Impressive win, but they played against Tampa Bay. Um,"
     },
     {
-     "episode": "459f680aac3c",
-     "at": 2271,
-     "quote": "last night in game number two at Dallas. And Nick"
+     "episode": "478333c56d68",
+     "at": 650,
+     "quote": "But you saw last night, you know, win those games."
     }
    ]
   },
   {
-   "phrase": "fusco show",
-   "count": 19,
-   "episodes": 10,
-   "z": 8.02,
+   "phrase": "us live",
+   "count": 21,
+   "episodes": 6,
+   "z": 8.69,
    "moments": [
     {
-     "episode": "1cab4a88a535",
-     "at": 905,
-     "quote": "the Paulie and Tony Fusco show. Fox Sports Radio asked"
+     "episode": "a711f788fecf",
+     "at": 989,
+     "quote": "us live every day on the iHeartRadio app by searching FSR."
     },
     {
-     "episode": "459f680aac3c",
-     "at": 922,
-     "quote": "the Paulie and Tony Fusco show. Fox Sports Radio asked"
+     "episode": "ba84aa9a0a28",
+     "at": 954,
+     "quote": "us live every weekday morning, 9 to noon Eastern or"
     }
    ]
   }
@@ -238,76 +238,154 @@
  "topics": [
   {
    "topic": "Sports",
-   "per_10k": 157.7,
-   "vs_average": 3.89
+   "per_10k": 155.4,
+   "vs_average": 3.9
   },
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 40.0,
-   "vs_average": 1.65
+   "per_10k": 33.9,
+   "vs_average": 1.5
   },
   {
    "topic": "Family and relationships",
-   "per_10k": 21.4,
-   "vs_average": 0.69
-  },
-  {
-   "topic": "Music",
-   "per_10k": 5.4,
-   "vs_average": 0.64
+   "per_10k": 15.5,
+   "vs_average": 0.51
   },
   {
    "topic": "Business and money",
-   "per_10k": 5.2,
-   "vs_average": 0.19
-  },
-  {
-   "topic": "History",
-   "per_10k": 5.2,
-   "vs_average": 0.83
-  },
-  {
-   "topic": "Food and drink",
-   "per_10k": 5.2,
-   "vs_average": 0.53
+   "per_10k": 13.2,
+   "vs_average": 0.5
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 4.5,
-   "vs_average": 0.34
+   "per_10k": 7.3,
+   "vs_average": 0.5
   },
   {
-   "topic": "Crime and justice",
-   "per_10k": 3.0,
-   "vs_average": 0.25
+   "topic": "Food and drink",
+   "per_10k": 4.0,
+   "vs_average": 0.42
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 2.9,
-   "vs_average": 0.31
+   "per_10k": 3.1,
+   "vs_average": 0.33
+  },
+  {
+   "topic": "Crime and justice",
+   "per_10k": 3.1,
+   "vs_average": 0.26
+  },
+  {
+   "topic": "Music",
+   "per_10k": 3.1,
+   "vs_average": 0.35
   },
   {
    "topic": "Religion and spirituality",
+   "per_10k": 2.8,
+   "vs_average": 0.29
+  },
+  {
+   "topic": "History",
    "per_10k": 1.9,
-   "vs_average": 0.21
-  },
-  {
-   "topic": "Politics and government",
-   "per_10k": 1.6,
-   "vs_average": 0.13
-  },
-  {
-   "topic": "Science",
-   "per_10k": 1.3,
-   "vs_average": 0.4
+   "vs_average": 0.3
   },
   {
    "topic": "Climate and environment",
-   "per_10k": 0.8,
-   "vs_average": 0.31
+   "per_10k": 1.9,
+   "vs_average": 0.7
+  },
+  {
+   "topic": "Science",
+   "per_10k": 1.8,
+   "vs_average": 0.5
+  },
+  {
+   "topic": "Politics and government",
+   "per_10k": 1.3,
+   "vs_average": 0.11
   }
  ],
  "episodes": [
+  {
+   "id": "c902ec7e3162",
+   "title": "Hour 1 – MNF Reaction, Shedeur Sanders Next Man Up",
+   "date": "2026-12-01",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-1-mnf-reaction-shedeur-sanders-next-man-up",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/8c43cedf-bc0a-4937-98b8-b5130113821b/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/8c43cedf-bc0a-4937-98b8-b5130113821b/transcript?format=WebVTT&t=1796143792",
+   "minutes": 41.5,
+   "words": 6723,
+   "wpm": 162.0,
+   "questions_per_100_sentences": 7.5,
+   "variety": 0.4798
+  },
+  {
+   "id": "478333c56d68",
+   "title": "Hour 2 – CFP Prognostication, Jason Garrett",
+   "date": "2026-12-01",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-2-cfp-prognostication-jason-garrett",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/c85c8321-aefb-4094-8774-b513011428bd/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/c85c8321-aefb-4094-8774-b513011428bd/transcript?format=WebVTT&t=1796143816",
+   "minutes": 41.5,
+   "words": 7212,
+   "wpm": 173.6,
+   "questions_per_100_sentences": 8.7,
+   "variety": 0.4592
+  },
+  {
+   "id": "a51f9210bd55",
+   "title": "Hour 3 – Charles Woodson, Overlooked Tuesday",
+   "date": "2026-12-01",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-3-charles-woodson-overlooked-tuesday",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/a5d7d860-54b0-439e-a699-b5130119a35a/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a5d7d860-54b0-439e-a699-b5130119a35a/transcript?format=WebVTT&t=1796144993",
+   "minutes": 41.6,
+   "words": 6630,
+   "wpm": 159.4,
+   "questions_per_100_sentences": 10.1,
+   "variety": 0.4489
+  },
+  {
+   "id": "a711f788fecf",
+   "title": "Hour 1 - What A Week It Was",
+   "date": "2026-11-30",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-1-what-a-week-it-was",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/0fea0ada-6303-40fb-9b71-b512011fa880/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/0fea0ada-6303-40fb-9b71-b512011fa880/transcript?format=WebVTT&t=1796059999",
+   "minutes": 41.9,
+   "words": 6983,
+   "wpm": 166.8,
+   "questions_per_100_sentences": 8.9,
+   "variety": 0.4623
+  },
+  {
+   "id": "ba84aa9a0a28",
+   "title": "Hour 2 - Can U See SC In The Playoffs?",
+   "date": "2026-11-30",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-2-can-u-see-sc-in-the-playoffs",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/7c8f5afc-90aa-4042-b742-b512011fad08/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/7c8f5afc-90aa-4042-b742-b512011fad08/transcript?format=WebVTT&t=1796060014",
+   "minutes": 41.0,
+   "words": 7114,
+   "wpm": 173.5,
+   "questions_per_100_sentences": 8.5,
+   "variety": 0.4771
+  },
+  {
+   "id": "29ac3a9ce9d7",
+   "title": "Hour 3 - Tough Start, Steve Young",
+   "date": "2026-11-30",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-3-tough-start-steve-young",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/52d5928d-8a99-4854-bc34-b512011fb00d/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/52d5928d-8a99-4854-bc34-b512011fb00d/transcript?format=WebVTT&t=1796060015",
+   "minutes": 41.7,
+   "words": 6822,
+   "wpm": 163.7,
+   "questions_per_100_sentences": 12.0,
+   "variety": 0.4399
+  },
   {
    "id": "1cab4a88a535",
    "title": "Hour 3 - 3 Dollar Bills Y'all",
@@ -359,84 +437,6 @@
    "wpm": 200.2,
    "questions_per_100_sentences": 9.9,
    "variety": 0.4581
-  },
-  {
-   "id": "fc7dff0f73a8",
-   "title": "Hour 2 – NFL Week 12 Preview, Old School When 50 Hits",
-   "date": "2026-11-26",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-2-nfl-week-12-preview-old-school-when-50-hits",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/8cbf3fbd-4801-45f6-b752-b50e0128d0f2/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/8cbf3fbd-4801-45f6-b752-b50e0128d0f2/transcript?format=WebVTT&t=1795716254",
-   "minutes": 42.5,
-   "words": 8312,
-   "wpm": 195.7,
-   "questions_per_100_sentences": 13.1,
-   "variety": 0.4584
-  },
-  {
-   "id": "ff9beb39a8e4",
-   "title": "Hour 3 – Rams Big Win, Turkey Day Football Watching",
-   "date": "2026-11-26",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-3-rams-big-win-turkey-day-football-watching",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/83bb7016-c40f-440d-82f7-b50e012956c2/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/83bb7016-c40f-440d-82f7-b50e012956c2/transcript?format=WebVTT&t=1795716352",
-   "minutes": 42.8,
-   "words": 7938,
-   "wpm": 185.3,
-   "questions_per_100_sentences": 10.7,
-   "variety": 0.4778
-  },
-  {
-   "id": "49c3db8a37b4",
-   "title": "Hour 1 – Aaron Rodgers Benched, Thankful Sports Moments",
-   "date": "2026-11-25",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-1-aaron-rodgers-benched-thankful-sports-moments",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/d0f1cff6-897b-4855-bd70-b50d01128928/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/d0f1cff6-897b-4855-bd70-b50d01128928/transcript?format=WebVTT&t=1795625716",
-   "minutes": 41.6,
-   "words": 7404,
-   "wpm": 177.9,
-   "questions_per_100_sentences": 11.0,
-   "variety": 0.4872
-  },
-  {
-   "id": "abbf0348b08c",
-   "title": "Hour 2 – Gerry Dulac, Wednesday Football",
-   "date": "2026-11-25",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-2-gerry-dulac-wednesday-football",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/cef9dd52-304c-4002-929c-b50d01131046/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/cef9dd52-304c-4002-929c-b50d01131046/transcript?format=WebVTT&t=1795625724",
-   "minutes": 41.6,
-   "words": 7575,
-   "wpm": 182.3,
-   "questions_per_100_sentences": 11.3,
-   "variety": 0.4743
-  },
-  {
-   "id": "4556f114c6a4",
-   "title": "Hour 3 – What Really Happened in Pittsburgh, NFL Thanksgiving Takeover",
-   "date": "2026-11-25",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-3-what-really-happened-in-pittsburgh-nfl-thanksgiving-takeover",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/076754eb-138c-4863-bb0a-b50d011ae223/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/076754eb-138c-4863-bb0a-b50d011ae223/transcript?format=WebVTT&t=1795626851",
-   "minutes": 41.4,
-   "words": 7316,
-   "wpm": 176.6,
-   "questions_per_100_sentences": 9.4,
-   "variety": 0.4901
-  },
-  {
-   "id": "ad51e2f53711",
-   "title": "Hour 1 – Commanders Beat the Bengals, SEC Vs. LSU",
-   "date": "2026-11-24",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-1-commanders-beat-the-bengals-sec-vs-lsu",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/6d5391a5-d7ba-4ccf-8956-b50c0118f8dc/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/6d5391a5-d7ba-4ccf-8956-b50c0118f8dc/transcript?format=WebVTT&t=1795539994",
-   "minutes": 42.7,
-   "words": 7950,
-   "wpm": 186.3,
-   "questions_per_100_sentences": 10.2,
-   "variety": 0.4711
   }
  ]
 }
