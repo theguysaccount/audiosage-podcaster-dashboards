@@ -1,228 +1,228 @@
 {
  "slug": "las-culturistas",
  "name": "Las Culturistas",
- "updated": "2026-12-02",
- "built": "2026-12-02",
+ "updated": "2026-12-04",
+ "built": "2026-12-04",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/935c500f-8bb0-436b-ba7f-ae2700391b49/podcast.rss",
  "website": "https://twitter.com/LasCulturistas",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/image.jpg?t=1794944259&size=Large",
  "episodes_analyzed": 9,
- "first_episode": "2026-10-07",
- "latest_episode": "2026-11-25",
- "words_analyzed": 143283,
- "pace_wpm": 183.0,
- "minutes_median": 84.4,
- "questions_per_100_sentences": 9.7,
- "variety": 0.4177,
+ "first_episode": "2026-10-14",
+ "latest_episode": "2026-12-02",
+ "words_analyzed": 143880,
+ "pace_wpm": 187.4,
+ "minutes_median": 83.9,
+ "questions_per_100_sentences": 8.5,
+ "variety": 0.4187,
  "signature_phrases": [
   {
    "phrase": "feel like",
-   "count": 170,
+   "count": 158,
    "episodes": 9,
-   "z": 14.65,
+   "z": 13.8,
    "moments": [
+    {
+     "episode": "42dbbff51620",
+     "at": 530,
+     "quote": "So I feel like it's the same kind of thing"
+    },
     {
      "episode": "9011616ba8aa",
      "at": 435,
      "quote": "But I feel like I embody her a little bit now."
-    },
-    {
-     "episode": "5f31195192f3",
-     "at": 223,
-     "quote": "I feel like we did duplex more than 54 Below."
     }
    ]
   },
   {
    "phrase": "oh my god",
-   "count": 101,
+   "count": 105,
    "episodes": 9,
-   "z": 12.41,
+   "z": 12.6,
    "moments": [
+    {
+     "episode": "42dbbff51620",
+     "at": 888,
+     "quote": "they were like, oh my God, this is what it is?"
+    },
     {
      "episode": "9011616ba8aa",
      "at": 413,
      "quote": "Oh, my God, hi."
-    },
-    {
-     "episode": "5f31195192f3",
-     "at": 488,
-     "quote": "Oh my God, well, I've been watching, like I just"
     }
    ]
   },
   {
    "phrase": "you guys",
-   "count": 127,
+   "count": 136,
    "episodes": 9,
-   "z": 11.02,
+   "z": 11.77,
    "moments": [
+    {
+     "episode": "42dbbff51620",
+     "at": 249,
+     "quote": "experience because you guys have certainly done everything else under"
+    },
     {
      "episode": "9011616ba8aa",
      "at": 1504,
      "quote": "because the ecosystem kind of revolves around what you guys"
-    },
-    {
-     "episode": "5f31195192f3",
-     "at": 139,
-     "quote": "Wait, hold on a second. What are you guys even"
-    }
-   ]
-  },
-  {
-   "phrase": "time it's",
-   "count": 36,
-   "episodes": 8,
-   "z": 9.85,
-   "moments": [
-    {
-     "episode": "5f31195192f3",
-     "at": 3,
-     "quote": "sale now. This time, it's really Christmas. You can go"
-    },
-    {
-     "episode": "750e15c2317c",
-     "at": 3,
-     "quote": "sale now. This time, it's really Christmas. You can go"
     }
    ]
   },
   {
    "phrase": "so funny",
-   "count": 35,
+   "count": 38,
    "episodes": 9,
-   "z": 9.15,
+   "z": 9.68,
    "moments": [
+    {
+     "episode": "42dbbff51620",
+     "at": 963,
+     "quote": "Oh, that's so funny."
+    },
     {
      "episode": "9011616ba8aa",
      "at": 329,
      "quote": "were at. She was so funny in White Elephant because"
+    }
+   ]
+  },
+  {
+   "phrase": "time it's",
+   "count": 34,
+   "episodes": 8,
+   "z": 9.52,
+   "moments": [
+    {
+     "episode": "42dbbff51620",
+     "at": 7,
+     "quote": "my tour. This time, it's really Christmas. I am hitting"
     },
     {
      "episode": "5f31195192f3",
-     "at": 1341,
-     "quote": "That is so funny."
+     "at": 3,
+     "quote": "sale now. This time, it's really Christmas. You can go"
     }
    ]
   },
   {
    "phrase": "you heard",
-   "count": 28,
+   "count": 30,
    "episodes": 9,
-   "z": 7.9,
+   "z": 8.55,
    "moments": [
+    {
+     "episode": "42dbbff51620",
+     "at": 28,
+     "quote": "hands my album, Have You Heard of Christmas?, I'm doing"
+    },
     {
      "episode": "9011616ba8aa",
      "at": 4396,
      "quote": "Have you heard of Christmas?"
-    },
-    {
-     "episode": "5f31195192f3",
-     "at": 13,
-     "quote": "my vinyl. It's called Have You Heard of Christmas? The"
-    }
-   ]
-  },
-  {
-   "phrase": "one minute",
-   "count": 21,
-   "episodes": 9,
-   "z": 7.26,
-   "moments": [
-    {
-     "episode": "9011616ba8aa",
-     "at": 4196,
-     "quote": "And that's one minute. You did it. That took up"
-    },
-    {
-     "episode": "5f31195192f3",
-     "at": 4555,
-     "quote": "That's one minute."
     }
    ]
   },
   {
    "phrase": "i loved",
-   "count": 26,
-   "episodes": 7,
-   "z": 7.21,
+   "count": 31,
+   "episodes": 8,
+   "z": 8.51,
    "moments": [
+    {
+     "episode": "42dbbff51620",
+     "at": 664,
+     "quote": "Which I loved this thing in this New York magazine"
+    },
     {
      "episode": "9011616ba8aa",
      "at": 622,
      "quote": "Well, I loved it so much. Yeah, yeah, yeah."
+    }
+   ]
+  },
+  {
+   "phrase": "one minute",
+   "count": 22,
+   "episodes": 9,
+   "z": 7.4,
+   "moments": [
+    {
+     "episode": "42dbbff51620",
+     "at": 3986,
+     "quote": "And that's one minute and a half."
+    },
+    {
+     "episode": "9011616ba8aa",
+     "at": 4196,
+     "quote": "And that's one minute. You did it. That took up"
+    }
+   ]
+  },
+  {
+   "phrase": "we love",
+   "count": 32,
+   "episodes": 8,
+   "z": 7.27,
+   "moments": [
+    {
+     "episode": "42dbbff51620",
+     "at": 505,
+     "quote": "it is a testament to the fact that we love her,"
+    },
+    {
+     "episode": "9011616ba8aa",
+     "at": 796,
+     "quote": "I've always had the thing with you. We love watching"
+    }
+   ]
+  },
+  {
+   "phrase": "pop culture",
+   "count": 18,
+   "episodes": 5,
+   "z": 6.99,
+   "moments": [
+    {
+     "episode": "42dbbff51620",
+     "at": 2032,
+     "quote": "a pop culture phenomenon. And Erwin, our producer, who has"
     },
     {
      "episode": "750e15c2317c",
-     "at": 2156,
-     "quote": "I loved it. Mario Galaxy. Really good stuff."
+     "at": 3536,
+     "quote": "to know what your take on pop culture is. So"
     }
    ]
   },
   {
    "phrase": "so honey",
-   "count": 112,
+   "count": 107,
    "episodes": 9,
-   "z": 7.11,
+   "z": 6.96,
    "moments": [
+    {
+     "episode": "42dbbff51620",
+     "at": 3868,
+     "quote": "so honey something that gets pinned on Sweden oh and"
+    },
     {
      "episode": "9011616ba8aa",
      "at": 3881,
      "quote": "This is Matt Rogers. I don't think so, honey. As"
-    },
-    {
-     "episode": "5f31195192f3",
-     "at": 608,
-     "quote": "kept changing it, and that was your I don't think so, honey."
     }
    ]
   },
   {
    "phrase": "my hands",
-   "count": 19,
-   "episodes": 9,
-   "z": 7.1,
-   "moments": [
-    {
-     "episode": "9011616ba8aa",
-     "at": 2022,
-     "quote": "to put your thing. I know how to hold my hands."
-    },
-    {
-     "episode": "5f31195192f3",
-     "at": 11,
-     "quote": "watching me right now, I am holding in my hands"
-    }
-   ]
-  },
-  {
-   "phrase": "i'm playing",
    "count": 17,
    "episodes": 8,
    "z": 6.75,
    "moments": [
     {
-     "episode": "5f31195192f3",
-     "at": 19,
-     "quote": "really Christmas. I'm playing all over the country and in"
-    },
-    {
-     "episode": "750e15c2317c",
-     "at": 19,
-     "quote": "really Christmas. I'm playing all over the country and in"
-    }
-   ]
-  },
-  {
-   "phrase": "me right now",
-   "count": 16,
-   "episodes": 9,
-   "z": 6.57,
-   "moments": [
-    {
      "episode": "9011616ba8aa",
-     "at": 3730,
-     "quote": "Me right now?"
+     "at": 2022,
+     "quote": "to put your thing. I know how to hold my hands."
     },
     {
      "episode": "5f31195192f3",
@@ -238,76 +238,89 @@
  "topics": [
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 39.6,
-   "vs_average": 1.75
+   "per_10k": 41.9,
+   "vs_average": 1.98
   },
   {
    "topic": "Family and relationships",
-   "per_10k": 23.0,
-   "vs_average": 0.76
+   "per_10k": 24.2,
+   "vs_average": 0.83
   },
   {
    "topic": "Music",
-   "per_10k": 20.4,
-   "vs_average": 2.32
+   "per_10k": 16.7,
+   "vs_average": 2.23
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 13.5,
-   "vs_average": 1.36
+   "per_10k": 13.6,
+   "vs_average": 1.34
   },
   {
    "topic": "Food and drink",
-   "per_10k": 8.6,
-   "vs_average": 0.88
+   "per_10k": 8.5,
+   "vs_average": 0.89
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 8.2,
-   "vs_average": 0.87
-  },
-  {
-   "topic": "Politics and government",
-   "per_10k": 7.4,
-   "vs_average": 0.61
-  },
-  {
-   "topic": "Business and money",
-   "per_10k": 7.3,
-   "vs_average": 0.28
+   "per_10k": 8.4,
+   "vs_average": 0.85
   },
   {
    "topic": "Sports",
-   "per_10k": 7.0,
-   "vs_average": 0.18
+   "per_10k": 8.1,
+   "vs_average": 0.21
+  },
+  {
+   "topic": "Politics and government",
+   "per_10k": 7.1,
+   "vs_average": 0.57
+  },
+  {
+   "topic": "Business and money",
+   "per_10k": 6.7,
+   "vs_average": 0.24
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 4.6,
-   "vs_average": 0.32
+   "per_10k": 4.7,
+   "vs_average": 0.28
   },
   {
    "topic": "History",
-   "per_10k": 3.2,
-   "vs_average": 0.52
+   "per_10k": 3.1,
+   "vs_average": 0.54
   },
   {
    "topic": "Climate and environment",
-   "per_10k": 2.6,
-   "vs_average": 0.96
-  },
-  {
-   "topic": "Science",
-   "per_10k": 1.8,
-   "vs_average": 0.52
+   "per_10k": 2.3,
+   "vs_average": 0.78
   },
   {
    "topic": "Crime and justice",
-   "per_10k": 1.4,
-   "vs_average": 0.12
+   "per_10k": 2.0,
+   "vs_average": 0.17
+  },
+  {
+   "topic": "Science",
+   "per_10k": 1.9,
+   "vs_average": 0.52
   }
  ],
  "episodes": [
+  {
+   "id": "42dbbff51620",
+   "title": "\"Literally Babygirl\" (w/ Malin Åkerman)",
+   "date": "2026-12-02",
+   "link": "https://omny.fm/shows/las-culturistas-with-matt-rogers-and-bowen-yang/literally-babygirl-w-malin-kerman",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/0d7fc503-c6ed-4dcf-843a-b5120120d7f4/audio.mp3?utm_source=Podcast&in_playlist=935c500f-8bb0-436b-ba7f-ae2700391b49",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/0d7fc503-c6ed-4dcf-843a-b5120120d7f4/transcript?format=WebVTT&t=1796149752",
+   "minutes": 82.8,
+   "words": 16006,
+   "wpm": 193.4,
+   "questions_per_100_sentences": 7.2,
+   "variety": 0.4187
+  },
   {
    "id": "9011616ba8aa",
    "title": "\"Submerged In Gay Guy\" (w/ Ariana Grande)",
@@ -411,19 +424,6 @@
    "wpm": 183.0,
    "questions_per_100_sentences": 9.7,
    "variety": 0.4177
-  },
-  {
-   "id": "6246a45998db",
-   "title": "\"GOONING\" (w/ Zara Larsson)",
-   "date": "2026-10-07",
-   "link": "https://omny.fm/shows/las-culturistas-with-matt-rogers-and-bowen-yang/gooning-w-zara-larsson",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/899b9b84-966e-49fb-b8d5-b4da0116cde5/audio.mp3?utm_source=Podcast&in_playlist=935c500f-8bb0-436b-ba7f-ae2700391b49",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/899b9b84-966e-49fb-b8d5-b4da0116cde5/transcript?format=WebVTT&t=1791331073",
-   "minutes": 84.4,
-   "words": 15409,
-   "wpm": 182.6,
-   "questions_per_100_sentences": 10.1,
-   "variety": 0.402
   }
  ]
 }

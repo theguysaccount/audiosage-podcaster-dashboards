@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02",
+ "built": "2026-12-04",
  "shows_in_this_run": [
   "behind-the-bastards",
   "heavyweight",
@@ -15,20 +15,20 @@
   "the-meateater-podcast"
  ],
  "topic_average_per_10k": {
-  "Technology and AI": 14.6,
-  "Business and money": 26.2,
-  "Health and medicine": 9.4,
-  "Science": 3.5,
-  "Politics and government": 12.2,
-  "Crime and justice": 11.8,
-  "Sports": 39.9,
-  "Movies, TV and entertainment": 22.6,
-  "Music": 8.8,
-  "History": 6.2,
-  "Family and relationships": 30.1,
-  "Food and drink": 9.7,
-  "Religion and spirituality": 9.9,
-  "Climate and environment": 2.7
+  "Technology and AI": 16.6,
+  "Business and money": 28.3,
+  "Health and medicine": 9.9,
+  "Science": 3.6,
+  "Politics and government": 12.4,
+  "Crime and justice": 11.9,
+  "Sports": 39.6,
+  "Movies, TV and entertainment": 21.2,
+  "Music": 7.5,
+  "History": 5.8,
+  "Family and relationships": 29.2,
+  "Food and drink": 9.5,
+  "Religion and spirituality": 10.2,
+  "Climate and environment": 2.9
  },
- "words": 1342266
+ "words": 1345933
 }

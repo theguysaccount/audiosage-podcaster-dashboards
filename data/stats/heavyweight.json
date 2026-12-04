@@ -1,8 +1,8 @@
 {
  "slug": "heavyweight",
  "name": "Heavyweight",
- "updated": "2026-12-02",
- "built": "2026-12-02",
+ "updated": "2026-12-04",
+ "built": "2026-12-04",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/afbd76b8-eff2-442a-b938-b28e0126edad/d08826cd-f888-4cd3-b700-b28e0126edbb/podcast.rss",
  "website": "https://www.pushkin.fm/podcasts",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/afbd76b8-eff2-442a-b938-b28e0126edad/image.jpg?t=1753291848&size=Large",
@@ -19,7 +19,7 @@
    "phrase": "i remember",
    "count": 60,
    "episodes": 10,
-   "z": 11.17,
+   "z": 11.09,
    "moments": [
     {
      "episode": "0da7a58be6d0",
@@ -37,7 +37,7 @@
    "phrase": "tells me",
    "count": 16,
    "episodes": 8,
-   "z": 8.27,
+   "z": 8.28,
    "moments": [
     {
      "episode": "0da7a58be6d0",
@@ -55,7 +55,7 @@
    "phrase": "you remember",
    "count": 23,
    "episodes": 7,
-   "z": 7.84,
+   "z": 7.49,
    "moments": [
     {
      "episode": "05656f525473",
@@ -73,7 +73,7 @@
    "phrase": "his mom",
    "count": 13,
    "episodes": 5,
-   "z": 7.14,
+   "z": 7.15,
    "moments": [
     {
      "episode": "05656f525473",
@@ -91,7 +91,7 @@
    "phrase": "living room",
    "count": 9,
    "episodes": 4,
-   "z": 6.19,
+   "z": 6.2,
    "moments": [
     {
      "episode": "05656f525473",
@@ -109,7 +109,7 @@
    "phrase": "high school",
    "count": 25,
    "episodes": 5,
-   "z": 6.03,
+   "z": 6.2,
    "moments": [
     {
      "episode": "05656f525473",
@@ -124,10 +124,28 @@
    ]
   },
   {
+   "phrase": "after the break",
+   "count": 20,
+   "episodes": 10,
+   "z": 6.05,
+   "moments": [
+    {
+     "episode": "0da7a58be6d0",
+     "at": 80,
+     "quote": "Today's episode, Sea-Doo. Right after the break. Some journeys are"
+    },
+    {
+     "episode": "05656f525473",
+     "at": 68,
+     "quote": "Today's episode, La Fortitudo. right after the break. Even I"
+    }
+   ]
+  },
+  {
    "phrase": "she tells",
    "count": 10,
    "episodes": 5,
-   "z": 5.83,
+   "z": 5.84,
    "moments": [
     {
      "episode": "0da7a58be6d0",
@@ -142,20 +160,20 @@
    ]
   },
   {
-   "phrase": "years since",
+   "phrase": "feeling like",
    "count": 8,
-   "episodes": 4,
-   "z": 5.59,
+   "episodes": 5,
+   "z": 5.68,
    "moments": [
     {
-     "episode": "27f3b50f668f",
-     "at": 1342,
-     "quote": "year is 2020, two years since Tamara and I first spoke."
+     "episode": "05656f525473",
+     "at": 139,
+     "quote": "on second base feeling like I belonged."
     },
     {
-     "episode": "c3c90d1c1aed",
-     "at": 904,
-     "quote": "It's been 40 years since the incident. 40 years since"
+     "episode": "27f3b50f668f",
+     "at": 862,
+     "quote": "I can't help feeling like Tamara is being hard on herself."
     }
    ]
   },
@@ -163,7 +181,7 @@
    "phrase": "theme song",
    "count": 8,
    "episodes": 8,
-   "z": 5.5,
+   "z": 5.68,
    "moments": [
     {
      "episode": "0da7a58be6d0",
@@ -178,20 +196,20 @@
    ]
   },
   {
-   "phrase": "my parents",
-   "count": 13,
-   "episodes": 5,
-   "z": 5.5,
+   "phrase": "years since",
+   "count": 8,
+   "episodes": 4,
+   "z": 5.68,
    "moments": [
     {
-     "episode": "0da7a58be6d0",
-     "at": 1696,
-     "quote": "Where's your name from, he asks. Oh, my parents got"
+     "episode": "27f3b50f668f",
+     "at": 1342,
+     "quote": "year is 2020, two years since Tamara and I first spoke."
     },
     {
-     "episode": "05656f525473",
-     "at": 220,
-     "quote": "About six weeks after he died, I told my parents"
+     "episode": "c3c90d1c1aed",
+     "at": 904,
+     "quote": "It's been 40 years since the incident. 40 years since"
     }
    ]
   },
@@ -199,7 +217,7 @@
    "phrase": "just remember",
    "count": 7,
    "episodes": 4,
-   "z": 5.47,
+   "z": 5.48,
    "moments": [
     {
      "episode": "05656f525473",
@@ -212,24 +230,6 @@
      "quote": "I just remember this very distinctly that my foster father"
     }
    ]
-  },
-  {
-   "phrase": "email us",
-   "count": 7,
-   "episodes": 7,
-   "z": 5.39,
-   "moments": [
-    {
-     "episode": "0da7a58be6d0",
-     "at": 2402,
-     "quote": "or email us at heavyweight at pushkin.fm. We also have"
-    },
-    {
-     "episode": "27f3b50f668f",
-     "at": 2775,
-     "quote": "Follow us on Instagram at heavyweightpodcast or email us at"
-    }
-   ]
   }
  ],
  "speakers": [],
@@ -239,7 +239,7 @@
   {
    "topic": "Family and relationships",
    "per_10k": 80.4,
-   "vs_average": 2.68
+   "vs_average": 2.75
   },
   {
    "topic": "Sports",
@@ -249,32 +249,32 @@
   {
    "topic": "Music",
    "per_10k": 13.7,
-   "vs_average": 1.56
+   "vs_average": 1.84
   },
   {
    "topic": "Health and medicine",
    "per_10k": 12.0,
-   "vs_average": 1.27
+   "vs_average": 1.21
   },
   {
    "topic": "Religion and spirituality",
    "per_10k": 12.0,
-   "vs_average": 1.21
+   "vs_average": 1.18
   },
   {
    "topic": "Food and drink",
    "per_10k": 7.8,
-   "vs_average": 0.8
+   "vs_average": 0.82
   },
   {
    "topic": "Movies, TV and entertainment",
    "per_10k": 6.1,
-   "vs_average": 0.27
+   "vs_average": 0.29
   },
   {
    "topic": "History",
    "per_10k": 5.9,
-   "vs_average": 0.95
+   "vs_average": 1.02
   },
   {
    "topic": "Crime and justice",
@@ -284,27 +284,27 @@
   {
    "topic": "Business and money",
    "per_10k": 3.8,
-   "vs_average": 0.15
+   "vs_average": 0.13
   },
   {
    "topic": "Politics and government",
    "per_10k": 3.5,
-   "vs_average": 0.29
+   "vs_average": 0.28
   },
   {
    "topic": "Science",
    "per_10k": 2.4,
-   "vs_average": 0.7
+   "vs_average": 0.67
   },
   {
    "topic": "Technology and AI",
    "per_10k": 2.1,
-   "vs_average": 0.14
+   "vs_average": 0.13
   },
   {
    "topic": "Climate and environment",
    "per_10k": 1.0,
-   "vs_average": 0.39
+   "vs_average": 0.35
   }
  ],
  "episodes": [

@@ -1,107 +1,143 @@
 {
  "slug": "my-favorite-murder",
  "name": "My Favorite Murder",
- "updated": "2026-12-02",
- "built": "2026-12-02",
+ "updated": "2026-12-04",
+ "built": "2026-12-04",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/f450d41f-16bc-4ecd-8f6c-b24c004796e2/podcast.rss",
  "website": "https://www.myfavoritemurder.com/",
  "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/f450d41f-16bc-4ecd-8f6c-b24c004796e2/image.jpg?t=1738339997&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-10-29",
- "latest_episode": "2026-11-30",
- "words_analyzed": 83047,
- "pace_wpm": 181.4,
+ "first_episode": "2026-11-02",
+ "latest_episode": "2026-12-03",
+ "words_analyzed": 83317,
+ "pace_wpm": 179.8,
  "minutes_median": 43.3,
- "questions_per_100_sentences": 6.5,
- "variety": 0.506,
+ "questions_per_100_sentences": 6.7,
+ "variety": 0.5036,
  "signature_phrases": [
   {
    "phrase": "my favorite",
-   "count": 55,
+   "count": 56,
    "episodes": 10,
-   "z": 12.2,
+   "z": 12.15,
    "moments": [
+    {
+     "episode": "521fbe5eed6b",
+     "at": 3,
+     "quote": "To My Favorite Murder."
+    },
     {
      "episode": "0ad046eb11f2",
      "at": 18,
      "quote": "To my favorite murder."
-    },
-    {
-     "episode": "355c212d909a",
-     "at": 19,
-     "quote": "To My Favorite Murder, we want to wish you a"
     }
    ]
   },
   {
-   "phrase": "exactly right",
-   "count": 21,
-   "episodes": 10,
-   "z": 8.57,
+   "phrase": "san francisco",
+   "count": 39,
+   "episodes": 5,
+   "z": 11.5,
    "moments": [
     {
-     "episode": "0ad046eb11f2",
-     "at": 1807,
-     "quote": "This has been an Exactly Right production."
+     "episode": "521fbe5eed6b",
+     "at": 353,
+     "quote": "bars in San Francisco, and that they had a great new, like,"
     },
     {
-     "episode": "355c212d909a",
-     "at": 3469,
-     "quote": "This has been an Exactly Right production."
+     "episode": "61287a4aa566",
+     "at": 2086,
+     "quote": "a military hospital in San Francisco where he spends the"
     }
    ]
   },
   {
    "phrase": "holy shit",
-   "count": 19,
-   "episodes": 9,
-   "z": 8.12,
+   "count": 23,
+   "episodes": 10,
+   "z": 8.99,
    "moments": [
+    {
+     "episode": "521fbe5eed6b",
+     "at": 1752,
+     "quote": "as strong as an 8.3. Holy shit. And they just"
+    },
     {
      "episode": "0ad046eb11f2",
      "at": 561,
      "quote": "Holy shit."
+    }
+   ]
+  },
+  {
+   "phrase": "exactly right",
+   "count": 20,
+   "episodes": 10,
+   "z": 8.37,
+   "moments": [
+    {
+     "episode": "521fbe5eed6b",
+     "at": 322,
+     "quote": "She has been an exactly right employee for three long"
     },
     {
-     "episode": "355c212d909a",
-     "at": 603,
-     "quote": "Holy shit."
+     "episode": "0ad046eb11f2",
+     "at": 1807,
+     "quote": "This has been an Exactly Right production."
     }
    ]
   },
   {
    "phrase": "oh my god",
-   "count": 56,
+   "count": 61,
    "episodes": 10,
-   "z": 7.67,
+   "z": 8.33,
    "moments": [
+    {
+     "episode": "521fbe5eed6b",
+     "at": 136,
+     "quote": "my God. Oh, my God, you guys."
+    },
     {
      "episode": "0ad046eb11f2",
      "at": 700,
      "quote": "Oh, my God."
-    },
-    {
-     "episode": "355c212d909a",
-     "at": 337,
-     "quote": "Oh my God."
     }
    ]
   },
   {
    "phrase": "my grandma",
-   "count": 16,
-   "episodes": 4,
-   "z": 7.26,
+   "count": 17,
+   "episodes": 5,
+   "z": 7.69,
    "moments": [
+    {
+     "episode": "521fbe5eed6b",
+     "at": 1357,
+     "quote": "My grandma Grace, this was her great like. This was"
+    },
     {
      "episode": "0ad046eb11f2",
      "at": 237,
      "quote": "band from a box of rings to wear. My grandma"
+    }
+   ]
+  },
+  {
+   "phrase": "they find",
+   "count": 14,
+   "episodes": 4,
+   "z": 6.88,
+   "moments": [
+    {
+     "episode": "521fbe5eed6b",
+     "at": 3678,
+     "quote": "technical officers examine the wreckage. They find two things of note,"
     },
     {
-     "episode": "798333378640",
-     "at": 55,
-     "quote": "my all-time favorite family-slash-holiday memories when my grandma, Barbara Ann,"
+     "episode": "61287a4aa566",
+     "at": 3957,
+     "quote": "Yeah, all these are fake. They find all sorts of"
     }
    ]
   },
@@ -109,7 +145,7 @@
    "phrase": "subject line",
    "count": 16,
    "episodes": 5,
-   "z": 6.77,
+   "z": 6.78,
    "moments": [
     {
      "episode": "0ad046eb11f2",
@@ -124,56 +160,56 @@
    ]
   },
   {
-   "phrase": "true crime",
+   "phrase": "so basically",
    "count": 12,
-   "episodes": 7,
-   "z": 6.33,
+   "episodes": 5,
+   "z": 6.25,
    "moments": [
+    {
+     "episode": "521fbe5eed6b",
+     "at": 1665,
+     "quote": "working here and I'm going to. So, basically, when she"
+    },
+    {
+     "episode": "355c212d909a",
+     "at": 490,
+     "quote": "He uses science. So basically in the early part of"
+    }
+   ]
+  },
+  {
+   "phrase": "true crime",
+   "count": 11,
+   "episodes": 7,
+   "z": 6.2,
+   "moments": [
+    {
+     "episode": "521fbe5eed6b",
+     "at": 787,
+     "quote": "This is a true crime comedy podcast, and some people"
+    },
     {
      "episode": "0ad046eb11f2",
      "at": 1472,
      "quote": "is the one who got me interested in true crime,"
-    },
-    {
-     "episode": "798333378640",
-     "at": 454,
-     "quote": "My mom has always been fascinated by true crime because"
     }
    ]
   },
   {
-   "phrase": "my grandmother",
-   "count": 12,
+   "phrase": "man named",
+   "count": 10,
    "episodes": 4,
-   "z": 6.12,
+   "z": 5.93,
    "moments": [
     {
-     "episode": "0ad046eb11f2",
-     "at": 159,
-     "quote": "scoop of the century. My grandmother has cousins from Staten Island,"
+     "episode": "521fbe5eed6b",
+     "at": 1411,
+     "quote": "man named Dr. Eugene West and And after a year"
     },
     {
-     "episode": "c483571e0390",
-     "at": 1241,
-     "quote": "my grandmother actually had a perfect view of the murder"
-    }
-   ]
-  },
-  {
-   "phrase": "oh shit",
-   "count": 11,
-   "episodes": 8,
-   "z": 5.97,
-   "moments": [
-    {
-     "episode": "0ad046eb11f2",
-     "at": 620,
-     "quote": "the morning and the sun hadn't risen? Oh, shit. That's right."
-    },
-    {
-     "episode": "355c212d909a",
-     "at": 2046,
-     "quote": "To take down mafioso kingpin, everyone's favorite, Charles Lucky Luciano. Oh, shit."
+     "episode": "61287a4aa566",
+     "at": 2774,
+     "quote": "One attendee at this wine dinner is a man named"
     }
    ]
   },
@@ -181,53 +217,17 @@
    "phrase": "thumbs up",
    "count": 10,
    "episodes": 10,
-   "z": 5.89,
+   "z": 5.72,
    "moments": [
+    {
+     "episode": "521fbe5eed6b",
+     "at": 4975,
+     "quote": "the double thumbs up button."
+    },
     {
      "episode": "0ad046eb11f2",
      "at": 1839,
      "quote": "the double thumbs up button. Goodbye."
-    },
-    {
-     "episode": "355c212d909a",
-     "at": 3503,
-     "quote": "the double thumbs up button."
-    }
-   ]
-  },
-  {
-   "phrase": "your list",
-   "count": 10,
-   "episodes": 10,
-   "z": 5.86,
-   "moments": [
-    {
-     "episode": "0ad046eb11f2",
-     "at": 1836,
-     "quote": "My Favorite Murder, Add us to your list and hit"
-    },
-    {
-     "episode": "355c212d909a",
-     "at": 3500,
-     "quote": "My Favorite Murder, add us to your list, and hit"
-    }
-   ]
-  },
-  {
-   "phrase": "up button",
-   "count": 10,
-   "episodes": 10,
-   "z": 5.41,
-   "moments": [
-    {
-     "episode": "0ad046eb11f2",
-     "at": 1839,
-     "quote": "the double thumbs up button. Goodbye."
-    },
-    {
-     "episode": "355c212d909a",
-     "at": 3503,
-     "quote": "the double thumbs up button."
     }
    ]
   }
@@ -238,76 +238,89 @@
  "topics": [
   {
    "topic": "Family and relationships",
-   "per_10k": 49.0,
-   "vs_average": 1.63
+   "per_10k": 44.8,
+   "vs_average": 1.53
   },
   {
    "topic": "Crime and justice",
-   "per_10k": 40.6,
-   "vs_average": 3.45
+   "per_10k": 40.4,
+   "vs_average": 3.39
   },
   {
    "topic": "Food and drink",
-   "per_10k": 26.0,
-   "vs_average": 2.67
+   "per_10k": 26.2,
+   "vs_average": 2.76
   },
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 23.0,
-   "vs_average": 1.02
+   "per_10k": 22.0,
+   "vs_average": 1.04
   },
   {
    "topic": "Business and money",
-   "per_10k": 17.2,
-   "vs_average": 0.66
+   "per_10k": 21.2,
+   "vs_average": 0.75
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 15.8,
-   "vs_average": 1.59
+   "per_10k": 15.0,
+   "vs_average": 1.47
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 11.2,
-   "vs_average": 1.19
+   "per_10k": 12.7,
+   "vs_average": 1.28
   },
   {
    "topic": "Politics and government",
-   "per_10k": 7.3,
-   "vs_average": 0.6
+   "per_10k": 7.6,
+   "vs_average": 0.61
   },
   {
    "topic": "Sports",
-   "per_10k": 7.2,
+   "per_10k": 7.3,
    "vs_average": 0.18
   },
   {
    "topic": "History",
-   "per_10k": 6.5,
-   "vs_average": 1.05
+   "per_10k": 6.2,
+   "vs_average": 1.08
   },
   {
    "topic": "Science",
-   "per_10k": 4.9,
+   "per_10k": 5.2,
    "vs_average": 1.42
   },
   {
    "topic": "Music",
-   "per_10k": 4.3,
-   "vs_average": 0.49
+   "per_10k": 4.7,
+   "vs_average": 0.63
   },
   {
    "topic": "Technology and AI",
    "per_10k": 3.6,
-   "vs_average": 0.25
+   "vs_average": 0.22
   },
   {
    "topic": "Climate and environment",
-   "per_10k": 1.0,
-   "vs_average": 0.36
+   "per_10k": 0.8,
+   "vs_average": 0.28
   }
  ],
  "episodes": [
+  {
+   "id": "521fbe5eed6b",
+   "title": "561 - Live at Paramount Theatre (Oakland Night 1)",
+   "date": "2026-12-03",
+   "link": "https://omny.fm/shows/my-favorite-murder-with-karen-kilgariff-and-georgi/561-live-at-paramount-theatre-oakland-night-1",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/41117d4f-cbb8-44e4-8ec1-b5040130d84c/audio.mp3?utm_source=Podcast&in_playlist=f450d41f-16bc-4ecd-8f6c-b24c004796e2",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/41117d4f-cbb8-44e4-8ec1-b5040130d84c/transcript?format=WebVTT&t=1796262257",
+   "minutes": 83.0,
+   "words": 12803,
+   "wpm": 154.3,
+   "questions_per_100_sentences": 8.7,
+   "variety": 0.4832
+  },
   {
    "id": "0ad046eb11f2",
    "title": "MFM Minisode 516",
@@ -424,19 +437,6 @@
    "wpm": 181.6,
    "questions_per_100_sentences": 7.1,
    "variety": 0.5035
-  },
-  {
-   "id": "03efc10bbac5",
-   "title": "556 - The Halloween Special",
-   "date": "2026-10-29",
-   "link": "https://omny.fm/shows/my-favorite-murder-with-karen-kilgariff-and-georgi/556-the-halloween-special",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/37f6e2b9-4214-4c84-a508-b4e101138e1b/audio.mp3?utm_source=Podcast&in_playlist=f450d41f-16bc-4ecd-8f6c-b24c004796e2",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/37f6e2b9-4214-4c84-a508-b4e101138e1b/transcript?format=WebVTT&t=1793216750",
-   "minutes": 69.2,
-   "words": 12533,
-   "wpm": 181.2,
-   "questions_per_100_sentences": 6.8,
-   "variety": 0.5082
   }
  ]
 }

@@ -1,125 +1,125 @@
 {
  "slug": "the-breakfast-club",
  "name": "The Breakfast Club",
- "updated": "2026-12-02",
- "built": "2026-12-02",
+ "updated": "2026-12-04",
+ "built": "2026-12-04",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/0660e13d-8aa3-45f5-90ef-ae33005f6621/podcast.rss",
  "website": "https://www.iheart.com/podcast/the-breakfast-club-24992238/",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/image.jpg?t=1749760462&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-11-10",
- "latest_episode": "2026-12-01",
- "words_analyzed": 216475,
- "pace_wpm": 212.2,
- "minutes_median": 102.5,
- "questions_per_100_sentences": 11.3,
- "variety": 0.4318,
+ "first_episode": "2026-11-13",
+ "latest_episode": "2026-12-04",
+ "words_analyzed": 212760,
+ "pace_wpm": 208.6,
+ "minutes_median": 100.9,
+ "questions_per_100_sentences": 11.1,
+ "variety": 0.4307,
  "signature_phrases": [
   {
    "phrase": "good morning",
-   "count": 293,
+   "count": 280,
    "episodes": 10,
-   "z": 20.17,
+   "z": 21.27,
    "moments": [
     {
-     "episode": "15e9b64a82f4",
+     "episode": "00c7cfb7db99",
      "at": 5,
-     "quote": "Good morning USA!"
+     "quote": "Good morning USA! <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL>."
     },
     {
-     "episode": "41b863b2b6e9",
-     "at": 26,
-     "quote": "our beautiful listeners. Good morning, Jess Hilarious."
+     "episode": "aba11211c69a",
+     "at": 3,
+     "quote": "Program your alarm to power 105.1 on iHeartRadio. Good morning, USA! <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL>."
     }
    ]
   },
   {
    "phrase": "i'm saying",
-   "count": 192,
+   "count": 179,
    "episodes": 10,
-   "z": 17.15,
+   "z": 17.48,
    "moments": [
     {
-     "episode": "15e9b64a82f4",
-     "at": 1060,
-     "quote": "when you need it most. You know what I'm saying?"
+     "episode": "00c7cfb7db99",
+     "at": 639,
+     "quote": "know what I'm saying? But I feel you, though. It's"
     },
     {
-     "episode": "41b863b2b6e9",
-     "at": 48,
-     "quote": "Vice City baseball bat, you know what I'm saying?"
+     "episode": "aba11211c69a",
+     "at": 1072,
+     "quote": "do and they should that's why i'm saying self-driving cars"
     }
    ]
   },
   {
    "phrase": "south carolina",
-   "count": 124,
+   "count": 106,
    "episodes": 10,
-   "z": 12.89,
+   "z": 11.22,
    "moments": [
     {
-     "episode": "15e9b64a82f4",
-     "at": 6093,
-     "quote": "was home, you know, in South Carolina for the holidays, man,"
+     "episode": "00c7cfb7db99",
+     "at": 3245,
+     "quote": "South Carolina."
     },
     {
-     "episode": "41b863b2b6e9",
-     "at": 991,
-     "quote": "I'm from South Carolina."
+     "episode": "aba11211c69a",
+     "at": 602,
+     "quote": "I'm also going to South Carolina."
     }
    ]
   },
   {
    "phrase": "joining us",
-   "count": 63,
+   "count": 71,
    "episodes": 10,
-   "z": 10.35,
+   "z": 10.81,
    "moments": [
     {
-     "episode": "15e9b64a82f4",
-     "at": 278,
-     "quote": "on the show, Erykah Badu will be joining us."
+     "episode": "00c7cfb7db99",
+     "at": 90,
+     "quote": "And also joining us this morning, Ava DuVernay will be"
     },
     {
-     "episode": "41b863b2b6e9",
-     "at": 154,
-     "quote": "and Kai Fair will be joining us. You know, they're"
-    }
-   ]
-  },
-  {
-   "phrase": "we come",
-   "count": 58,
-   "episodes": 10,
-   "z": 9.91,
-   "moments": [
-    {
-     "episode": "15e9b64a82f4",
-     "at": 2285,
-     "quote": "Now, when we come back, Erykah Badu will be joining us."
-    },
-    {
-     "episode": "41b863b2b6e9",
-     "at": 1247,
-     "quote": "Now, we'll break it all down when we come back,"
+     "episode": "aba11211c69a",
+     "at": 101,
+     "quote": "Today on the show, Kandi Burris will be joining us."
     }
    ]
   },
   {
    "phrase": "let's take",
    "count": 53,
-   "episodes": 9,
-   "z": 9.81,
+   "episodes": 10,
+   "z": 10.0,
    "moments": [
     {
-     "episode": "15e9b64a82f4",
-     "at": 1260,
-     "quote": "Let's take a listen to Tupac on issues with Biggie"
+     "episode": "00c7cfb7db99",
+     "at": 3910,
+     "quote": "Let's take a listen to Jim Jones."
     },
     {
-     "episode": "41b863b2b6e9",
-     "at": 3794,
-     "quote": "comments about Baltimore. Let's take a listen."
+     "episode": "aba11211c69a",
+     "at": 1412,
+     "quote": "she did. Let's take a listen to Angie Martinez on"
+    }
+   ]
+  },
+  {
+   "phrase": "we come",
+   "count": 57,
+   "episodes": 10,
+   "z": 9.96,
+   "moments": [
+    {
+     "episode": "00c7cfb7db99",
+     "at": 1730,
+     "quote": "Now, when we come back, we got front-page news, so"
+    },
+    {
+     "episode": "aba11211c69a",
+     "at": 1771,
+     "quote": "When we come back, we got front page news. It's"
     }
    ]
   },
@@ -127,107 +127,107 @@
    "phrase": "shout out",
    "count": 54,
    "episodes": 10,
-   "z": 9.64,
+   "z": 9.92,
    "moments": [
     {
-     "episode": "15e9b64a82f4",
-     "at": 1391,
-     "quote": "Yeah, shout out to Miss Erica Ford. Talked about, you know,"
+     "episode": "00c7cfb7db99",
+     "at": 1458,
+     "quote": "were confused about this so Shout out to Angie Martinez."
     },
     {
-     "episode": "41b863b2b6e9",
-     "at": 546,
-     "quote": "Shout out to him."
-    }
-   ]
-  },
-  {
-   "phrase": "breakfast club",
-   "count": 243,
-   "episodes": 10,
-   "z": 9.63,
-   "moments": [
-    {
-     "episode": "15e9b64a82f4",
-     "at": 299,
-     "quote": "It's the Breakfast Club. Good morning. We playing Christmas music now, right? Yes,"
-    },
-    {
-     "episode": "41b863b2b6e9",
-     "at": 215,
-     "quote": "Wake your ass up. It's a Friday. It's the Breakfast Club."
-    }
-   ]
-  },
-  {
-   "phrase": "talking about",
-   "count": 204,
-   "episodes": 10,
-   "z": 9.26,
-   "moments": [
-    {
-     "episode": "15e9b64a82f4",
-     "at": 803,
-     "quote": "Oh, you're talking about the sheep or what?"
-    },
-    {
-     "episode": "41b863b2b6e9",
-     "at": 155,
-     "quote": "talking about love and hip-hop, the final chapter, and the"
+     "episode": "aba11211c69a",
+     "at": 633,
+     "quote": "her hand. But, yeah, I just wanted to shout out"
     }
    ]
   },
   {
    "phrase": "come back",
-   "count": 76,
+   "count": 75,
    "episodes": 10,
-   "z": 9.08,
+   "z": 9.72,
    "moments": [
     {
-     "episode": "15e9b64a82f4",
-     "at": 2285,
-     "quote": "Now, when we come back, Erykah Badu will be joining us."
+     "episode": "00c7cfb7db99",
+     "at": 1156,
+     "quote": "When did the book come out? Come back out with"
     },
     {
-     "episode": "41b863b2b6e9",
-     "at": 1247,
-     "quote": "Now, we'll break it all down when we come back,"
+     "episode": "aba11211c69a",
+     "at": 1771,
+     "quote": "When we come back, we got front page news. It's"
     }
    ]
   },
   {
-   "phrase": "woke up",
-   "count": 43,
+   "phrase": "breakfast club",
+   "count": 240,
    "episodes": 10,
-   "z": 8.77,
+   "z": 9.63,
    "moments": [
     {
-     "episode": "15e9b64a82f4",
-     "at": 0,
-     "quote": "Woke up, woke up, wake you up, wake you up,"
+     "episode": "00c7cfb7db99",
+     "at": 205,
+     "quote": "cut let's do heart of the city It's the Breakfast Club."
     },
     {
-     "episode": "41b863b2b6e9",
-     "at": 5892,
-     "quote": "Woke up, woke up, wake you up."
+     "episode": "aba11211c69a",
+     "at": 167,
+     "quote": "Let it snow. It's the Breakfast Club. Come on in. Okay,"
     }
    ]
   },
   {
    "phrase": "i ain't",
-   "count": 72,
+   "count": 59,
    "episodes": 10,
-   "z": 7.92,
+   "z": 9.6,
    "moments": [
     {
-     "episode": "15e9b64a82f4",
-     "at": 213,
-     "quote": "I ain't gonna lie."
+     "episode": "00c7cfb7db99",
+     "at": 60,
+     "quote": "I ain't even grab it."
     },
     {
-     "episode": "41b863b2b6e9",
-     "at": 612,
-     "quote": "I ain't never heard of Solomon."
+     "episode": "aba11211c69a",
+     "at": 600,
+     "quote": "What up, though? I ain't nothing much, man. By the way,"
+    }
+   ]
+  },
+  {
+   "phrase": "talking about",
+   "count": 184,
+   "episodes": 10,
+   "z": 8.72,
+   "moments": [
+    {
+     "episode": "00c7cfb7db99",
+     "at": 1199,
+     "quote": "I'll tell you another good thing since we're talking about that,"
+    },
+    {
+     "episode": "aba11211c69a",
+     "at": 1712,
+     "quote": "be talking about certain icons and y'all like, y'all don't"
+    }
+   ]
+  },
+  {
+   "phrase": "woke up",
+   "count": 40,
+   "episodes": 10,
+   "z": 8.61,
+   "moments": [
+    {
+     "episode": "00c7cfb7db99",
+     "at": 0,
+     "quote": "Woke up, woke up, wake you up, wake you up,"
+    },
+    {
+     "episode": "aba11211c69a",
+     "at": 0,
+     "quote": "Woke up, woke up, wake you up, wake you up,"
     }
    ]
   }
@@ -238,76 +238,115 @@
  "topics": [
   {
    "topic": "Family and relationships",
-   "per_10k": 40.9,
-   "vs_average": 1.36
+   "per_10k": 40.3,
+   "vs_average": 1.38
   },
   {
    "topic": "Business and money",
-   "per_10k": 21.6,
-   "vs_average": 0.82
+   "per_10k": 26.9,
+   "vs_average": 0.95
   },
   {
    "topic": "Politics and government",
-   "per_10k": 21.0,
-   "vs_average": 1.73
+   "per_10k": 22.4,
+   "vs_average": 1.8
   },
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 20.3,
-   "vs_average": 0.9
+   "per_10k": 21.5,
+   "vs_average": 1.01
   },
   {
    "topic": "Music",
-   "per_10k": 19.7,
-   "vs_average": 2.23
-  },
-  {
-   "topic": "Religion and spirituality",
-   "per_10k": 18.3,
-   "vs_average": 1.85
+   "per_10k": 18.5,
+   "vs_average": 2.47
   },
   {
    "topic": "Crime and justice",
-   "per_10k": 16.4,
-   "vs_average": 1.39
+   "per_10k": 17.9,
+   "vs_average": 1.5
   },
   {
    "topic": "Sports",
-   "per_10k": 12.4,
-   "vs_average": 0.31
+   "per_10k": 13.0,
+   "vs_average": 0.33
   },
   {
-   "topic": "Health and medicine",
-   "per_10k": 8.2,
-   "vs_average": 0.87
-  },
-  {
-   "topic": "Food and drink",
-   "per_10k": 7.8,
-   "vs_average": 0.8
+   "topic": "Religion and spirituality",
+   "per_10k": 12.3,
+   "vs_average": 1.2
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 5.8,
-   "vs_average": 0.4
+   "per_10k": 7.6,
+   "vs_average": 0.46
+  },
+  {
+   "topic": "Health and medicine",
+   "per_10k": 6.3,
+   "vs_average": 0.63
   },
   {
    "topic": "History",
-   "per_10k": 5.6,
-   "vs_average": 0.91
+   "per_10k": 4.0,
+   "vs_average": 0.7
+  },
+  {
+   "topic": "Food and drink",
+   "per_10k": 3.9,
+   "vs_average": 0.41
   },
   {
    "topic": "Climate and environment",
-   "per_10k": 2.3,
-   "vs_average": 0.84
+   "per_10k": 2.4,
+   "vs_average": 0.83
   },
   {
    "topic": "Science",
-   "per_10k": 1.8,
-   "vs_average": 0.51
+   "per_10k": 1.7,
+   "vs_average": 0.48
   }
  ],
  "episodes": [
+  {
+   "id": "00c7cfb7db99",
+   "title": "FULL SHOW: Drake Heads Back to Court in Appeal Over Kendrick Lamar’s “Not Like Us” + Ava DuVernay & Erica Ford Interview",
+   "date": "2026-12-04",
+   "link": "https://omny.fm/shows/the-breakfast-club/full-show-drake-heads-back-to-court-in-appeal-over-kendrick-lamar-s-not-like-us-ava-duvernay-erica-ford-interview",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/08dff712-d26b-4c91-bfe3-b516010d139d/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/08dff712-d26b-4c91-bfe3-b516010d139d/transcript?format=WebVTT&t=1796401862",
+   "minutes": 100.1,
+   "words": 20027,
+   "wpm": 200.1,
+   "questions_per_100_sentences": 11.1,
+   "variety": 0.4425
+  },
+  {
+   "id": "aba11211c69a",
+   "title": "FULL SHOW: Angie Martinez Releases The Full 2-Hour Interview With 2Pac + Kandi Burruss Interview",
+   "date": "2026-12-03",
+   "link": "https://omny.fm/shows/the-breakfast-club/full-show-angie-martinez-releases-the-full-2-hour-interview-with-2pac-kandi-burruss-interview",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/5f339aee-2f00-4ca0-a535-b515011f58d9/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/5f339aee-2f00-4ca0-a535-b515011f58d9/transcript?format=WebVTT&t=1796319420",
+   "minutes": 105.4,
+   "words": 21529,
+   "wpm": 204.2,
+   "questions_per_100_sentences": 10.1,
+   "variety": 0.4306
+  },
+  {
+   "id": "030012ede54c",
+   "title": "FULL SHOW:  Druski Premieres New Netflix Series ‘Collect & Praise’ In NYC + Carl Thomas & Brad Gerstner Interview",
+   "date": "2026-12-02",
+   "link": "https://omny.fm/shows/the-breakfast-club/full-show-druski-premieres-new-netflix-series-collect-praise-in-nyc-carl-thomas-brad-gerstner-interview",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/cb584fa3-7775-4df8-b2e2-b5140103e90b/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/cb584fa3-7775-4df8-b2e2-b5140103e90b/transcript?format=WebVTT&t=1796227342",
+   "minutes": 98.3,
+   "words": 19898,
+   "wpm": 202.4,
+   "questions_per_100_sentences": 10.1,
+   "variety": 0.4309
+  },
   {
    "id": "15e9b64a82f4",
    "title": "FULL SHOW: Rihanna Opens Up About LA Home Robbery & Getting Turned Down By Victoria’s Secret + Erykah Badu Interview",
@@ -398,45 +437,6 @@
    "wpm": 213.4,
    "questions_per_100_sentences": 13.2,
    "variety": 0.4233
-  },
-  {
-   "id": "75477105a11d",
-   "title": "FULL SHOW:  Angie Martinez  Unreleased Tupac Shakur Interview Set For Release After 30 Years + Donnell Rawlings Interview",
-   "date": "2026-11-12",
-   "link": "https://omny.fm/shows/the-breakfast-club/full-show-angie-martinez-unreleased-tupac-shakur-interview-set-for-release-after-30-years-donnell-rawlings-interview",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/e6520f43-20f5-4297-83c7-b50000fba4c6/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/e6520f43-20f5-4297-83c7-b50000fba4c6/transcript?format=WebVTT&t=1794497366",
-   "minutes": 105.0,
-   "words": 21750,
-   "wpm": 207.1,
-   "questions_per_100_sentences": 12.5,
-   "variety": 0.4267
-  },
-  {
-   "id": "039066e26ed3",
-   "title": "FULL SHOW:  Brandy & Monica Announce ‘The Boy Is Mine’ Las Vegas Residency + Tye Tribbett & Chef Kardea Brown Interview",
-   "date": "2026-11-11",
-   "link": "https://omny.fm/shows/the-breakfast-club/full-show-brandy-monica-announce-the-boy-is-mine-las-vegas-residency-tye-tribbett-chef-kardea-brown-interview",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/86e76a84-aeb6-44a0-87bf-b4ff010f7a4c/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/86e76a84-aeb6-44a0-87bf-b4ff010f7a4c/transcript?format=WebVTT&t=1794415019",
-   "minutes": 102.8,
-   "words": 21887,
-   "wpm": 212.9,
-   "questions_per_100_sentences": 11.2,
-   "variety": 0.4362
-  },
-  {
-   "id": "321012b95ec4",
-   "title": "FULL SHOW:  Tank Dishes On Conflict Between Usher & Chris Brown On Tour + Ressa Tessa & Queen Afua & SupaNova Slom Interview",
-   "date": "2026-11-10",
-   "link": "https://omny.fm/shows/the-breakfast-club/full-show-tank-dishes-on-conflict-between-usher-chris-brown-on-tour-ressa-tessa-queen-afua-supanova-slom-interview",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/9b064772-1705-42ce-9420-b4fe0122c5da/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/9b064772-1705-42ce-9420-b4fe0122c5da/transcript?format=WebVTT&t=1794332895",
-   "minutes": 103.5,
-   "words": 21532,
-   "wpm": 208.0,
-   "questions_per_100_sentences": 10.1,
-   "variety": 0.4334
   }
  ]
 }

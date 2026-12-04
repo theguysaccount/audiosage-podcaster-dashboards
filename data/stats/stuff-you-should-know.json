@@ -1,18 +1,18 @@
 {
  "slug": "stuff-you-should-know",
  "name": "Stuff You Should Know",
- "updated": "2026-12-02",
- "built": "2026-12-02",
+ "updated": "2026-12-04",
+ "built": "2026-12-04",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/44710ecc-10bb-48d1-93c7-ae270180c33e/podcast.rss",
  "website": "https://www.iheart.com/podcast/105-stuff-you-should-know-26940277/",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/image.jpg?t=1749759419&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-11-10",
- "latest_episode": "2026-12-01",
- "words_analyzed": 64149,
+ "first_episode": "2026-11-12",
+ "latest_episode": "2026-12-03",
+ "words_analyzed": 65061,
  "pace_wpm": 170.7,
- "minutes_median": 44.9,
- "questions_per_100_sentences": 7.0,
+ "minutes_median": 45.8,
+ "questions_per_100_sentences": 7.6,
  "variety": 0.4521,
  "signature_phrases": [
   {
@@ -22,140 +22,176 @@
    "z": 11.07,
    "moments": [
     {
-     "episode": "2923b7fcc2f2",
-     "at": 275,
-     "quote": "Yeah, for sure. And Regen Ag is coming along and saying, yeah,"
+     "episode": "687c99b2947f",
+     "at": 841,
+     "quote": "Yeah, for sure. All right, so they're there. They're doing"
     },
     {
-     "episode": "66c9a5a2e634",
-     "at": 1429,
-     "quote": "Yeah, for sure. So that was a big hit in"
+     "episode": "6158cfbfd987",
+     "at": 121,
+     "quote": "Yeah, for sure."
     }
    ]
   },
   {
    "phrase": "i guess",
-   "count": 71,
+   "count": 62,
    "episodes": 9,
-   "z": 10.04,
+   "z": 8.53,
    "moments": [
     {
-     "episode": "2923b7fcc2f2",
-     "at": 625,
-     "quote": "a result. And so we've lost, I guess, according to"
+     "episode": "687c99b2947f",
+     "at": 329,
+     "quote": "Yeah, he hated people, though. And I guess she dug"
     },
     {
-     "episode": "66c9a5a2e634",
-     "at": 200,
-     "quote": "are just heavy hitters, I guess, if you were in"
-    }
-   ]
-  },
-  {
-   "phrase": "take a break",
-   "count": 14,
-   "episodes": 7,
-   "z": 7.66,
-   "moments": [
-    {
-     "episode": "2923b7fcc2f2",
-     "at": 911,
-     "quote": "should take a break first, though. What do you say, Chuck?"
-    },
-    {
-     "episode": "6ed3e6be28c3",
-     "at": 824,
-     "quote": "Should we take a break? Oh, yeah."
+     "episode": "6158cfbfd987",
+     "at": 672,
+     "quote": "I think so, too. And then I guess it's worth restating, Chuck,"
     }
    ]
   },
   {
    "phrase": "like hey",
-   "count": 29,
-   "episodes": 6,
-   "z": 6.75,
-   "moments": [
-    {
-     "episode": "2923b7fcc2f2",
-     "at": 1903,
-     "quote": "drag them to an area. They're like, hey, this is great."
-    },
-    {
-     "episode": "1094f72614d7",
-     "at": 326,
-     "quote": "they're like, hey, we got all these, you know, almost"
-    }
-   ]
-  },
-  {
-   "phrase": "all that stuff",
-   "count": 13,
-   "episodes": 5,
-   "z": 6.63,
-   "moments": [
-    {
-     "episode": "2923b7fcc2f2",
-     "at": 1051,
-     "quote": "People think it can be stinky and all that stuff."
-    },
-    {
-     "episode": "6ed3e6be28c3",
-     "at": 1445,
-     "quote": "like grabbing a barbell. I just, I hate all that stuff."
-    }
-   ]
-  },
-  {
-   "phrase": "we mentioned",
-   "count": 9,
-   "episodes": 5,
-   "z": 6.11,
-   "moments": [
-    {
-     "episode": "2923b7fcc2f2",
-     "at": 1708,
-     "quote": "improving soil health. And, you know, we mentioned monocultures and"
-    },
-    {
-     "episode": "6ed3e6be28c3",
-     "at": 2578,
-     "quote": "This is about the Canadian tuxedo that we mentioned in"
-    }
-   ]
-  },
-  {
-   "phrase": "i mentioned",
-   "count": 12,
+   "count": 33,
    "episodes": 7,
-   "z": 6.1,
+   "z": 7.99,
    "moments": [
     {
-     "episode": "2923b7fcc2f2",
-     "at": 2145,
-     "quote": "I mentioned early earlier in Act One, I think, About"
+     "episode": "687c99b2947f",
+     "at": 905,
+     "quote": "you know, people like, hey, that's a big island. Maybe"
     },
     {
-     "episode": "d02325b3b225",
-     "at": 894,
-     "quote": "with that one. And I mentioned earlier, you know, it's"
+     "episode": "6158cfbfd987",
+     "at": 683,
+     "quote": "Yeah. Don't just say like, hey, get over it and"
     }
    ]
   },
   {
    "phrase": "stuff like",
-   "count": 21,
-   "episodes": 7,
-   "z": 5.94,
+   "count": 27,
+   "episodes": 8,
+   "z": 7.51,
    "moments": [
+    {
+     "episode": "687c99b2947f",
+     "at": 1409,
+     "quote": "a rifle and, you know, supplies and stuff like that."
+    },
     {
      "episode": "2923b7fcc2f2",
      "at": 283,
      "quote": "of bad stuff. Like we have to take a real"
+    }
+   ]
+  },
+  {
+   "phrase": "we're talking about",
+   "count": 18,
+   "episodes": 8,
+   "z": 6.67,
+   "moments": [
+    {
+     "episode": "687c99b2947f",
+     "at": 49,
+     "quote": "So, yeah, we're talking about what's been called the Galapagos Affair."
+    },
+    {
+     "episode": "6158cfbfd987",
+     "at": 122,
+     "quote": "It's really worth pointing out that when we're talking about"
+    }
+   ]
+  },
+  {
+   "phrase": "take a break",
+   "count": 13,
+   "episodes": 8,
+   "z": 6.59,
+   "moments": [
+    {
+     "episode": "687c99b2947f",
+     "at": 844,
+     "quote": "their thing. You know what? Let's take a break."
+    },
+    {
+     "episode": "6158cfbfd987",
+     "at": 276,
+     "quote": "we take a break and we come back and talk"
+    }
+   ]
+  },
+  {
+   "phrase": "all that stuff",
+   "count": 12,
+   "episodes": 5,
+   "z": 6.34,
+   "moments": [
+    {
+     "episode": "687c99b2947f",
+     "at": 1041,
+     "quote": "like all that stuff costs money. Uh, it seems like"
+    },
+    {
+     "episode": "2923b7fcc2f2",
+     "at": 1051,
+     "quote": "People think it can be stinky and all that stuff."
+    }
+   ]
+  },
+  {
+   "phrase": "right back",
+   "count": 11,
+   "episodes": 8,
+   "z": 6.17,
+   "moments": [
+    {
+     "episode": "687c99b2947f",
+     "at": 850,
+     "quote": "we'll be right back. We'll be right back. All right,"
     },
     {
      "episode": "66c9a5a2e634",
-     "at": 3384,
-     "quote": "packs and stuff like that. Pepsi stuff points. I think"
+     "at": 1167,
+     "quote": "we will be right back right after this."
+    }
+   ]
+  },
+  {
+   "phrase": "if you want",
+   "count": 22,
+   "episodes": 8,
+   "z": 6.1,
+   "moments": [
+    {
+     "episode": "687c99b2947f",
+     "at": 201,
+     "quote": "if you want a free plot of land and no"
+    },
+    {
+     "episode": "6158cfbfd987",
+     "at": 524,
+     "quote": "which is great. That's useful. But if you want to"
+    }
+   ]
+  },
+  {
+   "phrase": "i mentioned",
+   "count": 11,
+   "episodes": 6,
+   "z": 5.87,
+   "moments": [
+    {
+     "episode": "6158cfbfd987",
+     "at": 227,
+     "quote": "Yeah. And, you know, I mentioned one of the bad"
+    },
+    {
+     "episode": "2923b7fcc2f2",
+     "at": 2145,
+     "quote": "I mentioned early earlier in Act One, I think, About"
     }
    ]
   },
@@ -163,71 +199,35 @@
    "phrase": "favorite shows",
    "count": 10,
    "episodes": 10,
-   "z": 5.82,
+   "z": 5.8,
    "moments": [
     {
-     "episode": "2923b7fcc2f2",
-     "at": 2886,
+     "episode": "687c99b2947f",
+     "at": 2842,
      "quote": "or wherever you listen to your favorite shows."
     },
     {
-     "episode": "66c9a5a2e634",
-     "at": 3844,
-     "quote": "your favorite shows."
-    }
-   ]
-  },
-  {
-   "phrase": "mentioned earlier",
-   "count": 8,
-   "episodes": 6,
-   "z": 5.78,
-   "moments": [
-    {
-     "episode": "6ed3e6be28c3",
-     "at": 1817,
-     "quote": "too much fat and cholesterol, like you mentioned earlier. If"
-    },
-    {
-     "episode": "d02325b3b225",
-     "at": 894,
-     "quote": "with that one. And I mentioned earlier, you know, it's"
+     "episode": "6158cfbfd987",
+     "at": 720,
+     "quote": "Apple Podcasts are wherever you listen to your favorite shows."
     }
    ]
   },
   {
    "phrase": "we take",
    "count": 9,
-   "episodes": 6,
-   "z": 5.68,
-   "moments": [
-    {
-     "episode": "66c9a5a2e634",
-     "at": 1267,
-     "quote": "Like a lot of the stuff we take for granted today,"
-    },
-    {
-     "episode": "6ed3e6be28c3",
-     "at": 824,
-     "quote": "Should we take a break? Oh, yeah."
-    }
-   ]
-  },
-  {
-   "phrase": "if you want",
-   "count": 19,
    "episodes": 7,
-   "z": 5.43,
+   "z": 5.47,
    "moments": [
     {
-     "episode": "2923b7fcc2f2",
-     "at": 952,
-     "quote": "If you want to hear a really in-depth episode about composting,"
+     "episode": "687c99b2947f",
+     "at": 1628,
+     "quote": "Should we take another?"
     },
     {
-     "episode": "66c9a5a2e634",
-     "at": 1831,
-     "quote": "And if you want to talk about great product placement,"
+     "episode": "6158cfbfd987",
+     "at": 276,
+     "quote": "we take a break and we come back and talk"
     }
    ]
   }
@@ -237,77 +237,103 @@
  "guests": [],
  "topics": [
   {
-   "topic": "Movies, TV and entertainment",
-   "per_10k": 24.8,
-   "vs_average": 1.1
+   "topic": "Food and drink",
+   "per_10k": 22.1,
+   "vs_average": 2.33
   },
   {
    "topic": "Business and money",
-   "per_10k": 23.7,
-   "vs_average": 0.9
+   "per_10k": 19.7,
+   "vs_average": 0.69
   },
   {
-   "topic": "Food and drink",
-   "per_10k": 21.4,
-   "vs_average": 2.19
+   "topic": "Movies, TV and entertainment",
+   "per_10k": 18.6,
+   "vs_average": 0.88
   },
   {
    "topic": "Crime and justice",
-   "per_10k": 18.4,
-   "vs_average": 1.56
+   "per_10k": 17.7,
+   "vs_average": 1.48
   },
   {
    "topic": "Family and relationships",
-   "per_10k": 14.7,
-   "vs_average": 0.49
+   "per_10k": 15.8,
+   "vs_average": 0.54
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 12.2,
-   "vs_average": 1.29
+   "per_10k": 15.7,
+   "vs_average": 1.58
   },
   {
    "topic": "Politics and government",
-   "per_10k": 9.7,
-   "vs_average": 0.79
+   "per_10k": 9.5,
+   "vs_average": 0.77
   },
   {
    "topic": "Science",
-   "per_10k": 6.1,
-   "vs_average": 1.75
+   "per_10k": 7.1,
+   "vs_average": 1.95
   },
   {
    "topic": "History",
-   "per_10k": 6.1,
-   "vs_average": 0.98
+   "per_10k": 5.4,
+   "vs_average": 0.93
   },
   {
    "topic": "Sports",
-   "per_10k": 5.0,
-   "vs_average": 0.13
+   "per_10k": 4.8,
+   "vs_average": 0.12
   },
   {
    "topic": "Climate and environment",
    "per_10k": 3.4,
-   "vs_average": 1.27
+   "vs_average": 1.15
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 2.7,
-   "vs_average": 0.27
+   "per_10k": 2.6,
+   "vs_average": 0.26
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 1.9,
-   "vs_average": 0.13
+   "per_10k": 1.8,
+   "vs_average": 0.11
   },
   {
    "topic": "Music",
-   "per_10k": 1.9,
-   "vs_average": 0.21
+   "per_10k": 1.8,
+   "vs_average": 0.25
   }
  ],
  "episodes": [
+  {
+   "id": "687c99b2947f",
+   "title": "The Galapagos Affair",
+   "date": "2026-12-03",
+   "link": "https://omny.fm/shows/stuff-you-should-know-1/the-galapagos-affair",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/ff365423-c3f2-41cb-b81e-b501015b8afd/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/ff365423-c3f2-41cb-b81e-b501015b8afd/transcript?format=WebVTT&t=1794604268",
+   "minutes": 47.4,
+   "words": 7986,
+   "wpm": 168.5,
+   "questions_per_100_sentences": 4.9,
+   "variety": 0.4623
+  },
+  {
+   "id": "6158cfbfd987",
+   "title": "Short Stuff: Fear of Needles",
+   "date": "2026-12-02",
+   "link": "https://omny.fm/shows/stuff-you-should-know-1/short-stuff-fear-of-needles",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/a9c76a96-e84d-4d57-b0ad-b4fd013097d6/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a9c76a96-e84d-4d57-b0ad-b4fd013097d6/transcript?format=WebVTT&t=1794249612",
+   "minutes": 12.0,
+   "words": 2161,
+   "wpm": 179.6,
+   "questions_per_100_sentences": 8.1,
+   "variety": 0.4307
+  },
   {
    "id": "2923b7fcc2f2",
    "title": "Can Regenerative Farming Save The Planet?",
@@ -411,32 +437,6 @@
    "wpm": 173.0,
    "questions_per_100_sentences": 9.0,
    "variety": 0.4614
-  },
-  {
-   "id": "5f60ca4f0ea2",
-   "title": "Short Stuff: Boston Molasses Flood",
-   "date": "2026-11-11",
-   "link": "https://omny.fm/shows/stuff-you-should-know-1/short-stuff-boston-molasses-flood",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/d8e56576-619e-4a4b-9c54-b4f6014657e3/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/d8e56576-619e-4a4b-9c54-b4f6014657e3/transcript?format=WebVTT&t=1793649185",
-   "minutes": 11.3,
-   "words": 1993,
-   "wpm": 176.1,
-   "questions_per_100_sentences": 4.3,
-   "variety": 0.4349
-  },
-  {
-   "id": "ce48d00af560",
-   "title": "Zorro! That guy with the sword!",
-   "date": "2026-11-10",
-   "link": "https://omny.fm/shows/stuff-you-should-know-1/zorro-that-guy-with-the-sword",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/698e37d6-6070-476f-a28c-b4f801606d28/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/698e37d6-6070-476f-a28c-b4f801606d28/transcript?format=WebVTT&t=1793827860",
-   "minutes": 43.5,
-   "words": 7242,
-   "wpm": 166.5,
-   "questions_per_100_sentences": 6.5,
-   "variety": 0.4582
   }
  ]
 }

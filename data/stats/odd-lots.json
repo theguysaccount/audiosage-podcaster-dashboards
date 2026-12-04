@@ -1,53 +1,107 @@
 {
  "slug": "odd-lots",
  "name": "Odd Lots",
- "updated": "2026-12-02",
- "built": "2026-12-02",
+ "updated": "2026-12-04",
+ "built": "2026-12-04",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/podcast.rss",
  "website": "https://bloomberg.com/podcasts/odd_lots",
  "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/image.jpg?t=1681322812&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-11-16",
- "latest_episode": "2026-11-30",
- "words_analyzed": 91334,
- "pace_wpm": 181.7,
- "minutes_median": 48.8,
- "questions_per_100_sentences": 10.2,
- "variety": 0.4682,
+ "first_episode": "2026-11-19",
+ "latest_episode": "2026-12-04",
+ "words_analyzed": 93688,
+ "pace_wpm": 179.9,
+ "minutes_median": 50.5,
+ "questions_per_100_sentences": 9.7,
+ "variety": 0.4651,
  "signature_phrases": [
   {
    "phrase": "et cetera",
-   "count": 54,
+   "count": 67,
    "episodes": 10,
-   "z": 13.55,
+   "z": 14.79,
    "moments": [
     {
-     "episode": "e23860455f99",
-     "at": 445,
-     "quote": "make money, et cetera. From which you can have probably"
+     "episode": "16a6729e6e40",
+     "at": 207,
+     "quote": "et cetera. Nowadays, I see it on apps like Duolingo"
     },
     {
-     "episode": "79d479ce02ac",
-     "at": 56,
-     "quote": "affordability agendas, et cetera. None of them, you know, prices"
+     "episode": "3d0588bba7cc",
+     "at": 126,
+     "quote": "does chin-ups, knee tucks, et cetera, on them, on the"
     }
    ]
   },
   {
    "phrase": "follow me",
-   "count": 20,
+   "count": 21,
    "episodes": 10,
-   "z": 8.32,
+   "z": 8.44,
    "moments": [
     {
-     "episode": "e23860455f99",
-     "at": 3092,
-     "quote": "I'm Tracy Allaway. You can follow me at Tracy Allaway."
+     "episode": "16a6729e6e40",
+     "at": 3012,
+     "quote": "I'm Traci Allaway. You can follow me at Traci Allaway."
     },
     {
-     "episode": "79d479ce02ac",
-     "at": 2735,
-     "quote": "You can follow me at Traci Allaway."
+     "episode": "3d0588bba7cc",
+     "at": 54,
+     "quote": "You know because you follow me on Twitter."
+    }
+   ]
+  },
+  {
+   "phrase": "stock market",
+   "count": 19,
+   "episodes": 5,
+   "z": 8.07,
+   "moments": [
+    {
+     "episode": "3d0588bba7cc",
+     "at": 1695,
+     "quote": "of economic growth depends on this thing. The stock market"
+    },
+    {
+     "episode": "e23860455f99",
+     "at": 95,
+     "quote": "stock market. It sits at the center of U.S.-China relations,"
+    }
+   ]
+  },
+  {
+   "phrase": "about ai",
+   "count": 19,
+   "episodes": 7,
+   "z": 7.85,
+   "moments": [
+    {
+     "episode": "16a6729e6e40",
+     "at": 1945,
+     "quote": "But one of them is about AI assisted clones on"
+    },
+    {
+     "episode": "3d0588bba7cc",
+     "at": 953,
+     "quote": "he's been reading, you know, learning more about AI recently."
+    }
+   ]
+  },
+  {
+   "phrase": "long term",
+   "count": 19,
+   "episodes": 8,
+   "z": 7.43,
+   "moments": [
+    {
+     "episode": "16a6729e6e40",
+     "at": 657,
+     "quote": "do in friendships. Long-term friendships is one of the keys"
+    },
+    {
+     "episode": "3d0588bba7cc",
+     "at": 3124,
+     "quote": "medication that is helping people with a very long-term condition"
     }
    ]
   },
@@ -55,107 +109,17 @@
    "phrase": "can follow",
    "count": 20,
    "episodes": 10,
-   "z": 8.16,
+   "z": 7.21,
    "moments": [
     {
-     "episode": "e23860455f99",
-     "at": 3092,
+     "episode": "16a6729e6e40",
+     "at": 3012,
+     "quote": "I'm Traci Allaway. You can follow me at Traci Allaway."
+    },
+    {
+     "episode": "3d0588bba7cc",
+     "at": 3642,
      "quote": "I'm Tracy Allaway. You can follow me at Tracy Allaway."
-    },
-    {
-     "episode": "79d479ce02ac",
-     "at": 2735,
-     "quote": "You can follow me at Traci Allaway."
-    }
-   ]
-  },
-  {
-   "phrase": "stock market",
-   "count": 21,
-   "episodes": 5,
-   "z": 8.0,
-   "moments": [
-    {
-     "episode": "e23860455f99",
-     "at": 95,
-     "quote": "stock market. It sits at the center of U.S.-China relations,"
-    },
-    {
-     "episode": "4375df19dcd6",
-     "at": 915,
-     "quote": "is very, ties or very focused on the stock market"
-    }
-   ]
-  },
-  {
-   "phrase": "long term",
-   "count": 20,
-   "episodes": 7,
-   "z": 7.93,
-   "moments": [
-    {
-     "episode": "e23860455f99",
-     "at": 2578,
-     "quote": "up to do industrial policy over the long term. And"
-    },
-    {
-     "episode": "79d479ce02ac",
-     "at": 876,
-     "quote": "don't usually have like a long-term contract with your grocery"
-    }
-   ]
-  },
-  {
-   "phrase": "about ai",
-   "count": 15,
-   "episodes": 5,
-   "z": 6.98,
-   "moments": [
-    {
-     "episode": "79d479ce02ac",
-     "at": 2539,
-     "quote": "to ask her about AI and its role in affordability"
-    },
-    {
-     "episode": "4375df19dcd6",
-     "at": 1154,
-     "quote": "you care about AI, these are front and center questions."
-    }
-   ]
-  },
-  {
-   "phrase": "you look",
-   "count": 43,
-   "episodes": 9,
-   "z": 6.98,
-   "moments": [
-    {
-     "episode": "e23860455f99",
-     "at": 227,
-     "quote": "certain logic to it. But I think if you look"
-    },
-    {
-     "episode": "79d479ce02ac",
-     "at": 518,
-     "quote": "intuitively you look at the world and you see a"
-    }
-   ]
-  },
-  {
-   "phrase": "talk to us",
-   "count": 14,
-   "episodes": 7,
-   "z": 6.95,
-   "moments": [
-    {
-     "episode": "79d479ce02ac",
-     "at": 1812,
-     "quote": "Can you talk to us a little bit more about"
-    },
-    {
-     "episode": "cac5315a62db",
-     "at": 707,
-     "quote": "other delivery services were doing. Talk to us about that,"
     }
    ]
   },
@@ -163,7 +127,7 @@
    "phrase": "companies like",
    "count": 14,
    "episodes": 4,
-   "z": 6.69,
+   "z": 6.89,
    "moments": [
     {
      "episode": "be56133c6ea8",
@@ -178,56 +142,92 @@
    ]
   },
   {
-   "phrase": "you mentioned",
-   "count": 17,
-   "episodes": 7,
+   "phrase": "silicon valley",
+   "count": 13,
+   "episodes": 4,
+   "z": 6.68,
+   "moments": [
+    {
+     "episode": "3d0588bba7cc",
+     "at": 1006,
+     "quote": "innovations that happened at Silicon Valley like better ad targeting,"
+    },
+    {
+     "episode": "be56133c6ea8",
+     "at": 102,
+     "quote": "the Silicon Valley way. Not in the Berkeley way."
+    }
+   ]
+  },
+  {
+   "phrase": "build out",
+   "count": 19,
+   "episodes": 4,
    "z": 6.55,
    "moments": [
+    {
+     "episode": "79d479ce02ac",
+     "at": 793,
+     "quote": "And then we need build out of renewable energy."
+    },
+    {
+     "episode": "4375df19dcd6",
+     "at": 1355,
+     "quote": "or dampening the AI build-out, is that something that's on"
+    }
+   ]
+  },
+  {
+   "phrase": "you mentioned",
+   "count": 16,
+   "episodes": 6,
+   "z": 6.47,
+   "moments": [
+    {
+     "episode": "3d0588bba7cc",
+     "at": 907,
+     "quote": "You mentioned your dad was a mathematician. What did his"
+    },
     {
      "episode": "e23860455f99",
      "at": 798,
      "quote": "you know, you mentioned many of these indices are at"
-    },
-    {
-     "episode": "cac5315a62db",
-     "at": 301,
-     "quote": "you mentioned materials. Even if Casey himself is not necessarily"
     }
    ]
   },
   {
-   "phrase": "china has",
-   "count": 18,
-   "episodes": 4,
-   "z": 6.46,
+   "phrase": "much for coming",
+   "count": 17,
+   "episodes": 10,
+   "z": 6.34,
    "moments": [
     {
-     "episode": "e23860455f99",
-     "at": 703,
-     "quote": "people who don't own assets have been struggling. China has"
+     "episode": "16a6729e6e40",
+     "at": 263,
+     "quote": "much for coming on All Thoughts."
     },
     {
-     "episode": "be56133c6ea8",
-     "at": 104,
-     "quote": "China has, oh, no one's weird in the Berkeley way"
+     "episode": "3d0588bba7cc",
+     "at": 288,
+     "quote": "York Times. So, Ezra, thank you so much for coming"
     }
    ]
   },
   {
-   "phrase": "bit more",
+   "phrase": "someone who",
    "count": 21,
-   "episodes": 8,
-   "z": 6.39,
+   "episodes": 9,
+   "z": 6.33,
    "moments": [
     {
-     "episode": "79d479ce02ac",
-     "at": 1512,
-     "quote": "you say a bit more about the long term supply"
+     "episode": "16a6729e6e40",
+     "at": 240,
+     "quote": "going to be speaking to with someone who has a"
     },
     {
-     "episode": "cac5315a62db",
-     "at": 1065,
-     "quote": "these packages. Talk a little bit more about, I guess,"
+     "episode": "3d0588bba7cc",
+     "at": 257,
+     "quote": "Speaking of someone who is capable of talking about many"
     }
    ]
   }
@@ -238,76 +238,102 @@
  "topics": [
   {
    "topic": "Business and money",
-   "per_10k": 110.1,
-   "vs_average": 4.21
+   "per_10k": 98.5,
+   "vs_average": 3.48
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 72.8,
-   "vs_average": 5.0
-  },
-  {
-   "topic": "Sports",
-   "per_10k": 22.3,
-   "vs_average": 0.56
+   "per_10k": 82.0,
+   "vs_average": 4.95
   },
   {
    "topic": "Politics and government",
-   "per_10k": 20.6,
-   "vs_average": 1.69
+   "per_10k": 19.6,
+   "vs_average": 1.58
   },
   {
-   "topic": "Crime and justice",
-   "per_10k": 9.2,
-   "vs_average": 0.78
+   "topic": "Sports",
+   "per_10k": 14.3,
+   "vs_average": 0.36
   },
   {
    "topic": "Climate and environment",
-   "per_10k": 8.0,
-   "vs_average": 2.96
+   "per_10k": 10.2,
+   "vs_average": 3.48
   },
   {
-   "topic": "History",
-   "per_10k": 7.0,
-   "vs_average": 1.13
+   "topic": "Crime and justice",
+   "per_10k": 7.4,
+   "vs_average": 0.62
   },
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 6.9,
-   "vs_average": 0.31
-  },
-  {
-   "topic": "Food and drink",
-   "per_10k": 3.9,
-   "vs_average": 0.41
-  },
-  {
-   "topic": "Science",
-   "per_10k": 3.7,
-   "vs_average": 1.07
+   "per_10k": 6.8,
+   "vs_average": 0.32
   },
   {
    "topic": "Family and relationships",
-   "per_10k": 3.5,
-   "vs_average": 0.12
+   "per_10k": 6.6,
+   "vs_average": 0.23
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 2.6,
-   "vs_average": 0.28
+   "per_10k": 5.4,
+   "vs_average": 0.55
+  },
+  {
+   "topic": "History",
+   "per_10k": 5.2,
+   "vs_average": 0.9
+  },
+  {
+   "topic": "Science",
+   "per_10k": 4.3,
+   "vs_average": 1.18
+  },
+  {
+   "topic": "Food and drink",
+   "per_10k": 4.2,
+   "vs_average": 0.44
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 1.1,
-   "vs_average": 0.11
+   "per_10k": 1.4,
+   "vs_average": 0.14
   },
   {
    "topic": "Music",
-   "per_10k": 0.8,
-   "vs_average": 0.09
+   "per_10k": 0.5,
+   "vs_average": 0.07
   }
  ],
  "episodes": [
+  {
+   "id": "16a6729e6e40",
+   "title": "Bing Gordon on the Gamification of Everything",
+   "date": "2026-12-04",
+   "link": "https://omny.fm/shows/odd-lots/bing-gordon-on-the-gamification-of-everything",
+   "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/fab5200e-5b47-4f34-913a-b51500f073b7/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/fab5200e-5b47-4f34-913a-b51500f073b7/transcript?format=WebVTT&t=1796308852",
+   "minutes": 51.3,
+   "words": 9161,
+   "wpm": 178.7,
+   "questions_per_100_sentences": 11.1,
+   "variety": 0.4609
+  },
+  {
+   "id": "3d0588bba7cc",
+   "title": "Ezra Klein on Bottlenecks and the AI Boom",
+   "date": "2026-12-03",
+   "link": "https://omny.fm/shows/odd-lots/ezra-klein-on-bottlenecks-and-the-ai-boom",
+   "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/4a732a07-ba06-4c09-b29b-b514016c98f3/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/4a732a07-ba06-4c09-b29b-b514016c98f3/transcript?format=WebVTT&t=1796249635",
+   "minutes": 61.9,
+   "words": 11428,
+   "wpm": 184.5,
+   "questions_per_100_sentences": 6.4,
+   "variety": 0.4531
+  },
   {
    "id": "e23860455f99",
    "title": "Louis-Vincent Gave on the New State of US-China Relations",
@@ -411,32 +437,6 @@
    "wpm": 198.9,
    "questions_per_100_sentences": 10.2,
    "variety": 0.4712
-  },
-  {
-   "id": "3954396b826a",
-   "title": "How GTA VI Became the Most Expensive Video Game Ever Made",
-   "date": "2026-11-18",
-   "link": "https://omny.fm/shows/odd-lots/how-gta-vi-became-the-most-expensive-video-game-ever-made",
-   "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/8dad6dc9-ed8d-497d-8cde-b50501578aa2/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/8dad6dc9-ed8d-497d-8cde-b50501578aa2/transcript?format=WebVTT&t=1794948959",
-   "minutes": 50.3,
-   "words": 9369,
-   "wpm": 186.3,
-   "questions_per_100_sentences": 10.8,
-   "variety": 0.4501
-  },
-  {
-   "id": "1d0fdc711bd1",
-   "title": "The Impossible Trilemma That Hangs Over the Nvidia Crisis",
-   "date": "2026-11-16",
-   "link": "https://omny.fm/shows/odd-lots/the-impossible-trilemma-that-hangs-over-the-nvidia-crisis",
-   "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/4bf9cb81-2185-4513-8d9c-b5010173862f/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/4bf9cb81-2185-4513-8d9c-b5010173862f/transcript?format=WebVTT&t=1794609623",
-   "minutes": 45.9,
-   "words": 8866,
-   "wpm": 193.2,
-   "questions_per_100_sentences": 17.6,
-   "variety": 0.4715
   }
  ]
 }
