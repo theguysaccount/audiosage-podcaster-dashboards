@@ -1,233 +1,233 @@
 {
  "slug": "the-breakfast-club",
  "name": "The Breakfast Club",
- "updated": "2026-12-04",
- "built": "2026-12-04",
+ "updated": "2026-12-08",
+ "built": "2026-12-08",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/0660e13d-8aa3-45f5-90ef-ae33005f6621/podcast.rss",
  "website": "https://www.iheart.com/podcast/the-breakfast-club-24992238/",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/image.jpg?t=1749760462&size=Large",
- "episodes_analyzed": 10,
- "first_episode": "2026-11-13",
- "latest_episode": "2026-12-04",
- "words_analyzed": 212760,
- "pace_wpm": 208.6,
- "minutes_median": 100.9,
+ "episodes_analyzed": 9,
+ "first_episode": "2026-11-17",
+ "latest_episode": "2026-12-07",
+ "words_analyzed": 189141,
+ "pace_wpm": 204.2,
+ "minutes_median": 100.1,
  "questions_per_100_sentences": 11.1,
- "variety": 0.4307,
+ "variety": 0.4344,
  "signature_phrases": [
   {
    "phrase": "good morning",
-   "count": 280,
-   "episodes": 10,
-   "z": 21.27,
+   "count": 229,
+   "episodes": 9,
+   "z": 20.65,
    "moments": [
+    {
+     "episode": "917ec552f7d7",
+     "at": 5,
+     "quote": "Good morning, USA! <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL>."
+    },
     {
      "episode": "00c7cfb7db99",
      "at": 5,
      "quote": "Good morning USA! <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL>."
-    },
-    {
-     "episode": "aba11211c69a",
-     "at": 3,
-     "quote": "Program your alarm to power 105.1 on iHeartRadio. Good morning, USA! <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL>."
     }
    ]
   },
   {
    "phrase": "i'm saying",
-   "count": 179,
-   "episodes": 10,
-   "z": 17.48,
+   "count": 97,
+   "episodes": 9,
+   "z": 11.8,
    "moments": [
+    {
+     "episode": "917ec552f7d7",
+     "at": 1323,
+     "quote": "I didn't say angry no I'm saying I'm used to"
+    },
     {
      "episode": "00c7cfb7db99",
      "at": 639,
      "quote": "know what I'm saying? But I feel you, though. It's"
-    },
-    {
-     "episode": "aba11211c69a",
-     "at": 1072,
-     "quote": "do and they should that's why i'm saying self-driving cars"
-    }
-   ]
-  },
-  {
-   "phrase": "south carolina",
-   "count": 106,
-   "episodes": 10,
-   "z": 11.22,
-   "moments": [
-    {
-     "episode": "00c7cfb7db99",
-     "at": 3245,
-     "quote": "South Carolina."
-    },
-    {
-     "episode": "aba11211c69a",
-     "at": 602,
-     "quote": "I'm also going to South Carolina."
     }
    ]
   },
   {
    "phrase": "joining us",
-   "count": 71,
-   "episodes": 10,
-   "z": 10.81,
+   "count": 61,
+   "episodes": 9,
+   "z": 10.1,
    "moments": [
+    {
+     "episode": "917ec552f7d7",
+     "at": 164,
+     "quote": "Robert Greene will be joining us."
+    },
     {
      "episode": "00c7cfb7db99",
      "at": 90,
      "quote": "And also joining us this morning, Ava DuVernay will be"
-    },
-    {
-     "episode": "aba11211c69a",
-     "at": 101,
-     "quote": "Today on the show, Kandi Burris will be joining us."
     }
    ]
   },
   {
    "phrase": "let's take",
-   "count": 53,
-   "episodes": 10,
-   "z": 10.0,
+   "count": 46,
+   "episodes": 9,
+   "z": 9.85,
    "moments": [
+    {
+     "episode": "917ec552f7d7",
+     "at": 1225,
+     "quote": "Let's take a listen."
+    },
     {
      "episode": "00c7cfb7db99",
      "at": 3910,
      "quote": "Let's take a listen to Jim Jones."
-    },
-    {
-     "episode": "aba11211c69a",
-     "at": 1412,
-     "quote": "she did. Let's take a listen to Angie Martinez on"
-    }
-   ]
-  },
-  {
-   "phrase": "we come",
-   "count": 57,
-   "episodes": 10,
-   "z": 9.96,
-   "moments": [
-    {
-     "episode": "00c7cfb7db99",
-     "at": 1730,
-     "quote": "Now, when we come back, we got front-page news, so"
-    },
-    {
-     "episode": "aba11211c69a",
-     "at": 1771,
-     "quote": "When we come back, we got front page news. It's"
-    }
-   ]
-  },
-  {
-   "phrase": "shout out",
-   "count": 54,
-   "episodes": 10,
-   "z": 9.92,
-   "moments": [
-    {
-     "episode": "00c7cfb7db99",
-     "at": 1458,
-     "quote": "were confused about this so Shout out to Angie Martinez."
-    },
-    {
-     "episode": "aba11211c69a",
-     "at": 633,
-     "quote": "her hand. But, yeah, I just wanted to shout out"
-    }
-   ]
-  },
-  {
-   "phrase": "come back",
-   "count": 75,
-   "episodes": 10,
-   "z": 9.72,
-   "moments": [
-    {
-     "episode": "00c7cfb7db99",
-     "at": 1156,
-     "quote": "When did the book come out? Come back out with"
-    },
-    {
-     "episode": "aba11211c69a",
-     "at": 1771,
-     "quote": "When we come back, we got front page news. It's"
-    }
-   ]
-  },
-  {
-   "phrase": "breakfast club",
-   "count": 240,
-   "episodes": 10,
-   "z": 9.63,
-   "moments": [
-    {
-     "episode": "00c7cfb7db99",
-     "at": 205,
-     "quote": "cut let's do heart of the city It's the Breakfast Club."
-    },
-    {
-     "episode": "aba11211c69a",
-     "at": 167,
-     "quote": "Let it snow. It's the Breakfast Club. Come on in. Okay,"
     }
    ]
   },
   {
    "phrase": "i ain't",
-   "count": 59,
-   "episodes": 10,
-   "z": 9.6,
+   "count": 53,
+   "episodes": 9,
+   "z": 9.84,
    "moments": [
+    {
+     "episode": "917ec552f7d7",
+     "at": 991,
+     "quote": "it's just the way it is. I ain't afraid of Don."
+    },
     {
      "episode": "00c7cfb7db99",
      "at": 60,
      "quote": "I ain't even grab it."
-    },
-    {
-     "episode": "aba11211c69a",
-     "at": 600,
-     "quote": "What up, though? I ain't nothing much, man. By the way,"
     }
    ]
   },
   {
-   "phrase": "talking about",
-   "count": 184,
-   "episodes": 10,
-   "z": 8.72,
+   "phrase": "breakfast club",
+   "count": 207,
+   "episodes": 9,
+   "z": 9.16,
    "moments": [
     {
-     "episode": "00c7cfb7db99",
-     "at": 1199,
-     "quote": "I'll tell you another good thing since we're talking about that,"
+     "episode": "917ec552f7d7",
+     "at": 225,
+     "quote": "The Breakfast Club. Let's get in some front page news."
     },
     {
-     "episode": "aba11211c69a",
-     "at": 1712,
-     "quote": "be talking about certain icons and y'all like, y'all don't"
+     "episode": "00c7cfb7db99",
+     "at": 205,
+     "quote": "cut let's do heart of the city It's the Breakfast Club."
     }
    ]
   },
   {
    "phrase": "woke up",
-   "count": 40,
-   "episodes": 10,
-   "z": 8.61,
+   "count": 38,
+   "episodes": 9,
+   "z": 8.93,
    "moments": [
     {
-     "episode": "00c7cfb7db99",
+     "episode": "917ec552f7d7",
      "at": 0,
      "quote": "Woke up, woke up, wake you up, wake you up,"
     },
     {
-     "episode": "aba11211c69a",
+     "episode": "00c7cfb7db99",
      "at": 0,
      "quote": "Woke up, woke up, wake you up, wake you up,"
+    }
+   ]
+  },
+  {
+   "phrase": "we come",
+   "count": 39,
+   "episodes": 9,
+   "z": 8.87,
+   "moments": [
+    {
+     "episode": "917ec552f7d7",
+     "at": 1987,
+     "quote": "Now, when we come back, Robert Green will be joining us."
+    },
+    {
+     "episode": "00c7cfb7db99",
+     "at": 1730,
+     "quote": "Now, when we come back, we got front-page news, so"
+    }
+   ]
+  },
+  {
+   "phrase": "shout out",
+   "count": 39,
+   "episodes": 9,
+   "z": 8.65,
+   "moments": [
+    {
+     "episode": "917ec552f7d7",
+     "at": 508,
+     "quote": "Senate at the same time. Shout out to."
+    },
+    {
+     "episode": "00c7cfb7db99",
+     "at": 1458,
+     "quote": "were confused about this so Shout out to Angie Martinez."
+    }
+   ]
+  },
+  {
+   "phrase": "she gets",
+   "count": 38,
+   "episodes": 9,
+   "z": 8.5,
+   "moments": [
+    {
+     "episode": "917ec552f7d7",
+     "at": 1172,
+     "quote": "She gets them from somebody that knows somebody. She gets"
+    },
+    {
+     "episode": "00c7cfb7db99",
+     "at": 1331,
+     "quote": "She gets them from somebody that knows somebody."
+    }
+   ]
+  },
+  {
+   "phrase": "come back",
+   "count": 57,
+   "episodes": 9,
+   "z": 8.26,
+   "moments": [
+    {
+     "episode": "917ec552f7d7",
+     "at": 1987,
+     "quote": "Now, when we come back, Robert Green will be joining us."
+    },
+    {
+     "episode": "00c7cfb7db99",
+     "at": 1156,
+     "quote": "When did the book come out? Come back out with"
+    }
+   ]
+  },
+  {
+   "phrase": "want to hear",
+   "count": 35,
+   "episodes": 9,
+   "z": 8.15,
+   "moments": [
+    {
+     "episode": "917ec552f7d7",
+     "at": 571,
+     "quote": "We want to hear from you on The Breakfast Club. Hello,"
+    },
+    {
+     "episode": "00c7cfb7db99",
+     "at": 598,
+     "quote": "We want to hear from you on The Breakfast Club."
     }
    ]
   }
@@ -238,76 +238,89 @@
  "topics": [
   {
    "topic": "Family and relationships",
-   "per_10k": 40.3,
-   "vs_average": 1.38
-  },
-  {
-   "topic": "Business and money",
-   "per_10k": 26.9,
-   "vs_average": 0.95
-  },
-  {
-   "topic": "Politics and government",
-   "per_10k": 22.4,
-   "vs_average": 1.8
-  },
-  {
-   "topic": "Movies, TV and entertainment",
-   "per_10k": 21.5,
-   "vs_average": 1.01
-  },
-  {
-   "topic": "Music",
-   "per_10k": 18.5,
-   "vs_average": 2.47
-  },
-  {
-   "topic": "Crime and justice",
-   "per_10k": 17.9,
+   "per_10k": 43.6,
    "vs_average": 1.5
   },
   {
+   "topic": "Business and money",
+   "per_10k": 26.6,
+   "vs_average": 1.0
+  },
+  {
+   "topic": "Politics and government",
+   "per_10k": 24.3,
+   "vs_average": 1.96
+  },
+  {
+   "topic": "Movies, TV and entertainment",
+   "per_10k": 21.3,
+   "vs_average": 1.03
+  },
+  {
+   "topic": "Crime and justice",
+   "per_10k": 18.7,
+   "vs_average": 1.59
+  },
+  {
+   "topic": "Music",
+   "per_10k": 15.3,
+   "vs_average": 2.3
+  },
+  {
    "topic": "Sports",
-   "per_10k": 13.0,
-   "vs_average": 0.33
+   "per_10k": 14.3,
+   "vs_average": 0.35
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 12.3,
-   "vs_average": 1.2
+   "per_10k": 13.0,
+   "vs_average": 1.26
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 7.6,
+   "per_10k": 8.3,
    "vs_average": 0.46
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 6.3,
-   "vs_average": 0.63
+   "per_10k": 6.7,
+   "vs_average": 0.68
   },
   {
    "topic": "History",
-   "per_10k": 4.0,
-   "vs_average": 0.7
+   "per_10k": 4.4,
+   "vs_average": 0.8
   },
   {
    "topic": "Food and drink",
-   "per_10k": 3.9,
-   "vs_average": 0.41
+   "per_10k": 2.9,
+   "vs_average": 0.32
   },
   {
    "topic": "Climate and environment",
-   "per_10k": 2.4,
-   "vs_average": 0.83
+   "per_10k": 2.6,
+   "vs_average": 0.67
   },
   {
    "topic": "Science",
-   "per_10k": 1.7,
-   "vs_average": 0.48
+   "per_10k": 1.5,
+   "vs_average": 0.38
   }
  ],
  "episodes": [
+  {
+   "id": "917ec552f7d7",
+   "title": "FULL SHOW: Josh Hart Apologizes After 'Black Wife' Comments With Jalen Brunson + Robert Greene & Dr. Jamaal Bowman Interview",
+   "date": "2026-12-07",
+   "link": "https://omny.fm/shows/the-breakfast-club/full-show-josh-hart-apologizes-after-black-wife-comments-with-jalen-brunson-robert-greene-dr-jamaal-bowman-interview",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/f3b8e376-3878-4fe2-8616-b519011bb03d/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/f3b8e376-3878-4fe2-8616-b519011bb03d/transcript?format=WebVTT&t=1796664497",
+   "minutes": 100.0,
+   "words": 20334,
+   "wpm": 203.4,
+   "questions_per_100_sentences": 11.4,
+   "variety": 0.4435
+  },
   {
    "id": "00c7cfb7db99",
    "title": "FULL SHOW: Drake Heads Back to Court in Appeal Over Kendrick Lamar’s “Not Like Us” + Ava DuVernay & Erica Ford Interview",
@@ -411,32 +424,6 @@
    "wpm": 214.5,
    "questions_per_100_sentences": 10.0,
    "variety": 0.43
-  },
-  {
-   "id": "7fa730e0a6c7",
-   "title": "FULL SHOW:  Jeezy Reschedules Shows, Cardi B Books Jet, Chris Brown Has Theories About FAA Ground Stop + Westside Gunn & Tiki Davis Interview",
-   "date": "2026-11-16",
-   "link": "https://omny.fm/shows/the-breakfast-club/full-show-jeezy-reschedules-shows-cardi-b-books-jet-chris-brown-has-theories-about-faa-ground-stop-westside-gunn-tiki-davis-interview",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/de7b7a2d-bf7b-4986-90ce-b50400fc2357/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/de7b7a2d-bf7b-4986-90ce-b50400fc2357/transcript?format=WebVTT&t=1794844007",
-   "minutes": 108.8,
-   "words": 23736,
-   "wpm": 218.1,
-   "questions_per_100_sentences": 12.7,
-   "variety": 0.4267
-  },
-  {
-   "id": "528475ad6acb",
-   "title": "FULL SHOW:  The Breakfast Club Broadcast Live From South Carolina State University With Special Guest Belly Gang Kushington, Lil Boss, Honor Roll Ft. Nyla Symone",
-   "date": "2026-11-13",
-   "link": "https://omny.fm/shows/the-breakfast-club/full-show-the-breakfast-club-broadcast-live-from-south-carolina-state-university-with-special-guest-belly-gang-kushington-lil-boss-honor-roll-ft-nyla-symone",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/65b9ccd5-ee44-41f9-bb1b-b50101082133/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/65b9ccd5-ee44-41f9-bb1b-b50101082133/transcript?format=WebVTT&t=1794586202",
-   "minutes": 94.8,
-   "words": 20217,
-   "wpm": 213.4,
-   "questions_per_100_sentences": 13.2,
-   "variety": 0.4233
   }
  ]
 }

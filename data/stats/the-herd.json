@@ -1,8 +1,8 @@
 {
  "slug": "the-herd",
  "name": "The Herd with Colin Cowherd",
- "updated": "2026-12-04",
- "built": "2026-12-04",
+ "updated": "2026-12-08",
+ "built": "2026-12-08",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/1508ddb2-0c9a-42f6-aafe-ae3300346aa9/bf391792-153e-41b3-9d3d-ae3300346ad8/podcast.rss",
  "website": "https://www.iheart.com/podcast/the-herd-w-colin-cowherd-27332740/",
  "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/1508ddb2-0c9a-42f6-aafe-ae3300346aa9/bf391792-153e-41b3-9d3d-ae3300346ad8/image.jpg?t=1788379017&size=Large",
@@ -19,7 +19,7 @@
    "phrase": "texas tech",
    "count": 62,
    "episodes": 9,
-   "z": 15.01,
+   "z": 15.25,
    "moments": [
     {
      "episode": "713dff3b4ff8",
@@ -37,7 +37,7 @@
    "phrase": "fox sports",
    "count": 49,
    "episodes": 10,
-   "z": 13.76,
+   "z": 13.66,
    "moments": [
     {
      "episode": "83bc12af6f31",
@@ -55,7 +55,7 @@
    "phrase": "sports radio",
    "count": 47,
    "episodes": 10,
-   "z": 13.29,
+   "z": 13.14,
    "moments": [
     {
      "episode": "83bc12af6f31",
@@ -70,10 +70,28 @@
    ]
   },
   {
+   "phrase": "aaron rodgers",
+   "count": 41,
+   "episodes": 10,
+   "z": 11.6,
+   "moments": [
+    {
+     "episode": "83bc12af6f31",
+     "at": 85,
+     "quote": "Rodgers apologists, the Aaron Rodgers fanboys go down in flames."
+    },
+    {
+     "episode": "713dff3b4ff8",
+     "at": 1239,
+     "quote": "who wrote a book on Aaron Rodgers. So it's just,"
+    }
+   ]
+  },
+  {
    "phrase": "notre dame",
    "count": 34,
    "episodes": 7,
-   "z": 11.4,
+   "z": 11.43,
    "moments": [
     {
      "episode": "83bc12af6f31",
@@ -91,7 +109,7 @@
    "phrase": "college football",
    "count": 38,
    "episodes": 10,
-   "z": 10.89,
+   "z": 11.06,
    "moments": [
     {
      "episode": "83bc12af6f31",
@@ -106,28 +124,10 @@
    ]
   },
   {
-   "phrase": "aaron rodgers",
-   "count": 41,
-   "episodes": 10,
-   "z": 10.76,
-   "moments": [
-    {
-     "episode": "83bc12af6f31",
-     "at": 85,
-     "quote": "Rodgers apologists, the Aaron Rodgers fanboys go down in flames."
-    },
-    {
-     "episode": "713dff3b4ff8",
-     "at": 1239,
-     "quote": "who wrote a book on Aaron Rodgers. So it's just,"
-    }
-   ]
-  },
-  {
    "phrase": "last year",
    "count": 44,
    "episodes": 10,
-   "z": 10.42,
+   "z": 10.32,
    "moments": [
     {
      "episode": "83bc12af6f31",
@@ -145,7 +145,7 @@
    "phrase": "super bowl",
    "count": 31,
    "episodes": 9,
-   "z": 9.35,
+   "z": 9.95,
    "moments": [
     {
      "episode": "83bc12af6f31",
@@ -160,46 +160,10 @@
    ]
   },
   {
-   "phrase": "ohio state",
-   "count": 22,
-   "episodes": 6,
-   "z": 9.1,
-   "moments": [
-    {
-     "episode": "713dff3b4ff8",
-     "at": 1976,
-     "quote": "year and Ohio State two years ago is a great example."
-    },
-    {
-     "episode": "cca6d7b186ab",
-     "at": 250,
-     "quote": "Indiana beat USC, but Indiana lost to Washington and Ohio State,"
-    }
-   ]
-  },
-  {
-   "phrase": "first round",
-   "count": 23,
-   "episodes": 8,
-   "z": 8.9,
-   "moments": [
-    {
-     "episode": "83bc12af6f31",
-     "at": 1781,
-     "quote": "top of the first round pick. And immediately it was,"
-    },
-    {
-     "episode": "713dff3b4ff8",
-     "at": 108,
-     "quote": "first-round pick. Jared Goff goes to Cal. His dad was"
-    }
-   ]
-  },
-  {
    "phrase": "mike mccarthy",
    "count": 35,
    "episodes": 8,
-   "z": 8.85,
+   "z": 9.45,
    "moments": [
     {
      "episode": "83bc12af6f31",
@@ -214,10 +178,46 @@
    ]
   },
   {
+   "phrase": "first round",
+   "count": 23,
+   "episodes": 8,
+   "z": 9.4,
+   "moments": [
+    {
+     "episode": "83bc12af6f31",
+     "at": 1781,
+     "quote": "top of the first round pick. And immediately it was,"
+    },
+    {
+     "episode": "713dff3b4ff8",
+     "at": 108,
+     "quote": "first-round pick. Jared Goff goes to Cal. His dad was"
+    }
+   ]
+  },
+  {
+   "phrase": "us live",
+   "count": 22,
+   "episodes": 10,
+   "z": 9.21,
+   "moments": [
+    {
+     "episode": "83bc12af6f31",
+     "at": 2,
+     "quote": "catch us live every weekday on Fox Sports Radio and"
+    },
+    {
+     "episode": "713dff3b4ff8",
+     "at": 2,
+     "quote": "catch us live every weekday on Fox Sports Radio and"
+    }
+   ]
+  },
+  {
    "phrase": "animal thunderdome",
    "count": 20,
    "episodes": 10,
-   "z": 8.59,
+   "z": 8.83,
    "moments": [
     {
      "episode": "83bc12af6f31",
@@ -239,52 +239,52 @@
   {
    "topic": "Sports",
    "per_10k": 212.2,
-   "vs_average": 5.36
+   "vs_average": 5.14
   },
   {
    "topic": "Technology and AI",
    "per_10k": 16.2,
-   "vs_average": 0.98
+   "vs_average": 0.9
   },
   {
    "topic": "Business and money",
    "per_10k": 11.2,
-   "vs_average": 0.39
+   "vs_average": 0.42
   },
   {
    "topic": "Movies, TV and entertainment",
    "per_10k": 9.2,
-   "vs_average": 0.43
+   "vs_average": 0.45
   },
   {
    "topic": "Family and relationships",
    "per_10k": 6.2,
-   "vs_average": 0.21
+   "vs_average": 0.22
   },
   {
    "topic": "Climate and environment",
    "per_10k": 3.3,
-   "vs_average": 1.11
+   "vs_average": 0.83
   },
   {
    "topic": "History",
    "per_10k": 2.7,
-   "vs_average": 0.46
+   "vs_average": 0.48
   },
   {
    "topic": "Food and drink",
    "per_10k": 2.5,
-   "vs_average": 0.27
+   "vs_average": 0.28
   },
   {
    "topic": "Health and medicine",
    "per_10k": 1.6,
-   "vs_average": 0.16
+   "vs_average": 0.17
   },
   {
    "topic": "Science",
    "per_10k": 1.2,
-   "vs_average": 0.33
+   "vs_average": 0.3
   },
   {
    "topic": "Politics and government",
@@ -304,7 +304,7 @@
   {
    "topic": "Music",
    "per_10k": 0.4,
-   "vs_average": 0.06
+   "vs_average": 0.07
   }
  ],
  "episodes": [

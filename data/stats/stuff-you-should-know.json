@@ -1,107 +1,107 @@
 {
  "slug": "stuff-you-should-know",
  "name": "Stuff You Should Know",
- "updated": "2026-12-04",
- "built": "2026-12-04",
+ "updated": "2026-12-08",
+ "built": "2026-12-08",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/44710ecc-10bb-48d1-93c7-ae270180c33e/podcast.rss",
  "website": "https://www.iheart.com/podcast/105-stuff-you-should-know-26940277/",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/image.jpg?t=1749759419&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-11-12",
- "latest_episode": "2026-12-03",
- "words_analyzed": 65061,
+ "first_episode": "2026-11-17",
+ "latest_episode": "2026-12-08",
+ "words_analyzed": 64921,
  "pace_wpm": 170.7,
  "minutes_median": 45.8,
  "questions_per_100_sentences": 7.6,
- "variety": 0.4521,
+ "variety": 0.4507,
  "signature_phrases": [
   {
    "phrase": "yeah for sure",
-   "count": 29,
+   "count": 31,
    "episodes": 9,
-   "z": 11.07,
+   "z": 11.5,
    "moments": [
+    {
+     "episode": "9c132bfbc58b",
+     "at": 845,
+     "quote": "Yeah, for sure. Wasn't he known as a hermit?"
+    },
     {
      "episode": "687c99b2947f",
      "at": 841,
      "quote": "Yeah, for sure. All right, so they're there. They're doing"
-    },
-    {
-     "episode": "6158cfbfd987",
-     "at": 121,
-     "quote": "Yeah, for sure."
-    }
-   ]
-  },
-  {
-   "phrase": "i guess",
-   "count": 62,
-   "episodes": 9,
-   "z": 8.53,
-   "moments": [
-    {
-     "episode": "687c99b2947f",
-     "at": 329,
-     "quote": "Yeah, he hated people, though. And I guess she dug"
-    },
-    {
-     "episode": "6158cfbfd987",
-     "at": 672,
-     "quote": "I think so, too. And then I guess it's worth restating, Chuck,"
-    }
-   ]
-  },
-  {
-   "phrase": "like hey",
-   "count": 33,
-   "episodes": 7,
-   "z": 7.99,
-   "moments": [
-    {
-     "episode": "687c99b2947f",
-     "at": 905,
-     "quote": "you know, people like, hey, that's a big island. Maybe"
-    },
-    {
-     "episode": "6158cfbfd987",
-     "at": 683,
-     "quote": "Yeah. Don't just say like, hey, get over it and"
     }
    ]
   },
   {
    "phrase": "stuff like",
-   "count": 27,
+   "count": 34,
    "episodes": 8,
-   "z": 7.51,
+   "z": 9.12,
    "moments": [
+    {
+     "episode": "9c132bfbc58b",
+     "at": 610,
+     "quote": "hermits like, you know, Thoreau and stuff like that. We'll"
+    },
     {
      "episode": "687c99b2947f",
      "at": 1409,
      "quote": "a rifle and, you know, supplies and stuff like that."
-    },
-    {
-     "episode": "2923b7fcc2f2",
-     "at": 283,
-     "quote": "of bad stuff. Like we have to take a real"
     }
    ]
   },
   {
-   "phrase": "we're talking about",
-   "count": 18,
-   "episodes": 8,
-   "z": 6.67,
+   "phrase": "like hey",
+   "count": 35,
+   "episodes": 7,
+   "z": 8.36,
    "moments": [
+    {
+     "episode": "9c132bfbc58b",
+     "at": 692,
+     "quote": "live by themselves for safety. But then once it was like, hey,"
+    },
+    {
+     "episode": "687c99b2947f",
+     "at": 905,
+     "quote": "you know, people like, hey, that's a big island. Maybe"
+    }
+   ]
+  },
+  {
+   "phrase": "i guess",
+   "count": 63,
+   "episodes": 9,
+   "z": 8.14,
+   "moments": [
+    {
+     "episode": "9c132bfbc58b",
+     "at": 155,
+     "quote": "lonely place. And the word, the sort of, I guess—"
+    },
+    {
+     "episode": "687c99b2947f",
+     "at": 329,
+     "quote": "Yeah, he hated people, though. And I guess she dug"
+    }
+   ]
+  },
+  {
+   "phrase": "we're talking",
+   "count": 23,
+   "episodes": 9,
+   "z": 7.35,
+   "moments": [
+    {
+     "episode": "9c132bfbc58b",
+     "at": 115,
+     "quote": "And that's certainly true because we're talking about hermits. And"
+    },
     {
      "episode": "687c99b2947f",
      "at": 49,
      "quote": "So, yeah, we're talking about what's been called the Galapagos Affair."
-    },
-    {
-     "episode": "6158cfbfd987",
-     "at": 122,
-     "quote": "It's really worth pointing out that when we're talking about"
     }
    ]
   },
@@ -109,17 +109,35 @@
    "phrase": "take a break",
    "count": 13,
    "episodes": 8,
-   "z": 6.59,
+   "z": 6.56,
    "moments": [
+    {
+     "episode": "9c132bfbc58b",
+     "at": 1041,
+     "quote": "Should we take a break? All right. We're going to"
+    },
     {
      "episode": "687c99b2947f",
      "at": 844,
      "quote": "their thing. You know what? Let's take a break."
+    }
+   ]
+  },
+  {
+   "phrase": "favorite shows",
+   "count": 10,
+   "episodes": 10,
+   "z": 6.4,
+   "moments": [
+    {
+     "episode": "9c132bfbc58b",
+     "at": 2626,
+     "quote": "or wherever you listen to your favorite shows."
     },
     {
-     "episode": "6158cfbfd987",
-     "at": 276,
-     "quote": "we take a break and we come back and talk"
+     "episode": "687c99b2947f",
+     "at": 2842,
+     "quote": "or wherever you listen to your favorite shows."
     }
    ]
   },
@@ -127,7 +145,7 @@
    "phrase": "all that stuff",
    "count": 12,
    "episodes": 5,
-   "z": 6.34,
+   "z": 6.24,
    "moments": [
     {
      "episode": "687c99b2947f",
@@ -143,9 +161,9 @@
   },
   {
    "phrase": "right back",
-   "count": 11,
-   "episodes": 8,
-   "z": 6.17,
+   "count": 10,
+   "episodes": 7,
+   "z": 6.11,
    "moments": [
     {
      "episode": "687c99b2947f",
@@ -166,68 +184,50 @@
    "z": 6.1,
    "moments": [
     {
+     "episode": "9c132bfbc58b",
+     "at": 667,
+     "quote": "Yeah. Uh, if you want to talk about the first big, um,"
+    },
+    {
      "episode": "687c99b2947f",
      "at": 201,
      "quote": "if you want a free plot of land and no"
-    },
-    {
-     "episode": "6158cfbfd987",
-     "at": 524,
-     "quote": "which is great. That's useful. But if you want to"
     }
    ]
   },
   {
    "phrase": "i mentioned",
-   "count": 11,
+   "count": 10,
    "episodes": 6,
-   "z": 5.87,
+   "z": 5.48,
    "moments": [
+    {
+     "episode": "9c132bfbc58b",
+     "at": 2097,
+     "quote": "Yeah, two years. I know I mentioned this before, but"
+    },
     {
      "episode": "6158cfbfd987",
      "at": 227,
      "quote": "Yeah. And, you know, I mentioned one of the bad"
-    },
-    {
-     "episode": "2923b7fcc2f2",
-     "at": 2145,
-     "quote": "I mentioned early earlier in Act One, I think, About"
     }
    ]
   },
   {
-   "phrase": "favorite shows",
-   "count": 10,
-   "episodes": 10,
-   "z": 5.8,
-   "moments": [
-    {
-     "episode": "687c99b2947f",
-     "at": 2842,
-     "quote": "or wherever you listen to your favorite shows."
-    },
-    {
-     "episode": "6158cfbfd987",
-     "at": 720,
-     "quote": "Apple Podcasts are wherever you listen to your favorite shows."
-    }
-   ]
-  },
-  {
-   "phrase": "we take",
-   "count": 9,
+   "phrase": "over the years",
+   "count": 11,
    "episodes": 7,
-   "z": 5.47,
+   "z": 5.48,
    "moments": [
     {
-     "episode": "687c99b2947f",
-     "at": 1628,
-     "quote": "Should we take another?"
+     "episode": "9c132bfbc58b",
+     "at": 2201,
+     "quote": "a splash over the years. You mentioned the Unabomber and"
     },
     {
-     "episode": "6158cfbfd987",
-     "at": 276,
-     "quote": "we take a break and we come back and talk"
+     "episode": "687c99b2947f",
+     "at": 2356,
+     "quote": "all the mistreatment over the years, because Dora said that"
     }
    ]
   }
@@ -238,76 +238,89 @@
  "topics": [
   {
    "topic": "Food and drink",
-   "per_10k": 22.1,
+   "per_10k": 20.9,
    "vs_average": 2.33
   },
   {
    "topic": "Business and money",
    "per_10k": 19.7,
-   "vs_average": 0.69
+   "vs_average": 0.74
   },
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 18.6,
-   "vs_average": 0.88
+   "per_10k": 19.7,
+   "vs_average": 0.96
   },
   {
    "topic": "Crime and justice",
-   "per_10k": 17.7,
-   "vs_average": 1.48
-  },
-  {
-   "topic": "Family and relationships",
-   "per_10k": 15.8,
-   "vs_average": 0.54
+   "per_10k": 17.6,
+   "vs_average": 1.49
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 15.7,
-   "vs_average": 1.58
+   "per_10k": 16.0,
+   "vs_average": 1.65
+  },
+  {
+   "topic": "Family and relationships",
+   "per_10k": 15.9,
+   "vs_average": 0.55
   },
   {
    "topic": "Politics and government",
-   "per_10k": 9.5,
-   "vs_average": 0.77
-  },
-  {
-   "topic": "Science",
-   "per_10k": 7.1,
-   "vs_average": 1.95
+   "per_10k": 9.1,
+   "vs_average": 0.73
   },
   {
    "topic": "History",
-   "per_10k": 5.4,
-   "vs_average": 0.93
+   "per_10k": 7.5,
+   "vs_average": 1.36
   },
   {
-   "topic": "Sports",
-   "per_10k": 4.8,
-   "vs_average": 0.12
-  },
-  {
-   "topic": "Climate and environment",
-   "per_10k": 3.4,
-   "vs_average": 1.15
+   "topic": "Science",
+   "per_10k": 6.6,
+   "vs_average": 1.65
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 2.6,
-   "vs_average": 0.26
+   "per_10k": 6.5,
+   "vs_average": 0.63
+  },
+  {
+   "topic": "Sports",
+   "per_10k": 4.2,
+   "vs_average": 0.1
+  },
+  {
+   "topic": "Climate and environment",
+   "per_10k": 3.1,
+   "vs_average": 0.78
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 1.8,
-   "vs_average": 0.11
+   "per_10k": 2.3,
+   "vs_average": 0.13
   },
   {
    "topic": "Music",
-   "per_10k": 1.8,
-   "vs_average": 0.25
+   "per_10k": 2.0,
+   "vs_average": 0.3
   }
  ],
  "episodes": [
+  {
+   "id": "9c132bfbc58b",
+   "title": "Hermits: Quiet, Solitary Living",
+   "date": "2026-12-08",
+   "link": "https://omny.fm/shows/stuff-you-should-know-1/hermits-quiet-solitary-living",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/5d44ce29-f1d4-48a3-a971-b504016a5acc/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/5d44ce29-f1d4-48a3-a971-b504016a5acc/transcript?format=WebVTT&t=1794866564",
+   "minutes": 43.8,
+   "words": 7510,
+   "wpm": 171.6,
+   "questions_per_100_sentences": 7.9,
+   "variety": 0.4519
+  },
   {
    "id": "687c99b2947f",
    "title": "The Galapagos Affair",
@@ -424,19 +437,6 @@
    "wpm": 178.8,
    "questions_per_100_sentences": 4.7,
    "variety": 0.4578
-  },
-  {
-   "id": "4a5648bdfe62",
-   "title": "The World Needs More Manatees",
-   "date": "2026-11-12",
-   "link": "https://omny.fm/shows/stuff-you-should-know-1/the-world-needs-more-manatees",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/da2b4202-c37a-4266-a838-b4f801627ec7/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/da2b4202-c37a-4266-a838-b4f801627ec7/transcript?format=WebVTT&t=1793828253",
-   "minutes": 44.2,
-   "words": 7650,
-   "wpm": 173.0,
-   "questions_per_100_sentences": 9.0,
-   "variety": 0.4614
   }
  ]
 }

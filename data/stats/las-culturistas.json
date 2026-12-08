@@ -1,8 +1,8 @@
 {
  "slug": "las-culturistas",
  "name": "Las Culturistas",
- "updated": "2026-12-04",
- "built": "2026-12-04",
+ "updated": "2026-12-08",
+ "built": "2026-12-08",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/935c500f-8bb0-436b-ba7f-ae2700391b49/podcast.rss",
  "website": "https://twitter.com/LasCulturistas",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/image.jpg?t=1794944259&size=Large",
@@ -19,7 +19,7 @@
    "phrase": "feel like",
    "count": 158,
    "episodes": 9,
-   "z": 13.8,
+   "z": 13.61,
    "moments": [
     {
      "episode": "42dbbff51620",
@@ -37,7 +37,7 @@
    "phrase": "oh my god",
    "count": 105,
    "episodes": 9,
-   "z": 12.6,
+   "z": 12.85,
    "moments": [
     {
      "episode": "42dbbff51620",
@@ -55,7 +55,7 @@
    "phrase": "you guys",
    "count": 136,
    "episodes": 9,
-   "z": 11.77,
+   "z": 11.94,
    "moments": [
     {
      "episode": "42dbbff51620",
@@ -73,7 +73,7 @@
    "phrase": "so funny",
    "count": 38,
    "episodes": 9,
-   "z": 9.68,
+   "z": 9.56,
    "moments": [
     {
      "episode": "42dbbff51620",
@@ -109,7 +109,7 @@
    "phrase": "you heard",
    "count": 30,
    "episodes": 9,
-   "z": 8.55,
+   "z": 8.68,
    "moments": [
     {
      "episode": "42dbbff51620",
@@ -127,7 +127,7 @@
    "phrase": "i loved",
    "count": 31,
    "episodes": 8,
-   "z": 8.51,
+   "z": 8.32,
    "moments": [
     {
      "episode": "42dbbff51620",
@@ -145,7 +145,7 @@
    "phrase": "one minute",
    "count": 22,
    "episodes": 9,
-   "z": 7.4,
+   "z": 7.72,
    "moments": [
     {
      "episode": "42dbbff51620",
@@ -163,7 +163,7 @@
    "phrase": "we love",
    "count": 32,
    "episodes": 8,
-   "z": 7.27,
+   "z": 7.7,
    "moments": [
     {
      "episode": "42dbbff51620",
@@ -181,7 +181,7 @@
    "phrase": "pop culture",
    "count": 18,
    "episodes": 5,
-   "z": 6.99,
+   "z": 7.02,
    "moments": [
     {
      "episode": "42dbbff51620",
@@ -214,20 +214,20 @@
    ]
   },
   {
-   "phrase": "my hands",
-   "count": 17,
-   "episodes": 8,
-   "z": 6.75,
+   "phrase": "so much",
+   "count": 86,
+   "episodes": 9,
+   "z": 6.86,
    "moments": [
     {
-     "episode": "9011616ba8aa",
-     "at": 2022,
-     "quote": "to put your thing. I know how to hold my hands."
+     "episode": "42dbbff51620",
+     "at": 262,
+     "quote": "also so much more. I mean, one of our favorites,"
     },
     {
-     "episode": "5f31195192f3",
-     "at": 11,
-     "quote": "watching me right now, I am holding in my hands"
+     "episode": "9011616ba8aa",
+     "at": 622,
+     "quote": "Well, I loved it so much. Yeah, yeah, yeah."
     }
    ]
   }
@@ -239,7 +239,7 @@
   {
    "topic": "Movies, TV and entertainment",
    "per_10k": 41.9,
-   "vs_average": 1.98
+   "vs_average": 2.03
   },
   {
    "topic": "Family and relationships",
@@ -249,27 +249,27 @@
   {
    "topic": "Music",
    "per_10k": 16.7,
-   "vs_average": 2.23
+   "vs_average": 2.5
   },
   {
    "topic": "Religion and spirituality",
    "per_10k": 13.6,
-   "vs_average": 1.34
+   "vs_average": 1.33
   },
   {
    "topic": "Food and drink",
    "per_10k": 8.5,
-   "vs_average": 0.89
+   "vs_average": 0.95
   },
   {
    "topic": "Health and medicine",
    "per_10k": 8.4,
-   "vs_average": 0.85
+   "vs_average": 0.86
   },
   {
    "topic": "Sports",
    "per_10k": 8.1,
-   "vs_average": 0.21
+   "vs_average": 0.2
   },
   {
    "topic": "Politics and government",
@@ -279,22 +279,22 @@
   {
    "topic": "Business and money",
    "per_10k": 6.7,
-   "vs_average": 0.24
+   "vs_average": 0.25
   },
   {
    "topic": "Technology and AI",
    "per_10k": 4.7,
-   "vs_average": 0.28
+   "vs_average": 0.26
   },
   {
    "topic": "History",
    "per_10k": 3.1,
-   "vs_average": 0.54
+   "vs_average": 0.56
   },
   {
    "topic": "Climate and environment",
    "per_10k": 2.3,
-   "vs_average": 0.78
+   "vs_average": 0.58
   },
   {
    "topic": "Crime and justice",
@@ -304,7 +304,7 @@
   {
    "topic": "Science",
    "per_10k": 1.9,
-   "vs_average": 0.52
+   "vs_average": 0.47
   }
  ],
  "episodes": [

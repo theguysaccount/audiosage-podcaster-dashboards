@@ -1,107 +1,107 @@
 {
  "slug": "the-dan-patrick-show",
  "name": "The Dan Patrick Show",
- "updated": "2026-12-04",
- "built": "2026-12-04",
+ "updated": "2026-12-08",
+ "built": "2026-12-08",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/4818243e-950b-4fc4-8a22-ae320005bb09/podcast.rss",
  "website": "https://www.iheart.com/podcast/1119-the-dan-patrick-show-60330018/",
  "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/4818243e-950b-4fc4-8a22-ae320005bb09/image.jpg?t=1758907311&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-12-01",
- "latest_episode": "2026-12-04",
- "words_analyzed": 68348,
- "pace_wpm": 165.5,
+ "first_episode": "2026-12-02",
+ "latest_episode": "2026-12-07",
+ "words_analyzed": 69161,
+ "pace_wpm": 167.1,
  "minutes_median": 41.5,
- "questions_per_100_sentences": 8.5,
- "variety": 0.4657,
+ "questions_per_100_sentences": 8.6,
+ "variety": 0.4703,
  "signature_phrases": [
   {
    "phrase": "college football",
-   "count": 56,
+   "count": 50,
    "episodes": 10,
-   "z": 15.0,
+   "z": 13.99,
    "moments": [
     {
-     "episode": "fe8c9a361dc7",
-     "at": 237,
-     "quote": "All right, we'll talk some college football. Joel Klatt, lead"
+     "episode": "046bc5e145bc",
+     "at": 601,
+     "quote": "uh ucla college football tradition as a whole texas i"
     },
     {
-     "episode": "e402a6a576e5",
-     "at": 849,
-     "quote": "that's chasing college football now and all these games, I"
+     "episode": "50eeb8f4eebe",
+     "at": 622,
+     "quote": "college football playoff committee skews Southern, skews SEC. The people"
     }
    ]
   },
   {
    "phrase": "sports radio",
-   "count": 43,
+   "count": 49,
    "episodes": 10,
-   "z": 12.75,
+   "z": 13.79,
    "moments": [
     {
-     "episode": "fe8c9a361dc7",
+     "episode": "046bc5e145bc",
      "at": 3,
      "quote": "Sports Radio."
     },
     {
-     "episode": "e402a6a576e5",
+     "episode": "50eeb8f4eebe",
      "at": 3,
-     "quote": "Sports Radio."
+     "quote": "Sports Radio. It's hour two on this Monday. Starting lineup."
     }
    ]
   },
   {
    "phrase": "fox sports",
-   "count": 37,
+   "count": 43,
    "episodes": 10,
-   "z": 11.49,
+   "z": 12.66,
    "moments": [
     {
-     "episode": "fe8c9a361dc7",
-     "at": 240,
-     "quote": "analyst for Fox Sports, will join us. We got football"
+     "episode": "046bc5e145bc",
+     "at": 1052,
+     "quote": "noon Eastern or 6 to 9 Pacific on Fox Sports Radio."
     },
     {
-     "episode": "e402a6a576e5",
-     "at": 1100,
-     "quote": "on Fox Sports Radio and the iHeartRadio app."
+     "episode": "50eeb8f4eebe",
+     "at": 1009,
+     "quote": "6 to 9 Pacific on Fox Sports Radio. Find your"
     }
    ]
   },
   {
-   "phrase": "coming up",
-   "count": 38,
-   "episodes": 10,
-   "z": 10.69,
+   "phrase": "super bowl",
+   "count": 35,
+   "episodes": 8,
+   "z": 11.25,
    "moments": [
     {
-     "episode": "fe8c9a361dc7",
-     "at": 318,
-     "quote": "we'll talk to Joel Klatt about the matchups coming up"
+     "episode": "046bc5e145bc",
+     "at": 274,
+     "quote": "a running back or wide receiver. Super Bowl odds. Buffalo"
     },
     {
-     "episode": "e402a6a576e5",
-     "at": 44,
-     "quote": "He'll join us coming up in about 20 minutes from now."
+     "episode": "50eeb8f4eebe",
+     "at": 167,
+     "quote": "A Niners-Chiefs Super Bowl seems highly possible again."
     }
    ]
   },
   {
-   "phrase": "phone calls",
-   "count": 28,
-   "episodes": 10,
-   "z": 10.61,
+   "phrase": "ohio state",
+   "count": 31,
+   "episodes": 7,
+   "z": 11.18,
    "moments": [
     {
-     "episode": "fe8c9a361dc7",
-     "at": 178,
-     "quote": "Phone calls. Bring them on."
+     "episode": "046bc5e145bc",
+     "at": 722,
+     "quote": "And I do wonder if that was Ohio State, let's say."
     },
     {
-     "episode": "e402a6a576e5",
-     "at": 328,
-     "quote": "877-3DP-SHOW. Operator Tyler sitting by. He'll take your phone calls here."
+     "episode": "50eeb8f4eebe",
+     "at": 368,
+     "quote": "huge Ohio State fan, and I got... A couple of points,"
     }
    ]
   },
@@ -109,125 +109,125 @@
    "phrase": "notre dame",
    "count": 28,
    "episodes": 7,
-   "z": 10.14,
+   "z": 10.12,
    "moments": [
     {
-     "episode": "b6408807572c",
-     "at": 2080,
-     "quote": "Notre Dame won two games that year, and he was"
+     "episode": "046bc5e145bc",
+     "at": 739,
+     "quote": "Notre Dame, and of course, you know, there was controversy"
     },
     {
-     "episode": "05bf610b9789",
-     "at": 561,
-     "quote": "Carr of Notre Dame and Arch Manning of Texas were"
+     "episode": "50eeb8f4eebe",
+     "at": 2462,
+     "quote": "But Notre Dame doesn't want to go out to the"
     }
    ]
   },
   {
    "phrase": "going to win",
-   "count": 21,
+   "count": 25,
+   "episodes": 10,
+   "z": 10.01,
+   "moments": [
+    {
+     "episode": "046bc5e145bc",
+     "at": 1379,
+     "quote": "But I told you the Titans were going to win"
+    },
+    {
+     "episode": "50eeb8f4eebe",
+     "at": 1696,
+     "quote": "you know, you're not going to win. You know, you're"
+    }
+   ]
+  },
+  {
+   "phrase": "big ten",
+   "count": 24,
+   "episodes": 7,
+   "z": 9.85,
+   "moments": [
+    {
+     "episode": "046bc5e145bc",
+     "at": 716,
+     "quote": "Big Ten and be on the road for your playoff game."
+    },
+    {
+     "episode": "50eeb8f4eebe",
+     "at": 302,
+     "quote": "back in July at Big Ten Media Days, he said,"
+    }
+   ]
+  },
+  {
+   "phrase": "coming up",
+   "count": 34,
    "episodes": 9,
-   "z": 9.16,
+   "z": 9.8,
    "moments": [
     {
-     "episode": "fe8c9a361dc7",
-     "at": 500,
-     "quote": "to less than 20 points. You're going to win the"
+     "episode": "046bc5e145bc",
+     "at": 139,
+     "quote": "game coming up tonight, certainly for Seattle. Seattle hosting the Cowboys."
     },
     {
-     "episode": "e402a6a576e5",
-     "at": 2193,
-     "quote": "She's probably going to win the Super Bowl, by the way,"
+     "episode": "50eeb8f4eebe",
+     "at": 993,
+     "quote": "the end of that game? We'll talk to him coming up."
     }
    ]
   },
   {
-   "phrase": "animal thunderdome",
+   "phrase": "phone calls",
+   "count": 23,
+   "episodes": 10,
+   "z": 9.63,
+   "moments": [
+    {
+     "episode": "046bc5e145bc",
+     "at": 1039,
+     "quote": "We'll settle on a poll question. Your phone calls best"
+    },
+    {
+     "episode": "50eeb8f4eebe",
+     "at": 996,
+     "quote": "More of your phone calls as well, best and worst"
+    }
+   ]
+  },
+  {
+   "phrase": "take a break",
    "count": 20,
    "episodes": 10,
-   "z": 8.79,
+   "z": 8.9,
    "moments": [
     {
-     "episode": "fe8c9a361dc7",
-     "at": 1054,
-     "quote": "Hey, it's Clay Travis. Animal Thunderdome is back, and now"
+     "episode": "046bc5e145bc",
+     "at": 1036,
+     "quote": "He's a good quarterback. All right, let me take a break."
     },
     {
-     "episode": "e402a6a576e5",
-     "at": 1108,
-     "quote": "Hey, it's Clay Travis. Animal Thunderdome is back, and now"
+     "episode": "50eeb8f4eebe",
+     "at": 980,
+     "quote": "good thing. Nobody. All right, we'll take a break. We'll"
     }
    ]
   },
   {
-   "phrase": "clay travis",
-   "count": 20,
-   "episodes": 10,
-   "z": 8.79,
-   "moments": [
-    {
-     "episode": "fe8c9a361dc7",
-     "at": 1054,
-     "quote": "Hey, it's Clay Travis. Animal Thunderdome is back, and now"
-    },
-    {
-     "episode": "e402a6a576e5",
-     "at": 1108,
-     "quote": "Hey, it's Clay Travis. Animal Thunderdome is back, and now"
-    }
-   ]
-  },
-  {
-   "phrase": "danny g",
-   "count": 20,
-   "episodes": 10,
-   "z": 8.79,
-   "moments": [
-    {
-     "episode": "fe8c9a361dc7",
-     "at": 1075,
-     "quote": "And Danny G, every week as we break down the madness,"
-    },
-    {
-     "episode": "e402a6a576e5",
-     "at": 1129,
-     "quote": "And Danny G, every week as we break down the madness,"
-    }
-   ]
-  },
-  {
-   "phrase": "join us",
-   "count": 21,
-   "episodes": 9,
-   "z": 8.74,
-   "moments": [
-    {
-     "episode": "fe8c9a361dc7",
-     "at": 240,
-     "quote": "analyst for Fox Sports, will join us. We got football"
-    },
-    {
-     "episode": "e402a6a576e5",
-     "at": 44,
-     "quote": "He'll join us coming up in about 20 minutes from now."
-    }
-   ]
-  },
-  {
-   "phrase": "super bowl",
-   "count": 28,
+   "phrase": "most valuable",
+   "count": 19,
    "episodes": 6,
-   "z": 8.74,
+   "z": 8.41,
    "moments": [
     {
      "episode": "fe8c9a361dc7",
-     "at": 358,
-     "quote": "Super Bowl. I've been gone from the mothership for 20 years. Now,"
+     "at": 29,
+     "quote": "eligible for most valuable, least valuable, Danette. But we do"
     },
     {
      "episode": "e402a6a576e5",
-     "at": 558,
-     "quote": "the Super Bowl. But the drama until then continues. Andrew"
+     "at": 20,
+     "quote": "make sure he is eligible for postseason honors, most valuable,"
     }
    ]
   }
@@ -238,76 +238,115 @@
  "topics": [
   {
    "topic": "Sports",
-   "per_10k": 145.7,
-   "vs_average": 3.68
+   "per_10k": 164.8,
+   "vs_average": 3.99
   },
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 33.7,
-   "vs_average": 1.59
+   "per_10k": 29.6,
+   "vs_average": 1.44
   },
   {
    "topic": "Business and money",
-   "per_10k": 20.3,
-   "vs_average": 0.72
-  },
-  {
-   "topic": "Family and relationships",
-   "per_10k": 13.5,
-   "vs_average": 0.46
+   "per_10k": 18.5,
+   "vs_average": 0.7
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 11.3,
-   "vs_average": 0.68
+   "per_10k": 11.7,
+   "vs_average": 0.65
   },
   {
-   "topic": "Politics and government",
-   "per_10k": 8.8,
-   "vs_average": 0.71
+   "topic": "Family and relationships",
+   "per_10k": 11.1,
+   "vs_average": 0.38
   },
   {
    "topic": "Music",
-   "per_10k": 8.0,
-   "vs_average": 1.08
+   "per_10k": 9.0,
+   "vs_average": 1.34
+  },
+  {
+   "topic": "Politics and government",
+   "per_10k": 7.8,
+   "vs_average": 0.63
   },
   {
    "topic": "Food and drink",
-   "per_10k": 5.3,
-   "vs_average": 0.55
+   "per_10k": 3.6,
+   "vs_average": 0.4
   },
   {
    "topic": "Crime and justice",
-   "per_10k": 3.8,
-   "vs_average": 0.32
+   "per_10k": 3.5,
+   "vs_average": 0.29
   },
   {
    "topic": "History",
    "per_10k": 3.5,
-   "vs_average": 0.61
-  },
-  {
-   "topic": "Religion and spirituality",
-   "per_10k": 3.2,
-   "vs_average": 0.32
+   "vs_average": 0.63
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 2.8,
-   "vs_average": 0.28
+   "per_10k": 3.2,
+   "vs_average": 0.33
   },
   {
-   "topic": "Science",
-   "per_10k": 1.0,
-   "vs_average": 0.28
+   "topic": "Religion and spirituality",
+   "per_10k": 2.2,
+   "vs_average": 0.21
   },
   {
    "topic": "Climate and environment",
-   "per_10k": 0.9,
-   "vs_average": 0.3
+   "per_10k": 0.7,
+   "vs_average": 0.18
+  },
+  {
+   "topic": "Science",
+   "per_10k": 0.6,
+   "vs_average": 0.14
   }
  ],
  "episodes": [
+  {
+   "id": "046bc5e145bc",
+   "title": "Hour 1 - The NFL Is Out Of Quarterbacks",
+   "date": "2026-12-07",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-1-the-nfl-is-out-of-quarterbacks",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/2b4fb753-1b9f-43ab-9400-b519011cd099/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/2b4fb753-1b9f-43ab-9400-b519011cd099/transcript?format=WebVTT&t=1796664460",
+   "minutes": 41.5,
+   "words": 6996,
+   "wpm": 168.4,
+   "questions_per_100_sentences": 8.3,
+   "variety": 0.4783
+  },
+  {
+   "id": "50eeb8f4eebe",
+   "title": "Hour 2 - The Also Bowls, Devin McCourty",
+   "date": "2026-12-07",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-2-the-also-bowls-devin-mccourty",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/130c0dc5-06c1-4a1b-9039-b519011ccc83/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/130c0dc5-06c1-4a1b-9039-b519011ccc83/transcript?format=WebVTT&t=1796664460",
+   "minutes": 41.6,
+   "words": 7543,
+   "wpm": 181.4,
+   "questions_per_100_sentences": 9.2,
+   "variety": 0.4711
+  },
+  {
+   "id": "86b3a5c35090",
+   "title": "Hour 3 - Fire Up The Carousel",
+   "date": "2026-12-07",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-3-fire-up-the-carousel",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/8f5525de-7c0a-4e11-ae1d-b519011cc751/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/8f5525de-7c0a-4e11-ae1d-b519011cc751/transcript?format=WebVTT&t=1796664348",
+   "minutes": 41.7,
+   "words": 6622,
+   "wpm": 158.9,
+   "questions_per_100_sentences": 9.7,
+   "variety": 0.4923
+  },
   {
    "id": "fe8c9a361dc7",
    "title": "Hour 1 – TNF Reaction, Joe Buck Vs. Troy Aikman, Joel Klatt",
@@ -398,45 +437,6 @@
    "wpm": 170.3,
    "questions_per_100_sentences": 7.9,
    "variety": 0.4584
-  },
-  {
-   "id": "037ffe5bc288",
-   "title": "Hour 2 – NFL Wide Receiver Rankings, Paul Finebaum",
-   "date": "2026-12-02",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-2-nfl-wide-receiver-rankings-paul-finebaum",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/2abf838a-80b1-4aa0-b592-b5140119fe05/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/2abf838a-80b1-4aa0-b592-b5140119fe05/transcript?format=WebVTT&t=1796231536",
-   "minutes": 41.7,
-   "words": 6704,
-   "wpm": 160.7,
-   "questions_per_100_sentences": 10.6,
-   "variety": 0.4905
-  },
-  {
-   "id": "033073a22008",
-   "title": "Hour 3 – CFP Rankings Reaction, A Buffett Buffet",
-   "date": "2026-12-02",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-3-cfp-rankings-reaction-a-buffett-buffet-1",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/9fb32025-084e-4c06-aa2d-b514011ada80/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/9fb32025-084e-4c06-aa2d-b514011ada80/transcript?format=WebVTT&t=1796231768",
-   "minutes": 41.3,
-   "words": 6921,
-   "wpm": 167.6,
-   "questions_per_100_sentences": 11.4,
-   "variety": 0.4403
-  },
-  {
-   "id": "c902ec7e3162",
-   "title": "Hour 1 – MNF Reaction, Shedeur Sanders Next Man Up",
-   "date": "2026-12-01",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-1-mnf-reaction-shedeur-sanders-next-man-up",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/8c43cedf-bc0a-4937-98b8-b5130113821b/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/8c43cedf-bc0a-4937-98b8-b5130113821b/transcript?format=WebVTT&t=1796143792",
-   "minutes": 41.5,
-   "words": 6723,
-   "wpm": 162.0,
-   "questions_per_100_sentences": 7.5,
-   "variety": 0.4798
   }
  ]
 }

@@ -1,35 +1,53 @@
 {
  "slug": "the-meateater-podcast",
  "name": "The MeatEater Podcast",
- "updated": "2026-12-04",
- "built": "2026-12-04",
+ "updated": "2026-12-08",
+ "built": "2026-12-08",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/63aba8bc-2dc8-4f89-807a-ae280065a7cd/3892b9a1-a960-4f9e-bee7-ae280065a7db/podcast.rss",
  "website": "https://themeateater.com/listen/meateater",
  "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/63aba8bc-2dc8-4f89-807a-ae280065a7cd/3892b9a1-a960-4f9e-bee7-ae280065a7db/image.jpg?t=1788302418&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-11-12",
- "latest_episode": "2026-12-03",
- "words_analyzed": 122143,
+ "first_episode": "2026-11-16",
+ "latest_episode": "2026-12-07",
+ "words_analyzed": 125623,
  "pace_wpm": 162.1,
- "minutes_median": 80.4,
+ "minutes_median": 83.2,
  "questions_per_100_sentences": 8.6,
- "variety": 0.4565,
+ "variety": 0.4516,
  "signature_phrases": [
   {
    "phrase": "go ahead",
-   "count": 41,
+   "count": 39,
    "episodes": 6,
-   "z": 7.56,
+   "z": 6.95,
    "moments": [
+    {
+     "episode": "c17c294b4256",
+     "at": 3814,
+     "quote": "then I decided to go ahead. And I thought, oh,"
+    },
     {
      "episode": "4ae3b41942c3",
      "at": 607,
      "quote": "Go ahead and reveal your answer. Seth says 24, Logan 28,"
+    }
+   ]
+  },
+  {
+   "phrase": "public land",
+   "count": 18,
+   "episodes": 4,
+   "z": 6.06,
+   "moments": [
+    {
+     "episode": "49f2829bbc11",
+     "at": 1716,
+     "quote": "The rest of us slumming around on public land."
     },
     {
      "episode": "9f05902e4b9f",
-     "at": 72,
-     "quote": "like an adherent to only mechanicals, but go ahead."
+     "at": 43,
+     "quote": "Peterson is here. Writer, public land, white tail killer, bird hunter, extraordinaire,"
     }
    ]
   },
@@ -37,7 +55,7 @@
    "phrase": "what year",
    "count": 13,
    "episodes": 6,
-   "z": 6.04,
+   "z": 6.05,
    "moments": [
     {
      "episode": "49f2829bbc11",
@@ -52,20 +70,20 @@
    ]
   },
   {
-   "phrase": "meat eater",
-   "count": 28,
-   "episodes": 8,
-   "z": 5.91,
+   "phrase": "great question",
+   "count": 16,
+   "episodes": 4,
+   "z": 5.93,
    "moments": [
     {
-     "episode": "4ae3b41942c3",
-     "at": 10,
-     "quote": "Welcome to Meat Eater Trivia, the only game show where"
+     "episode": "c17c294b4256",
+     "at": 2520,
+     "quote": "That's a great question."
     },
     {
-     "episode": "9f05902e4b9f",
-     "at": 8,
-     "quote": "This is the meat-eater podcast coming at you shirtless, severely bug-bitten,"
+     "episode": "4ae3b41942c3",
+     "at": 653,
+     "quote": "For sending this great question, Traver is going to get"
     }
    ]
   },
@@ -73,25 +91,61 @@
    "phrase": "like dude",
    "count": 12,
    "episodes": 6,
-   "z": 5.89,
+   "z": 5.78,
    "moments": [
+    {
+     "episode": "c17c294b4256",
+     "at": 3616,
+     "quote": "didn't even register. It didn't hit me like, dude, I'm"
+    },
     {
      "episode": "49f2829bbc11",
      "at": 651,
      "quote": "I'm like, and he tells a story. I'm like, dude,"
+    }
+   ]
+  },
+  {
+   "phrase": "meat eater",
+   "count": 26,
+   "episodes": 8,
+   "z": 5.77,
+   "moments": [
+    {
+     "episode": "c17c294b4256",
+     "at": 8,
+     "quote": "This is the meat-eater podcast coming at you shirtless, severely bug-bitten,"
+    },
+    {
+     "episode": "4ae3b41942c3",
+     "at": 10,
+     "quote": "Welcome to Meat Eater Trivia, the only game show where"
+    }
+   ]
+  },
+  {
+   "phrase": "like man",
+   "count": 22,
+   "episodes": 5,
+   "z": 5.64,
+   "moments": [
+    {
+     "episode": "c17c294b4256",
+     "at": 2911,
+     "quote": "And people have made comments over the years like, man,"
     },
     {
      "episode": "9f05902e4b9f",
-     "at": 3129,
-     "quote": "are just tamping down my own ego and just being like, dude,"
+     "at": 551,
+     "quote": "her and I shot. And I'm like, man, it looked"
     }
    ]
   },
   {
    "phrase": "big old",
-   "count": 12,
-   "episodes": 8,
-   "z": 5.87,
+   "count": 11,
+   "episodes": 7,
+   "z": 5.61,
    "moments": [
     {
      "episode": "49f2829bbc11",
@@ -109,53 +163,17 @@
    "phrase": "he goes",
    "count": 27,
    "episodes": 5,
-   "z": 5.53,
+   "z": 5.59,
    "moments": [
+    {
+     "episode": "c17c294b4256",
+     "at": 6039,
+     "quote": "a 40 foot whale shark laying here but he goes"
+    },
     {
      "episode": "49f2829bbc11",
      "at": 278,
      "quote": "Bigfoot tracks that were found in northeast Oregon. He goes out,"
-    },
-    {
-     "episode": "2620b8505a95",
-     "at": 1000,
-     "quote": "the blind, and I'm like, David, it's really cold. He goes,"
-    }
-   ]
-  },
-  {
-   "phrase": "national park",
-   "count": 13,
-   "episodes": 5,
-   "z": 5.49,
-   "moments": [
-    {
-     "episode": "49f2829bbc11",
-     "at": 2678,
-     "quote": "so eastern Idaho, like west of Grand Teton National Park."
-    },
-    {
-     "episode": "94782af9659d",
-     "at": 165,
-     "quote": "people of the United States, managed by the National Park"
-    }
-   ]
-  },
-  {
-   "phrase": "my kids",
-   "count": 21,
-   "episodes": 6,
-   "z": 5.45,
-   "moments": [
-    {
-     "episode": "49f2829bbc11",
-     "at": 1376,
-     "quote": "That always gets my kids. They're looking at it like, oh,"
-    },
-    {
-     "episode": "9f05902e4b9f",
-     "at": 1210,
-     "quote": "let my kids do. Right, right. I would never ever"
     }
    ]
   },
@@ -163,7 +181,7 @@
    "phrase": "my buddy",
    "count": 10,
    "episodes": 5,
-   "z": 5.35,
+   "z": 5.31,
    "moments": [
     {
      "episode": "9f05902e4b9f",
@@ -178,56 +196,38 @@
    ]
   },
   {
-   "phrase": "friend of mine",
-   "count": 9,
-   "episodes": 5,
-   "z": 5.09,
+   "phrase": "my kids",
+   "count": 21,
+   "episodes": 6,
+   "z": 5.14,
    "moments": [
+    {
+     "episode": "c17c294b4256",
+     "at": 1388,
+     "quote": "Tell me some of those numbers. My kids rattle off"
+    },
     {
      "episode": "49f2829bbc11",
-     "at": 631,
-     "quote": "So not too long ago, a friend of mine sent me. Yahoo. Yahoo."
-    },
-    {
-     "episode": "9f05902e4b9f",
-     "at": 5127,
-     "quote": "cabin in Northern Wisconsin, super good friend of mine. Um,"
+     "at": 1376,
+     "quote": "That always gets my kids. They're looking at it like, oh,"
     }
    ]
   },
   {
-   "phrase": "like man",
-   "count": 21,
-   "episodes": 5,
-   "z": 4.99,
-   "moments": [
-    {
-     "episode": "9f05902e4b9f",
-     "at": 551,
-     "quote": "her and I shot. And I'm like, man, it looked"
-    },
-    {
-     "episode": "2620b8505a95",
-     "at": 323,
-     "quote": "was like, man, he's gone over the deep end with this."
-    }
-   ]
-  },
-  {
-   "phrase": "your answer",
-   "count": 9,
+   "phrase": "i killed",
+   "count": 10,
    "episodes": 4,
-   "z": 4.97,
+   "z": 5.0,
    "moments": [
     {
-     "episode": "4ae3b41942c3",
-     "at": 607,
-     "quote": "Go ahead and reveal your answer. Seth says 24, Logan 28,"
+     "episode": "c17c294b4256",
+     "at": 3796,
+     "quote": "keeping Makos in 1997. I killed one and I felt"
     },
     {
-     "episode": "94782af9659d",
-     "at": 947,
-     "quote": "those trees gone. I was going to say your answer"
+     "episode": "3044b09a5e61",
+     "at": 260,
+     "quote": "shell that I killed the turkey with."
     }
    ]
   }
@@ -238,76 +238,89 @@
  "topics": [
   {
    "topic": "Family and relationships",
-   "per_10k": 19.3,
+   "per_10k": 19.2,
    "vs_average": 0.66
   },
   {
    "topic": "Business and money",
-   "per_10k": 16.2,
-   "vs_average": 0.57
+   "per_10k": 14.9,
+   "vs_average": 0.56
   },
   {
    "topic": "Sports",
-   "per_10k": 15.8,
-   "vs_average": 0.4
-  },
-  {
-   "topic": "Crime and justice",
-   "per_10k": 12.4,
-   "vs_average": 1.04
+   "per_10k": 14.9,
+   "vs_average": 0.36
   },
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 12.4,
-   "vs_average": 0.59
+   "per_10k": 11.8,
+   "vs_average": 0.57
   },
   {
-   "topic": "Politics and government",
-   "per_10k": 10.6,
-   "vs_average": 0.86
+   "topic": "Crime and justice",
+   "per_10k": 10.7,
+   "vs_average": 0.91
   },
   {
    "topic": "Food and drink",
-   "per_10k": 8.0,
-   "vs_average": 0.84
+   "per_10k": 9.7,
+   "vs_average": 1.08
   },
   {
-   "topic": "Science",
-   "per_10k": 6.5,
-   "vs_average": 1.78
+   "topic": "Politics and government",
+   "per_10k": 9.6,
+   "vs_average": 0.77
   },
   {
    "topic": "Technology and AI",
    "per_10k": 6.4,
-   "vs_average": 0.39
+   "vs_average": 0.36
   },
   {
-   "topic": "History",
-   "per_10k": 5.2,
-   "vs_average": 0.9
+   "topic": "Science",
+   "per_10k": 6.4,
+   "vs_average": 1.59
   },
   {
    "topic": "Climate and environment",
-   "per_10k": 4.7,
-   "vs_average": 1.61
+   "per_10k": 6.2,
+   "vs_average": 1.57
   },
   {
-   "topic": "Religion and spirituality",
-   "per_10k": 4.5,
-   "vs_average": 0.44
+   "topic": "History",
+   "per_10k": 4.9,
+   "vs_average": 0.89
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 4.4,
-   "vs_average": 0.44
+   "per_10k": 4.5,
+   "vs_average": 0.46
+  },
+  {
+   "topic": "Religion and spirituality",
+   "per_10k": 4.3,
+   "vs_average": 0.42
   },
   {
    "topic": "Music",
-   "per_10k": 1.5,
-   "vs_average": 0.2
+   "per_10k": 1.6,
+   "vs_average": 0.24
   }
  ],
  "episodes": [
+  {
+   "id": "c17c294b4256",
+   "title": "Ep. 970: A Status Report on America’s Oceans",
+   "date": "2026-12-07",
+   "link": "https://omny.fm/shows/the-meateater-podcast-1/ep-970-a-status-report-on-america-s-oceans",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/63aba8bc-2dc8-4f89-807a-ae280065a7cd/29f4b89c-426e-46ea-aeda-b5140189e54f/audio.mp3?utm_source=Podcast&in_playlist=3892b9a1-a960-4f9e-bee7-ae280065a7db",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/29f4b89c-426e-46ea-aeda-b5140189e54f/transcript?format=WebVTT&t=1796256832",
+   "minutes": 101.5,
+   "words": 15409,
+   "wpm": 151.8,
+   "questions_per_100_sentences": 7.3,
+   "variety": 0.4406
+  },
   {
    "id": "49f2829bbc11",
    "title": "Ep. 969: How Did an Idaho Wildlife Commissioner Get Off so Easy on Poaching Charges?",
@@ -424,19 +437,6 @@
    "wpm": 207.0,
    "questions_per_100_sentences": 7.6,
    "variety": 0.4488
-  },
-  {
-   "id": "8b59c09c772c",
-   "title": "Ep. 960: Illegal Sheep Nuts and Another Record Buck Controversy",
-   "date": "2026-11-12",
-   "link": "https://omny.fm/shows/the-meateater-podcast-1/ep-960-illegal-sheep-nuts-and-another-record-buck-controversy",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/63aba8bc-2dc8-4f89-807a-ae280065a7cd/7eca5811-987e-4936-9b2b-b4ff00115cf3/audio.mp3?utm_source=Podcast&in_playlist=3892b9a1-a960-4f9e-bee7-ae280065a7db",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/7eca5811-987e-4936-9b2b-b4ff00115cf3/transcript?format=WebVTT&t=1794359816",
-   "minutes": 75.6,
-   "words": 11929,
-   "wpm": 157.8,
-   "questions_per_100_sentences": 6.7,
-   "variety": 0.4766
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
  "slug": "heavyweight",
  "name": "Heavyweight",
- "updated": "2026-12-04",
- "built": "2026-12-04",
+ "updated": "2026-12-08",
+ "built": "2026-12-08",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/afbd76b8-eff2-442a-b938-b28e0126edad/d08826cd-f888-4cd3-b700-b28e0126edbb/podcast.rss",
  "website": "https://www.pushkin.fm/podcasts",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/afbd76b8-eff2-442a-b938-b28e0126edad/image.jpg?t=1753291848&size=Large",
@@ -19,7 +19,7 @@
    "phrase": "i remember",
    "count": 60,
    "episodes": 10,
-   "z": 11.09,
+   "z": 11.24,
    "moments": [
     {
      "episode": "0da7a58be6d0",
@@ -37,7 +37,7 @@
    "phrase": "tells me",
    "count": 16,
    "episodes": 8,
-   "z": 8.28,
+   "z": 8.3,
    "moments": [
     {
      "episode": "0da7a58be6d0",
@@ -55,7 +55,7 @@
    "phrase": "you remember",
    "count": 23,
    "episodes": 7,
-   "z": 7.49,
+   "z": 7.84,
    "moments": [
     {
      "episode": "05656f525473",
@@ -73,7 +73,7 @@
    "phrase": "his mom",
    "count": 13,
    "episodes": 5,
-   "z": 7.15,
+   "z": 7.17,
    "moments": [
     {
      "episode": "05656f525473",
@@ -88,28 +88,10 @@
    ]
   },
   {
-   "phrase": "living room",
-   "count": 9,
-   "episodes": 4,
-   "z": 6.2,
-   "moments": [
-    {
-     "episode": "05656f525473",
-     "at": 647,
-     "quote": "I have my jersey framed in my living room. I"
-    },
-    {
-     "episode": "7aa6655d0e80",
-     "at": 543,
-     "quote": "For proof, you need look no further than Deborah's living room."
-    }
-   ]
-  },
-  {
    "phrase": "high school",
    "count": 25,
    "episodes": 5,
-   "z": 6.2,
+   "z": 6.62,
    "moments": [
     {
      "episode": "05656f525473",
@@ -124,10 +106,28 @@
    ]
   },
   {
+   "phrase": "living room",
+   "count": 9,
+   "episodes": 4,
+   "z": 6.21,
+   "moments": [
+    {
+     "episode": "05656f525473",
+     "at": 647,
+     "quote": "I have my jersey framed in my living room. I"
+    },
+    {
+     "episode": "7aa6655d0e80",
+     "at": 543,
+     "quote": "For proof, you need look no further than Deborah's living room."
+    }
+   ]
+  },
+  {
    "phrase": "after the break",
    "count": 20,
    "episodes": 10,
-   "z": 6.05,
+   "z": 6.06,
    "moments": [
     {
      "episode": "0da7a58be6d0",
@@ -142,46 +142,10 @@
    ]
   },
   {
-   "phrase": "she tells",
-   "count": 10,
-   "episodes": 5,
-   "z": 5.84,
-   "moments": [
-    {
-     "episode": "0da7a58be6d0",
-     "at": 1447,
-     "quote": "and English. She tells me she's been having trouble sleeping"
-    },
-    {
-     "episode": "c3c90d1c1aed",
-     "at": 1467,
-     "quote": "lives in Ireland. The first time we speak, she tells"
-    }
-   ]
-  },
-  {
-   "phrase": "feeling like",
-   "count": 8,
-   "episodes": 5,
-   "z": 5.68,
-   "moments": [
-    {
-     "episode": "05656f525473",
-     "at": 139,
-     "quote": "on second base feeling like I belonged."
-    },
-    {
-     "episode": "27f3b50f668f",
-     "at": 862,
-     "quote": "I can't help feeling like Tamara is being hard on herself."
-    }
-   ]
-  },
-  {
    "phrase": "theme song",
    "count": 8,
    "episodes": 8,
-   "z": 5.68,
+   "z": 5.76,
    "moments": [
     {
      "episode": "0da7a58be6d0",
@@ -196,10 +160,28 @@
    ]
   },
   {
+   "phrase": "feeling like",
+   "count": 8,
+   "episodes": 5,
+   "z": 5.69,
+   "moments": [
+    {
+     "episode": "05656f525473",
+     "at": 139,
+     "quote": "on second base feeling like I belonged."
+    },
+    {
+     "episode": "27f3b50f668f",
+     "at": 862,
+     "quote": "I can't help feeling like Tamara is being hard on herself."
+    }
+   ]
+  },
+  {
    "phrase": "years since",
    "count": 8,
    "episodes": 4,
-   "z": 5.68,
+   "z": 5.69,
    "moments": [
     {
      "episode": "27f3b50f668f",
@@ -214,10 +196,28 @@
    ]
   },
   {
+   "phrase": "eight years",
+   "count": 9,
+   "episodes": 6,
+   "z": 5.56,
+   "moments": [
+    {
+     "episode": "05656f525473",
+     "at": 1008,
+     "quote": "Bidi started playing at eight years old in La Fortitudo's"
+    },
+    {
+     "episode": "61d2def36c18",
+     "at": 1660,
+     "quote": "around eight years ago, the summer and fall he was 19."
+    }
+   ]
+  },
+  {
    "phrase": "just remember",
    "count": 7,
    "episodes": 4,
-   "z": 5.48,
+   "z": 5.49,
    "moments": [
     {
      "episode": "05656f525473",
@@ -239,32 +239,32 @@
   {
    "topic": "Family and relationships",
    "per_10k": 80.4,
-   "vs_average": 2.75
+   "vs_average": 2.78
   },
   {
    "topic": "Sports",
    "per_10k": 21.0,
-   "vs_average": 0.53
+   "vs_average": 0.51
   },
   {
    "topic": "Music",
    "per_10k": 13.7,
-   "vs_average": 1.84
+   "vs_average": 2.06
   },
   {
    "topic": "Health and medicine",
    "per_10k": 12.0,
-   "vs_average": 1.21
+   "vs_average": 1.23
   },
   {
    "topic": "Religion and spirituality",
    "per_10k": 12.0,
-   "vs_average": 1.18
+   "vs_average": 1.17
   },
   {
    "topic": "Food and drink",
    "per_10k": 7.8,
-   "vs_average": 0.82
+   "vs_average": 0.87
   },
   {
    "topic": "Movies, TV and entertainment",
@@ -274,7 +274,7 @@
   {
    "topic": "History",
    "per_10k": 5.9,
-   "vs_average": 1.02
+   "vs_average": 1.07
   },
   {
    "topic": "Crime and justice",
@@ -284,7 +284,7 @@
   {
    "topic": "Business and money",
    "per_10k": 3.8,
-   "vs_average": 0.13
+   "vs_average": 0.14
   },
   {
    "topic": "Politics and government",
@@ -294,17 +294,17 @@
   {
    "topic": "Science",
    "per_10k": 2.4,
-   "vs_average": 0.67
+   "vs_average": 0.61
   },
   {
    "topic": "Technology and AI",
    "per_10k": 2.1,
-   "vs_average": 0.13
+   "vs_average": 0.12
   },
   {
    "topic": "Climate and environment",
    "per_10k": 1.0,
-   "vs_average": 0.35
+   "vs_average": 0.26
   }
  ],
  "episodes": [
