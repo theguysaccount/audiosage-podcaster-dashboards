@@ -1,25 +1,25 @@
 {
  "slug": "the-herd",
  "name": "The Herd with Colin Cowherd",
- "updated": "2026-12-08",
- "built": "2026-12-08",
+ "updated": "2026-12-12",
+ "built": "2026-12-12",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/1508ddb2-0c9a-42f6-aafe-ae3300346aa9/bf391792-153e-41b3-9d3d-ae3300346ad8/podcast.rss",
  "website": "https://www.iheart.com/podcast/the-herd-w-colin-cowherd-27332740/",
  "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/1508ddb2-0c9a-42f6-aafe-ae3300346aa9/bf391792-153e-41b3-9d3d-ae3300346ad8/image.jpg?t=1788379017&size=Large",
- "episodes_analyzed": 10,
- "first_episode": "2026-11-30",
+ "episodes_analyzed": 9,
+ "first_episode": "2026-12-01",
  "latest_episode": "2026-12-03",
- "words_analyzed": 67252,
- "pace_wpm": 180.2,
- "minutes_median": 41.0,
+ "words_analyzed": 61040,
+ "pace_wpm": 179.6,
+ "minutes_median": 41.6,
  "questions_per_100_sentences": 6.0,
- "variety": 0.4778,
+ "variety": 0.4771,
  "signature_phrases": [
   {
    "phrase": "texas tech",
-   "count": 62,
-   "episodes": 9,
-   "z": 15.25,
+   "count": 59,
+   "episodes": 8,
+   "z": 14.24,
    "moments": [
     {
      "episode": "713dff3b4ff8",
@@ -35,9 +35,9 @@
   },
   {
    "phrase": "fox sports",
-   "count": 49,
-   "episodes": 10,
-   "z": 13.66,
+   "count": 45,
+   "episodes": 9,
+   "z": 13.49,
    "moments": [
     {
      "episode": "83bc12af6f31",
@@ -53,9 +53,9 @@
   },
   {
    "phrase": "sports radio",
-   "count": 47,
-   "episodes": 10,
-   "z": 13.14,
+   "count": 43,
+   "episodes": 9,
+   "z": 12.77,
    "moments": [
     {
      "episode": "83bc12af6f31",
@@ -66,24 +66,6 @@
      "episode": "713dff3b4ff8",
      "at": 2,
      "quote": "catch us live every weekday on Fox Sports Radio and"
-    }
-   ]
-  },
-  {
-   "phrase": "aaron rodgers",
-   "count": 41,
-   "episodes": 10,
-   "z": 11.6,
-   "moments": [
-    {
-     "episode": "83bc12af6f31",
-     "at": 85,
-     "quote": "Rodgers apologists, the Aaron Rodgers fanboys go down in flames."
-    },
-    {
-     "episode": "713dff3b4ff8",
-     "at": 1239,
-     "quote": "who wrote a book on Aaron Rodgers. So it's just,"
     }
    ]
   },
@@ -91,7 +73,7 @@
    "phrase": "notre dame",
    "count": 34,
    "episodes": 7,
-   "z": 11.43,
+   "z": 11.66,
    "moments": [
     {
      "episode": "83bc12af6f31",
@@ -107,9 +89,9 @@
   },
   {
    "phrase": "college football",
-   "count": 38,
-   "episodes": 10,
-   "z": 11.06,
+   "count": 37,
+   "episodes": 9,
+   "z": 11.04,
    "moments": [
     {
      "episode": "83bc12af6f31",
@@ -125,9 +107,9 @@
   },
   {
    "phrase": "last year",
-   "count": 44,
-   "episodes": 10,
-   "z": 10.32,
+   "count": 41,
+   "episodes": 9,
+   "z": 10.0,
    "moments": [
     {
      "episode": "83bc12af6f31",
@@ -142,46 +124,10 @@
    ]
   },
   {
-   "phrase": "super bowl",
-   "count": 31,
-   "episodes": 9,
-   "z": 9.95,
-   "moments": [
-    {
-     "episode": "83bc12af6f31",
-     "at": 289,
-     "quote": "in London. They are not a legitimate Super Bowl team."
-    },
-    {
-     "episode": "cca6d7b186ab",
-     "at": 1748,
-     "quote": "The Rams were favored to win the Super Bowl. Here's"
-    }
-   ]
-  },
-  {
-   "phrase": "mike mccarthy",
-   "count": 35,
-   "episodes": 8,
-   "z": 9.45,
-   "moments": [
-    {
-     "episode": "83bc12af6f31",
-     "at": 2146,
-     "quote": "Mike McCarthy is a great coach. His track record speaks"
-    },
-    {
-     "episode": "713dff3b4ff8",
-     "at": 1248,
-     "quote": "is that the Niners, Mike McCarthy was the offensive guy"
-    }
-   ]
-  },
-  {
    "phrase": "first round",
    "count": 23,
    "episodes": 8,
-   "z": 9.4,
+   "z": 9.78,
    "moments": [
     {
      "episode": "83bc12af6f31",
@@ -196,38 +142,92 @@
    ]
   },
   {
-   "phrase": "us live",
+   "phrase": "ohio state",
    "count": 22,
-   "episodes": 10,
-   "z": 9.21,
+   "episodes": 6,
+   "z": 8.98,
    "moments": [
     {
-     "episode": "83bc12af6f31",
-     "at": 2,
-     "quote": "catch us live every weekday on Fox Sports Radio and"
+     "episode": "713dff3b4ff8",
+     "at": 1976,
+     "quote": "year and Ohio State two years ago is a great example."
     },
     {
-     "episode": "713dff3b4ff8",
-     "at": 2,
-     "quote": "catch us live every weekday on Fox Sports Radio and"
+     "episode": "cca6d7b186ab",
+     "at": 250,
+     "quote": "Indiana beat USC, but Indiana lost to Washington and Ohio State,"
     }
    ]
   },
   {
-   "phrase": "animal thunderdome",
-   "count": 20,
-   "episodes": 10,
-   "z": 8.83,
+   "phrase": "super bowl",
+   "count": 27,
+   "episodes": 8,
+   "z": 8.84,
    "moments": [
     {
      "episode": "83bc12af6f31",
-     "at": 588,
-     "quote": "Hey, it's Clay Travis. Animal Thunderdome is back, and now"
+     "at": 289,
+     "quote": "in London. They are not a legitimate Super Bowl team."
+    },
+    {
+     "episode": "cca6d7b186ab",
+     "at": 1748,
+     "quote": "The Rams were favored to win the Super Bowl. Here's"
+    }
+   ]
+  },
+  {
+   "phrase": "josh allen",
+   "count": 20,
+   "episodes": 7,
+   "z": 8.67,
+   "moments": [
+    {
+     "episode": "713dff3b4ff8",
+     "at": 84,
+     "quote": "about this. Josh Allen goes from Juco to Wyoming. Patrick"
+    },
+    {
+     "episode": "8afdc82060ff",
+     "at": 923,
+     "quote": "I'm trying to think. So Josh Allen was wow, but"
+    }
+   ]
+  },
+  {
+   "phrase": "they play",
+   "count": 18,
+   "episodes": 8,
+   "z": 8.65,
+   "moments": [
+    {
+     "episode": "83bc12af6f31",
+     "at": 2102,
+     "quote": "more run dominant, and they play their game of the year."
     },
     {
      "episode": "713dff3b4ff8",
-     "at": 1200,
-     "quote": "it's Clay Travis. Animal Thunderdome is back. And now it's"
+     "at": 55,
+     "quote": "attention to Chicago a lot while they play this weekend."
+    }
+   ]
+  },
+  {
+   "phrase": "aaron rodgers",
+   "count": 40,
+   "episodes": 9,
+   "z": 8.47,
+   "moments": [
+    {
+     "episode": "83bc12af6f31",
+     "at": 85,
+     "quote": "Rodgers apologists, the Aaron Rodgers fanboys go down in flames."
+    },
+    {
+     "episode": "713dff3b4ff8",
+     "at": 1239,
+     "quote": "who wrote a book on Aaron Rodgers. So it's just,"
     }
    ]
   }
@@ -238,42 +238,42 @@
  "topics": [
   {
    "topic": "Sports",
-   "per_10k": 212.2,
-   "vs_average": 5.14
+   "per_10k": 212.0,
+   "vs_average": 5.25
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 16.2,
-   "vs_average": 0.9
+   "per_10k": 16.9,
+   "vs_average": 1.09
   },
   {
    "topic": "Business and money",
-   "per_10k": 11.2,
-   "vs_average": 0.42
+   "per_10k": 11.8,
+   "vs_average": 0.47
   },
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 9.2,
-   "vs_average": 0.45
+   "per_10k": 8.8,
+   "vs_average": 0.43
   },
   {
    "topic": "Family and relationships",
-   "per_10k": 6.2,
+   "per_10k": 6.4,
    "vs_average": 0.22
   },
   {
    "topic": "Climate and environment",
-   "per_10k": 3.3,
-   "vs_average": 0.83
+   "per_10k": 3.6,
+   "vs_average": 0.9
   },
   {
    "topic": "History",
-   "per_10k": 2.7,
+   "per_10k": 2.6,
    "vs_average": 0.48
   },
   {
    "topic": "Food and drink",
-   "per_10k": 2.5,
+   "per_10k": 2.6,
    "vs_average": 0.28
   },
   {
@@ -283,8 +283,8 @@
   },
   {
    "topic": "Science",
-   "per_10k": 1.2,
-   "vs_average": 0.3
+   "per_10k": 1.1,
+   "vs_average": 0.26
   },
   {
    "topic": "Politics and government",
@@ -299,11 +299,11 @@
   {
    "topic": "Crime and justice",
    "per_10k": 0.7,
-   "vs_average": 0.06
+   "vs_average": 0.07
   },
   {
    "topic": "Music",
-   "per_10k": 0.4,
+   "per_10k": 0.5,
    "vs_average": 0.07
   }
  ],
@@ -424,19 +424,6 @@
    "wpm": 186.9,
    "questions_per_100_sentences": 6.9,
    "variety": 0.4771
-  },
-  {
-   "id": "6c67b427c1cf",
-   "title": "THE HERD – HOUR 3 – Greg Olsen: Kyle Shanahan is the Coach of the Year",
-   "date": "2026-11-30",
-   "link": "https://omny.fm/shows/the-herd-with-colin-cowherd/the-herd-hour-3-greg-olsen-kyle-shanahan-is-the-coach-of-the-year",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/1508ddb2-0c9a-42f6-aafe-ae3300346aa9/268e998d-ee8c-4d4d-8261-b5120152c554/audio.mp3?utm_source=Podcast&in_playlist=bf391792-153e-41b3-9d3d-ae3300346ad8",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/268e998d-ee8c-4d4d-8261-b5120152c554/transcript?format=WebVTT&t=1796070989",
-   "minutes": 32.8,
-   "words": 6212,
-   "wpm": 189.1,
-   "questions_per_100_sentences": 5.2,
-   "variety": 0.4799
   }
  ]
 }

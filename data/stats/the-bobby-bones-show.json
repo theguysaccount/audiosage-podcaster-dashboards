@@ -1,233 +1,233 @@
 {
  "slug": "the-bobby-bones-show",
  "name": "The Bobby Bones Show",
- "updated": "2026-12-08",
- "built": "2026-12-08",
+ "updated": "2026-12-12",
+ "built": "2026-12-12",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a4a372db-132b-4b16-8f9c-ae27017c48cd/473a2576-d031-4145-922c-ae27017c48d6/podcast.rss",
  "website": "https://www.iheart.com/podcast/139-bobby-bones-show-25100459/",
  "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a4a372db-132b-4b16-8f9c-ae27017c48cd/473a2576-d031-4145-922c-ae27017c48d6/image.jpg?t=1744354088&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-12-01",
- "latest_episode": "2026-12-08",
- "words_analyzed": 118368,
- "pace_wpm": 197.6,
- "minutes_median": 59.7,
- "questions_per_100_sentences": 13.5,
- "variety": 0.416,
+ "first_episode": "2026-12-03",
+ "latest_episode": "2026-12-09",
+ "words_analyzed": 109948,
+ "pace_wpm": 199.6,
+ "minutes_median": 55.2,
+ "questions_per_100_sentences": 13.6,
+ "variety": 0.4176,
  "signature_phrases": [
   {
    "phrase": "my gosh",
-   "count": 60,
-   "episodes": 9,
-   "z": 13.24,
-   "moments": [
-    {
-     "episode": "8522c7963a2e",
-     "at": 164,
-     "quote": "Oh my gosh. Oh my gosh."
-    },
-    {
-     "episode": "f83333706cfe",
-     "at": 248,
-     "quote": "a loser, and just left it there. Oh, my gosh."
-    }
-   ]
-  },
-  {
-   "phrase": "you guys",
-   "count": 113,
+   "count": 64,
    "episodes": 10,
-   "z": 10.34,
+   "z": 14.24,
    "moments": [
     {
-     "episode": "8522c7963a2e",
-     "at": 294,
-     "quote": "Gosh, guys, you guys."
+     "episode": "276abd8051bc",
+     "at": 446,
+     "quote": "on her and then her page was like, oh my gosh,"
     },
     {
-     "episode": "f83333706cfe",
-     "at": 347,
-     "quote": "to say. You guys call us if you want. 877-77-BOBBY."
-    }
-   ]
-  },
-  {
-   "phrase": "my wife",
-   "count": 38,
-   "episodes": 9,
-   "z": 9.14,
-   "moments": [
-    {
-     "episode": "8522c7963a2e",
-     "at": 300,
-     "quote": "I mean, I guess my in-laws came so my wife"
-    },
-    {
-     "episode": "f83333706cfe",
-     "at": 1717,
-     "quote": "for my wife and I $ 15."
+     "episode": "9dd24b744310",
+     "at": 86,
+     "quote": "with people, it's like, oh my gosh, I work with them."
     }
    ]
   },
   {
    "phrase": "gift card",
-   "count": 21,
-   "episodes": 6,
-   "z": 7.83,
+   "count": 33,
+   "episodes": 8,
+   "z": 9.75,
    "moments": [
     {
-     "episode": "f83333706cfe",
-     "at": 2980,
-     "quote": "okay to give a gift card with an odd balance"
+     "episode": "276abd8051bc",
+     "at": 484,
+     "quote": "$ 500 gift card if you would like a chance to"
     },
     {
-     "episode": "ff85ff6ea335",
-     "at": 269,
-     "quote": "A gift card."
-    }
-   ]
-  },
-  {
-   "phrase": "do you want",
-   "count": 34,
-   "episodes": 7,
-   "z": 7.82,
-   "moments": [
-    {
-     "episode": "8522c7963a2e",
-     "at": 495,
-     "quote": "do you want to come over for dinner?"
-    },
-    {
-     "episode": "ff85ff6ea335",
-     "at": 187,
-     "quote": "do you want? Well, go ahead."
-    }
-   ]
-  },
-  {
-   "phrase": "good one",
-   "count": 23,
-   "episodes": 7,
-   "z": 6.76,
-   "moments": [
-    {
-     "episode": "8522c7963a2e",
-     "at": 138,
-     "quote": "That's a good one. It's a strong one."
-    },
-    {
-     "episode": "f83333706cfe",
-     "at": 2727,
-     "quote": "Oh, that's a good one, Amy."
+     "episode": "9dd24b744310",
+     "at": 2588,
+     "quote": "chance to win a prize, a nice $ 500 gift card"
     }
    ]
   },
   {
    "phrase": "that's a good",
-   "count": 25,
-   "episodes": 7,
-   "z": 6.61,
-   "moments": [
-    {
-     "episode": "8522c7963a2e",
-     "at": 138,
-     "quote": "That's a good one. It's a strong one."
-    },
-    {
-     "episode": "f83333706cfe",
-     "at": 136,
-     "quote": "That's a terrible idea. I think that's a good twist."
-    }
-   ]
-  },
-  {
-   "phrase": "that's funny",
-   "count": 14,
-   "episodes": 9,
-   "z": 6.48,
-   "moments": [
-    {
-     "episode": "8522c7963a2e",
-     "at": 75,
-     "quote": "That's funny. Lunchbox?"
-    },
-    {
-     "episode": "f83333706cfe",
-     "at": 148,
-     "quote": "I did for today. I think that's funny, Nick, but"
-    }
-   ]
-  },
-  {
-   "phrase": "go ahead",
-   "count": 34,
-   "episodes": 9,
-   "z": 6.14,
-   "moments": [
-    {
-     "episode": "8522c7963a2e",
-     "at": 172,
-     "quote": "this answer here. Go ahead, Lunchbox. Amy, this is your problem."
-    },
-    {
-     "episode": "f83333706cfe",
-     "at": 119,
-     "quote": "me what you... You know what? I'll listen. Go ahead, Nick."
-    }
-   ]
-  },
-  {
-   "phrase": "last one",
-   "count": 16,
-   "episodes": 7,
-   "z": 6.09,
-   "moments": [
-    {
-     "episode": "8522c7963a2e",
-     "at": 543,
-     "quote": "Last one. No capping. If you could watch one moment"
-    },
-    {
-     "episode": "f83333706cfe",
-     "at": 1473,
-     "quote": "about country music. He was the last one left. That"
-    }
-   ]
-  },
-  {
-   "phrase": "doesn't matter",
-   "count": 21,
+   "count": 31,
    "episodes": 8,
-   "z": 6.05,
+   "z": 9.05,
    "moments": [
     {
-     "episode": "8522c7963a2e",
-     "at": 701,
-     "quote": "saw you or any, it doesn't matter. But everybody, great"
+     "episode": "276abd8051bc",
+     "at": 1232,
+     "quote": "That's a good story."
     },
     {
-     "episode": "f83333706cfe",
-     "at": 696,
-     "quote": "It doesn't matter where I am."
+     "episode": "9dd24b744310",
+     "at": 2047,
+     "quote": "give it anyway. That's a good one."
+    }
+   ]
+  },
+  {
+   "phrase": "you guys",
+   "count": 99,
+   "episodes": 10,
+   "z": 8.54,
+   "moments": [
+    {
+     "episode": "276abd8051bc",
+     "at": 262,
+     "quote": "about that you guys have known each other for like"
+    },
+    {
+     "episode": "9dd24b744310",
+     "at": 162,
+     "quote": "Yes, I would love for you guys to be there."
+    }
+   ]
+  },
+  {
+   "phrase": "good one",
+   "count": 26,
+   "episodes": 8,
+   "z": 7.74,
+   "moments": [
+    {
+     "episode": "276abd8051bc",
+     "at": 2787,
+     "quote": "That's a good one."
+    },
+    {
+     "episode": "9dd24b744310",
+     "at": 621,
+     "quote": "Dang, good one."
+    }
+   ]
+  },
+  {
+   "phrase": "my wife",
+   "count": 27,
+   "episodes": 10,
+   "z": 7.59,
+   "moments": [
+    {
+     "episode": "276abd8051bc",
+     "at": 955,
+     "quote": "that I remember talking was my wife was about to"
+    },
+    {
+     "episode": "9dd24b744310",
+     "at": 2253,
+     "quote": "my wife, I said, do you see this? And she goes,"
+    }
+   ]
+  },
+  {
+   "phrase": "do you want",
+   "count": 32,
+   "episodes": 6,
+   "z": 7.16,
+   "moments": [
+    {
+     "episode": "a2c9d58ab933",
+     "at": 380,
+     "quote": "All right. So what do you want, boys and girls?"
+    },
+    {
+     "episode": "8522c7963a2e",
+     "at": 495,
+     "quote": "do you want to come over for dinner?"
+    }
+   ]
+  },
+  {
+   "phrase": "feel like",
+   "count": 88,
+   "episodes": 10,
+   "z": 6.9,
+   "moments": [
+    {
+     "episode": "276abd8051bc",
+     "at": 243,
+     "quote": "Absolutely. I get it. That's why I feel like I"
+    },
+    {
+     "episode": "9dd24b744310",
+     "at": 72,
+     "quote": "want us there, if you feel like you have to"
     }
    ]
   },
   {
    "phrase": "that's cool",
-   "count": 14,
+   "count": 16,
    "episodes": 7,
-   "z": 6.04,
+   "z": 6.8,
    "moments": [
     {
-     "episode": "8522c7963a2e",
-     "at": 588,
-     "quote": "my wife looked like because we got really emotional. That's cool."
+     "episode": "276abd8051bc",
+     "at": 2318,
+     "quote": "And somebody saw it. Oh. That's cool. He wrote help"
     },
     {
-     "episode": "f83333706cfe",
-     "at": 410,
-     "quote": "Like, that's cool."
+     "episode": "9dd24b744310",
+     "at": 2166,
+     "quote": "Damn, that's cool."
+    }
+   ]
+  },
+  {
+   "phrase": "go ahead",
+   "count": 32,
+   "episodes": 10,
+   "z": 6.68,
+   "moments": [
+    {
+     "episode": "276abd8051bc",
+     "at": 621,
+     "quote": "Eddie's got his number. Ashley, go ahead."
+    },
+    {
+     "episode": "9dd24b744310",
+     "at": 1169,
+     "quote": "was like, yeah, go ahead. So they posted it. And"
+    }
+   ]
+  },
+  {
+   "phrase": "high school",
+   "count": 25,
+   "episodes": 7,
+   "z": 6.29,
+   "moments": [
+    {
+     "episode": "276abd8051bc",
+     "at": 602,
+     "quote": "My soccer jersey when I was in high school."
+    },
+    {
+     "episode": "a2c9d58ab933",
+     "at": 556,
+     "quote": "high school football, and he won three state championships there,"
+    }
+   ]
+  },
+  {
+   "phrase": "merry christmas",
+   "count": 12,
+   "episodes": 5,
+   "z": 6.17,
+   "moments": [
+    {
+     "episode": "9dd24b744310",
+     "at": 1353,
+     "quote": "him out of it, you know? Anyway, Merry Christmas to"
+    },
+    {
+     "episode": "8522c7963a2e",
+     "at": 952,
+     "quote": "Merry Christmas."
     }
    ]
   }
@@ -237,77 +237,116 @@
  "guests": [],
  "topics": [
   {
-   "topic": "Movies, TV and entertainment",
-   "per_10k": 35.4,
-   "vs_average": 1.72
-  },
-  {
    "topic": "Family and relationships",
-   "per_10k": 34.5,
-   "vs_average": 1.19
+   "per_10k": 35.7,
+   "vs_average": 1.22
   },
   {
-   "topic": "Business and money",
-   "per_10k": 22.9,
-   "vs_average": 0.86
+   "topic": "Movies, TV and entertainment",
+   "per_10k": 33.2,
+   "vs_average": 1.62
   },
   {
    "topic": "Sports",
-   "per_10k": 20.0,
-   "vs_average": 0.48
+   "per_10k": 22.2,
+   "vs_average": 0.55
+  },
+  {
+   "topic": "Business and money",
+   "per_10k": 16.5,
+   "vs_average": 0.66
   },
   {
    "topic": "Music",
-   "per_10k": 12.2,
-   "vs_average": 1.84
+   "per_10k": 16.2,
+   "vs_average": 2.24
   },
   {
    "topic": "Food and drink",
-   "per_10k": 10.5,
-   "vs_average": 1.17
-  },
-  {
-   "topic": "Religion and spirituality",
-   "per_10k": 10.4,
-   "vs_average": 1.01
-  },
-  {
-   "topic": "Crime and justice",
-   "per_10k": 8.6,
-   "vs_average": 0.73
-  },
-  {
-   "topic": "Health and medicine",
-   "per_10k": 6.3,
-   "vs_average": 0.65
+   "per_10k": 11.6,
+   "vs_average": 1.22
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 5.2,
-   "vs_average": 0.29
+   "per_10k": 10.1,
+   "vs_average": 0.65
+  },
+  {
+   "topic": "Religion and spirituality",
+   "per_10k": 7.1,
+   "vs_average": 0.71
+  },
+  {
+   "topic": "Crime and justice",
+   "per_10k": 6.1,
+   "vs_average": 0.64
+  },
+  {
+   "topic": "Health and medicine",
+   "per_10k": 5.0,
+   "vs_average": 0.51
   },
   {
    "topic": "Politics and government",
-   "per_10k": 5.2,
-   "vs_average": 0.42
+   "per_10k": 4.9,
+   "vs_average": 0.38
   },
   {
    "topic": "History",
-   "per_10k": 2.1,
-   "vs_average": 0.38
+   "per_10k": 1.3,
+   "vs_average": 0.23
+  },
+  {
+   "topic": "Science",
+   "per_10k": 1.1,
+   "vs_average": 0.25
   },
   {
    "topic": "Climate and environment",
    "per_10k": 0.8,
-   "vs_average": 0.21
-  },
-  {
-   "topic": "Science",
-   "per_10k": 0.5,
-   "vs_average": 0.13
+   "vs_average": 0.2
   }
  ],
  "episodes": [
+  {
+   "id": "276abd8051bc",
+   "title": "WEDS PT 2: Bobby Addresses A Social Media Rumor + Why NOT To Put Your Kids On Social Media + Lunchbox’s Reality TV Mt. Rushmore",
+   "date": "2026-12-09",
+   "link": "https://omny.fm/shows/the-bobby-bones-show/weds-pt-2-bobby-addresses-a-social-media-rumor-why-not-to-put-your-kids-on-social-media-lunchbox-s-reality-tv-mt-rushmore",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a4a372db-132b-4b16-8f9c-ae27017c48cd/2e97af57-3236-468a-bd1f-b51b0111dbb0/audio.mp3?utm_source=Podcast&in_playlist=473a2576-d031-4145-922c-ae27017c48d6",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/2e97af57-3236-468a-bd1f-b51b0111dbb0/transcript?format=WebVTT&t=1796834740",
+   "minutes": 49.1,
+   "words": 9956,
+   "wpm": 202.7,
+   "questions_per_100_sentences": 11.8,
+   "variety": 0.4202
+  },
+  {
+   "id": "9dd24b744310",
+   "title": "WEDS PT 1: Bobby's Hot Take On Christmas Vacation + Lunchbox Called 911 On A Mom?! + Office Christmas Party Drama",
+   "date": "2026-12-09",
+   "link": "https://omny.fm/shows/the-bobby-bones-show/weds-pt-1-bobbys-hot-take-on-christmas-vacation-lunchbox-called-911-on-a-mom-office-christmas-party-drama",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a4a372db-132b-4b16-8f9c-ae27017c48cd/64f9fcee-fb91-4826-b8a7-b51b00ffc418/audio.mp3?utm_source=Podcast&in_playlist=473a2576-d031-4145-922c-ae27017c48d6",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/64f9fcee-fb91-4826-b8a7-b51b00ffc418/transcript?format=WebVTT&t=1796830788",
+   "minutes": 50.3,
+   "words": 9880,
+   "wpm": 196.4,
+   "questions_per_100_sentences": 14.6,
+   "variety": 0.4276
+  },
+  {
+   "id": "a2c9d58ab933",
+   "title": "TUES PT 2: Show Member Totaled Their Car! + Amy’s Son Is Drinking What?! + Eddie Has A Controversial Confession!",
+   "date": "2026-12-08",
+   "link": "https://omny.fm/shows/the-bobby-bones-show/tues-pt-2-show-member-totaled-their-car-amy-s-son-is-drinking-what-eddie-has-a-controversial-confession",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a4a372db-132b-4b16-8f9c-ae27017c48cd/8d7894e8-d280-429d-96ed-b51a011650b2/audio.mp3?utm_source=Podcast&in_playlist=473a2576-d031-4145-922c-ae27017c48d6",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/8d7894e8-d280-429d-96ed-b51a011650b2/transcript?format=WebVTT&t=1796749048",
+   "minutes": 55.5,
+   "words": 11335,
+   "wpm": 204.1,
+   "questions_per_100_sentences": 13.6,
+   "variety": 0.4167
+  },
   {
    "id": "8522c7963a2e",
    "title": "TUES PT 1: Why Did Fire Trucks Show Up At Bobby’s House?! + Amy Takes Some Abuse + Shania Twain vs. The Chicks",
@@ -398,45 +437,6 @@
    "wpm": 195.9,
    "questions_per_100_sentences": 13.7,
    "variety": 0.4024
-  },
-  {
-   "id": "11bdd94cb67b",
-   "title": "WEDS PT 2: We Might Be Moving! + John Morgan Bought O.J. Simpson’s Bronco?! & Answers Our Personal Legal Questions + Is Eddie’s Salsa Business Struggling?",
-   "date": "2026-12-02",
-   "link": "https://omny.fm/shows/the-bobby-bones-show/weds-pt-2-we-might-be-moving-john-morgan-bought-o-j-simpson-s-bronco-answers-our-personal-legal-questions-is-eddie-s-salsa-business-struggling",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a4a372db-132b-4b16-8f9c-ae27017c48cd/7962e793-09e9-4a1d-91b5-b51400ff52a1/audio.mp3?utm_source=Podcast&in_playlist=473a2576-d031-4145-922c-ae27017c48d6",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/7962e793-09e9-4a1d-91b5-b51400ff52a1/transcript?format=WebVTT&t=1796226284",
-   "minutes": 73.3,
-   "words": 13835,
-   "wpm": 188.8,
-   "questions_per_100_sentences": 13.1,
-   "variety": 0.415
-  },
-  {
-   "id": "2123f6c9e998",
-   "title": "WEDS PT 1: Amy Caused Bobby To Crash Out + Our Biggest Personal Life Updates + The Christmas Wheel Gets Dramatic!",
-   "date": "2026-12-02",
-   "link": "https://omny.fm/shows/the-bobby-bones-show/weds-pt-1-amy-caused-bobby-to-crash-out-our-biggest-personal-life-updates-the-christmas-wheel-gets-dramatic",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a4a372db-132b-4b16-8f9c-ae27017c48cd/8275461e-344c-407a-b59e-b51400fb3029/audio.mp3?utm_source=Podcast&in_playlist=473a2576-d031-4145-922c-ae27017c48d6",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/8275461e-344c-407a-b59e-b51400fb3029/transcript?format=WebVTT&t=1796224896",
-   "minutes": 73.5,
-   "words": 14640,
-   "wpm": 199.3,
-   "questions_per_100_sentences": 14.4,
-   "variety": 0.4174
-  },
-  {
-   "id": "5e00c2f4ee2f",
-   "title": "TUES PT 2: Bobby Almost Got Scammed + Listener Unloads On Lunchbox + Tuesday Reviewsday!",
-   "date": "2026-12-01",
-   "link": "https://omny.fm/shows/the-bobby-bones-show/tues-pt-2-bobby-almost-got-scammed-listener-unloads-on-lunchbox-tuesday-reviewsday",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a4a372db-132b-4b16-8f9c-ae27017c48cd/134095a6-43a8-4890-aee1-b513012c5b01/audio.mp3?utm_source=Podcast&in_playlist=473a2576-d031-4145-922c-ae27017c48d6",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/134095a6-43a8-4890-aee1-b513012c5b01/transcript?format=WebVTT&t=1796149183",
-   "minutes": 55.6,
-   "words": 11116,
-   "wpm": 199.8,
-   "questions_per_100_sentences": 12.0,
-   "variety": 0.4123
   }
  ]
 }

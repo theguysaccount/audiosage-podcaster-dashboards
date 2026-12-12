@@ -1,233 +1,233 @@
 {
  "slug": "the-breakfast-club",
  "name": "The Breakfast Club",
- "updated": "2026-12-08",
- "built": "2026-12-08",
+ "updated": "2026-12-12",
+ "built": "2026-12-12",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/0660e13d-8aa3-45f5-90ef-ae33005f6621/podcast.rss",
  "website": "https://www.iheart.com/podcast/the-breakfast-club-24992238/",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/image.jpg?t=1749760462&size=Large",
- "episodes_analyzed": 9,
- "first_episode": "2026-11-17",
- "latest_episode": "2026-12-07",
- "words_analyzed": 189141,
- "pace_wpm": 204.2,
- "minutes_median": 100.1,
+ "episodes_analyzed": 10,
+ "first_episode": "2026-11-20",
+ "latest_episode": "2026-12-11",
+ "words_analyzed": 204663,
+ "pace_wpm": 203.8,
+ "minutes_median": 98.8,
  "questions_per_100_sentences": 11.1,
- "variety": 0.4344,
+ "variety": 0.4326,
  "signature_phrases": [
   {
    "phrase": "good morning",
-   "count": 229,
-   "episodes": 9,
-   "z": 20.65,
+   "count": 282,
+   "episodes": 10,
+   "z": 21.42,
    "moments": [
     {
-     "episode": "917ec552f7d7",
+     "episode": "d16e5b7fa60f",
      "at": 5,
-     "quote": "Good morning, USA! <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL>."
+     "quote": "Good morning, USA! <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL>…"
     },
     {
-     "episode": "00c7cfb7db99",
-     "at": 5,
-     "quote": "Good morning USA! <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL>."
+     "episode": "d578119affbe",
+     "at": 0,
+     "quote": "Good morning, USA."
     }
    ]
   },
   {
    "phrase": "i'm saying",
-   "count": 97,
-   "episodes": 9,
-   "z": 11.8,
+   "count": 108,
+   "episodes": 10,
+   "z": 12.69,
    "moments": [
     {
-     "episode": "917ec552f7d7",
-     "at": 1323,
-     "quote": "I didn't say angry no I'm saying I'm used to"
+     "episode": "d16e5b7fa60f",
+     "at": 785,
+     "quote": "I'm saying?"
     },
     {
-     "episode": "00c7cfb7db99",
-     "at": 639,
-     "quote": "know what I'm saying? But I feel you, though. It's"
+     "episode": "d578119affbe",
+     "at": 1098,
+     "quote": "You know what I'm saying? You had to be focused."
     }
    ]
   },
   {
-   "phrase": "joining us",
-   "count": 61,
+   "phrase": "year old",
+   "count": 104,
    "episodes": 9,
-   "z": 10.1,
+   "z": 11.34,
    "moments": [
     {
-     "episode": "917ec552f7d7",
-     "at": 164,
-     "quote": "Robert Greene will be joining us."
+     "episode": "d578119affbe",
+     "at": 1923,
+     "quote": "So those girls have now been identified as 12-year-old Malia"
     },
     {
-     "episode": "00c7cfb7db99",
-     "at": 90,
-     "quote": "And also joining us this morning, Ava DuVernay will be"
-    }
-   ]
-  },
-  {
-   "phrase": "let's take",
-   "count": 46,
-   "episodes": 9,
-   "z": 9.85,
-   "moments": [
-    {
-     "episode": "917ec552f7d7",
-     "at": 1225,
-     "quote": "Let's take a listen."
-    },
-    {
-     "episode": "00c7cfb7db99",
-     "at": 3910,
-     "quote": "Let's take a listen to Jim Jones."
-    }
-   ]
-  },
-  {
-   "phrase": "i ain't",
-   "count": 53,
-   "episodes": 9,
-   "z": 9.84,
-   "moments": [
-    {
-     "episode": "917ec552f7d7",
-     "at": 991,
-     "quote": "it's just the way it is. I ain't afraid of Don."
-    },
-    {
-     "episode": "00c7cfb7db99",
-     "at": 60,
-     "quote": "I ain't even grab it."
-    }
-   ]
-  },
-  {
-   "phrase": "breakfast club",
-   "count": 207,
-   "episodes": 9,
-   "z": 9.16,
-   "moments": [
-    {
-     "episode": "917ec552f7d7",
-     "at": 225,
-     "quote": "The Breakfast Club. Let's get in some front page news."
-    },
-    {
-     "episode": "00c7cfb7db99",
-     "at": 205,
-     "quote": "cut let's do heart of the city It's the Breakfast Club."
-    }
-   ]
-  },
-  {
-   "phrase": "woke up",
-   "count": 38,
-   "episodes": 9,
-   "z": 8.93,
-   "moments": [
-    {
-     "episode": "917ec552f7d7",
-     "at": 0,
-     "quote": "Woke up, woke up, wake you up, wake you up,"
-    },
-    {
-     "episode": "00c7cfb7db99",
-     "at": 0,
-     "quote": "Woke up, woke up, wake you up, wake you up,"
-    }
-   ]
-  },
-  {
-   "phrase": "we come",
-   "count": 39,
-   "episodes": 9,
-   "z": 8.87,
-   "moments": [
-    {
-     "episode": "917ec552f7d7",
-     "at": 1987,
-     "quote": "Now, when we come back, Robert Green will be joining us."
-    },
-    {
-     "episode": "00c7cfb7db99",
-     "at": 1730,
-     "quote": "Now, when we come back, we got front-page news, so"
+     "episode": "411a84e096fd",
+     "at": 1445,
+     "quote": "37-year-old Alisa Young, she shot two girls who were fighting"
     }
    ]
   },
   {
    "phrase": "shout out",
-   "count": 39,
-   "episodes": 9,
-   "z": 8.65,
+   "count": 63,
+   "episodes": 10,
+   "z": 11.19,
    "moments": [
     {
-     "episode": "917ec552f7d7",
-     "at": 508,
-     "quote": "Senate at the same time. Shout out to."
+     "episode": "d16e5b7fa60f",
+     "at": 55,
+     "quote": "Yeah, it's Big Boy's show. Shout out to Big Boy."
     },
     {
-     "episode": "00c7cfb7db99",
-     "at": 1458,
-     "quote": "were confused about this so Shout out to Angie Martinez."
+     "episode": "d578119affbe",
+     "at": 1300,
+     "quote": "was amazing though shout out to bt and hbc."
     }
    ]
   },
   {
-   "phrase": "she gets",
-   "count": 38,
-   "episodes": 9,
-   "z": 8.5,
+   "phrase": "joining us",
+   "count": 65,
+   "episodes": 10,
+   "z": 10.97,
    "moments": [
     {
-     "episode": "917ec552f7d7",
-     "at": 1172,
-     "quote": "She gets them from somebody that knows somebody. She gets"
+     "episode": "d16e5b7fa60f",
+     "at": 114,
+     "quote": "get the show cracking leia will be joining us this"
     },
     {
-     "episode": "00c7cfb7db99",
-     "at": 1331,
-     "quote": "She gets them from somebody that knows somebody."
+     "episode": "d578119affbe",
+     "at": 270,
+     "quote": "DJ Red Alert will be joining us this morning."
     }
    ]
   },
   {
-   "phrase": "come back",
-   "count": 57,
-   "episodes": 9,
-   "z": 8.26,
+   "phrase": "breakfast club",
+   "count": 247,
+   "episodes": 10,
+   "z": 9.9,
    "moments": [
     {
-     "episode": "917ec552f7d7",
-     "at": 1987,
-     "quote": "Now, when we come back, Robert Green will be joining us."
+     "episode": "d16e5b7fa60f",
+     "at": 173,
+     "quote": "We are The Breakfast Club. Let's get in some front"
     },
     {
-     "episode": "00c7cfb7db99",
-     "at": 1156,
-     "quote": "When did the book come out? Come back out with"
+     "episode": "d578119affbe",
+     "at": 42,
+     "quote": "Yesterday, they honored the Breakfast Club for 16 years of service,"
+    }
+   ]
+  },
+  {
+   "phrase": "i ain't",
+   "count": 54,
+   "episodes": 10,
+   "z": 9.87,
+   "moments": [
+    {
+     "episode": "d16e5b7fa60f",
+     "at": 36,
+     "quote": "there for one day. I'm just happy I ain't got"
+    },
+    {
+     "episode": "d578119affbe",
+     "at": 3069,
+     "quote": "I ain't saying they make it bigger. They can make"
+    }
+   ]
+  },
+  {
+   "phrase": "let's take",
+   "count": 45,
+   "episodes": 10,
+   "z": 9.51,
+   "moments": [
+    {
+     "episode": "d16e5b7fa60f",
+     "at": 1462,
+     "quote": "it no let's take a listen let's take a listen let's."
+    },
+    {
+     "episode": "d578119affbe",
+     "at": 1612,
+     "quote": "the state of hip hop let's take."
     }
    ]
   },
   {
    "phrase": "want to hear",
-   "count": 35,
-   "episodes": 9,
-   "z": 8.15,
+   "count": 45,
+   "episodes": 10,
+   "z": 9.11,
    "moments": [
     {
-     "episode": "917ec552f7d7",
-     "at": 571,
-     "quote": "We want to hear from you on The Breakfast Club. Hello,"
+     "episode": "d16e5b7fa60f",
+     "at": 588,
+     "quote": "Call up now. 800-585-1051. We want to hear from you"
     },
     {
-     "episode": "00c7cfb7db99",
-     "at": 598,
-     "quote": "We want to hear from you on The Breakfast Club."
+     "episode": "d578119affbe",
+     "at": 685,
+     "quote": "We want to hear from you on The Breakfast Club. Hello,"
+    }
+   ]
+  },
+  {
+   "phrase": "hip hop",
+   "count": 64,
+   "episodes": 8,
+   "z": 9.07,
+   "moments": [
+    {
+     "episode": "d16e5b7fa60f",
+     "at": 5186,
+     "quote": "Just a straight boom bap, hip hop."
+    },
+    {
+     "episode": "d578119affbe",
+     "at": 301,
+     "quote": "comes to hip-hop radio. One of the first to play"
+    }
+   ]
+  },
+  {
+   "phrase": "i appreciate",
+   "count": 43,
+   "episodes": 9,
+   "z": 8.98,
+   "moments": [
+    {
+     "episode": "d16e5b7fa60f",
+     "at": 60,
+     "quote": "to put me back on it, so I appreciate it."
+    },
+    {
+     "episode": "d578119affbe",
+     "at": 2391,
+     "quote": "little bit. So I just want to say, I appreciate you, brother."
+    }
+   ]
+  },
+  {
+   "phrase": "we come",
+   "count": 43,
+   "episodes": 10,
+   "z": 8.78,
+   "moments": [
+    {
+     "episode": "d16e5b7fa60f",
+     "at": 1228,
+     "quote": "All right, when we come back, we got the latest"
+    },
+    {
+     "episode": "d578119affbe",
+     "at": 1840,
+     "quote": "When we come back, we got front page news. Red,"
     }
    ]
   }
@@ -238,76 +238,128 @@
  "topics": [
   {
    "topic": "Family and relationships",
-   "per_10k": 43.6,
-   "vs_average": 1.5
-  },
-  {
-   "topic": "Business and money",
-   "per_10k": 26.6,
-   "vs_average": 1.0
+   "per_10k": 42.8,
+   "vs_average": 1.46
   },
   {
    "topic": "Politics and government",
-   "per_10k": 24.3,
+   "per_10k": 25.5,
    "vs_average": 1.96
   },
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 21.3,
-   "vs_average": 1.03
+   "per_10k": 25.3,
+   "vs_average": 1.23
   },
   {
-   "topic": "Crime and justice",
-   "per_10k": 18.7,
-   "vs_average": 1.59
+   "topic": "Business and money",
+   "per_10k": 24.8,
+   "vs_average": 0.99
   },
   {
    "topic": "Music",
-   "per_10k": 15.3,
-   "vs_average": 2.3
+   "per_10k": 17.7,
+   "vs_average": 2.45
+  },
+  {
+   "topic": "Crime and justice",
+   "per_10k": 14.7,
+   "vs_average": 1.53
   },
   {
    "topic": "Sports",
-   "per_10k": 14.3,
-   "vs_average": 0.35
+   "per_10k": 13.9,
+   "vs_average": 0.34
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 13.0,
-   "vs_average": 1.26
+   "per_10k": 13.4,
+   "vs_average": 1.34
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 8.3,
+   "per_10k": 7.1,
    "vs_average": 0.46
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 6.7,
-   "vs_average": 0.68
-  },
-  {
-   "topic": "History",
-   "per_10k": 4.4,
-   "vs_average": 0.8
+   "per_10k": 7.0,
+   "vs_average": 0.71
   },
   {
    "topic": "Food and drink",
-   "per_10k": 2.9,
-   "vs_average": 0.32
+   "per_10k": 5.8,
+   "vs_average": 0.61
+  },
+  {
+   "topic": "History",
+   "per_10k": 4.1,
+   "vs_average": 0.76
   },
   {
    "topic": "Climate and environment",
-   "per_10k": 2.6,
-   "vs_average": 0.67
+   "per_10k": 2.4,
+   "vs_average": 0.61
   },
   {
    "topic": "Science",
-   "per_10k": 1.5,
-   "vs_average": 0.38
+   "per_10k": 1.6,
+   "vs_average": 0.36
   }
  ],
  "episodes": [
+  {
+   "id": "d16e5b7fa60f",
+   "title": "FULL SHOW: Billboard Drops 10 Hottest Female Rappers of 2026 List + Laya Interview",
+   "date": "2026-12-11",
+   "link": "https://omny.fm/shows/the-breakfast-club/full-show-billboard-drops-10-hottest-female-rappers-of-2026-list-laya-interview",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/cca8af0b-a300-4953-a5a4-b51d00f7de9a/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/cca8af0b-a300-4953-a5a4-b51d00f7de9a/transcript?format=WebVTT&t=1797014952",
+   "minutes": 95.3,
+   "words": 20300,
+   "wpm": 213.1,
+   "questions_per_100_sentences": 10.7,
+   "variety": 0.4229
+  },
+  {
+   "id": "d578119affbe",
+   "title": "FULL SHOW: The Breakfast Club Receives The Excellence In Global Media Award At HBCU Honors + Kool DJ Red Alert  Interview",
+   "date": "2026-12-10",
+   "link": "https://omny.fm/shows/the-breakfast-club/full-show-the-breakfast-club-receives-the-excellence-in-global-media-award-at-hbcu-honors-kool-dj-red-alert-interview",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/edd16bce-9f96-4723-aec4-b51c0108ddc5/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/edd16bce-9f96-4723-aec4-b51c0108ddc5/transcript?format=WebVTT&t=1796919144",
+   "minutes": 94.5,
+   "words": 19540,
+   "wpm": 206.8,
+   "questions_per_100_sentences": 9.9,
+   "variety": 0.4406
+  },
+  {
+   "id": "411a84e096fd",
+   "title": "FULL SHOW: Dana White Apologizes To Obama After UFC Fighter Insulted Former First Lady + Taye Diggs & Jeff Yass Interview",
+   "date": "2026-12-09",
+   "link": "https://omny.fm/shows/the-breakfast-club/full-show-dana-white-apologizes-to-obama-after-ufc-fighter-insulted-former-first-lady-taye-diggs-jeff-yass-interview",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/4c026119-771a-40c0-8d9c-b51b01071628/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/4c026119-771a-40c0-8d9c-b51b01071628/transcript?format=WebVTT&t=1796832428",
+   "minutes": 99.3,
+   "words": 20092,
+   "wpm": 202.3,
+   "questions_per_100_sentences": 11.0,
+   "variety": 0.4282
+  },
+  {
+   "id": "59cc4db60946",
+   "title": "FULL SHOW: Yung Miami Takes Over The Breakfast Club + John Sykes Interview",
+   "date": "2026-12-08",
+   "link": "https://omny.fm/shows/the-breakfast-club/full-show-yung-miami-takes-over-the-breakfast-club-john-sykes-interview",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/14fadc97-68e5-4173-a00f-b51a011c4be3/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/14fadc97-68e5-4173-a00f-b51a011c4be3/transcript?format=WebVTT&t=1796751770",
+   "minutes": 98.0,
+   "words": 20611,
+   "wpm": 210.3,
+   "questions_per_100_sentences": 12.6,
+   "variety": 0.4269
+  },
   {
    "id": "917ec552f7d7",
    "title": "FULL SHOW: Josh Hart Apologizes After 'Black Wife' Comments With Jalen Brunson + Robert Greene & Dr. Jamaal Bowman Interview",
@@ -385,45 +437,6 @@
    "wpm": 211.6,
    "questions_per_100_sentences": 11.2,
    "variety": 0.4344
-  },
-  {
-   "id": "fc82fa599106",
-   "title": "FULL SHOW: JGTA VI Released Across The Globe After 13 Year Wait + Drew Findling Interview",
-   "date": "2026-11-19",
-   "link": "https://omny.fm/shows/the-breakfast-club/full-show-jgta-vi-released-across-the-globe-after-13-year-wait-drew-findling-interview",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/b0895c61-b499-4755-a03f-b50701017489/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/b0895c61-b499-4755-a03f-b50701017489/transcript?format=WebVTT&t=1795103492",
-   "minutes": 96.4,
-   "words": 19823,
-   "wpm": 205.6,
-   "questions_per_100_sentences": 11.6,
-   "variety": 0.4416
-  },
-  {
-   "id": "7d9d53847c27",
-   "title": "FULL SHOW: Jay-Z Reportedly Has A Star-Studded Super Bowl Halftime Show In The Works + Carl & Laura Lentz & Karl Kani Interview",
-   "date": "2026-11-18",
-   "link": "https://omny.fm/shows/the-breakfast-club/full-show-jay-z-reportedly-has-a-star-studded-super-bowl-halftime-show-in-the-works-carl-laura-lentz-karl-kani-interview",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/aac0e21c-a093-4010-a51e-b50601120f32/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/aac0e21c-a093-4010-a51e-b50601120f32/transcript?format=WebVTT&t=1795020388",
-   "minutes": 102.2,
-   "words": 23378,
-   "wpm": 228.7,
-   "questions_per_100_sentences": 11.5,
-   "variety": 0.4302
-  },
-  {
-   "id": "f87162f0cc00",
-   "title": "FULL SHOW:  2027 Grammy Noms Snubs and Surprises: Jill Scott, Busta Rhymes, Queen Latifah, Wale, The Game + Offset & Johnny Gill Interview",
-   "date": "2026-11-17",
-   "link": "https://omny.fm/shows/the-breakfast-club/full-show-2027-grammy-noms-snubs-and-surprises-jill-scott-busta-rhymes-queen-latifah-wale-the-game-offset-johnny-gill-interview",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/0ac04db6-9692-4cbe-95c7-b50501155d91/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/0ac04db6-9692-4cbe-95c7-b50501155d91/transcript?format=WebVTT&t=1794934702",
-   "minutes": 101.7,
-   "words": 21820,
-   "wpm": 214.5,
-   "questions_per_100_sentences": 10.0,
-   "variety": 0.43
   }
  ]
 }
