@@ -1,43 +1,43 @@
 {
  "slug": "my-favorite-murder",
  "name": "My Favorite Murder",
- "updated": "2026-12-12",
- "built": "2026-12-12",
+ "updated": "2026-12-16",
+ "built": "2026-12-16",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/f450d41f-16bc-4ecd-8f6c-b24c004796e2/podcast.rss",
  "website": "https://www.myfavoritemurder.com/",
  "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/f450d41f-16bc-4ecd-8f6c-b24c004796e2/image.jpg?t=1738339997&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-11-09",
- "latest_episode": "2026-12-10",
- "words_analyzed": 80792,
- "pace_wpm": 182.1,
+ "first_episode": "2026-11-12",
+ "latest_episode": "2026-12-14",
+ "words_analyzed": 79164,
+ "pace_wpm": 180.0,
  "minutes_median": 34.6,
- "questions_per_100_sentences": 6.7,
+ "questions_per_100_sentences": 7.3,
  "variety": 0.5016,
  "signature_phrases": [
   {
    "phrase": "my favorite",
-   "count": 58,
+   "count": 57,
    "episodes": 10,
-   "z": 12.66,
+   "z": 12.55,
    "moments": [
+    {
+     "episode": "fd57cfadfbea",
+     "at": 18,
+     "quote": "To my favorite murder."
+    },
     {
      "episode": "a98eb4198508",
      "at": 19,
      "quote": "To My Favorite Murder."
-    },
-    {
-     "episode": "dc67b7f38a52",
-     "at": 16,
-     "quote": "Hello, and welcome to My Favorite Murder, the mini-sode."
     }
    ]
   },
   {
    "phrase": "san francisco",
-   "count": 40,
-   "episodes": 5,
-   "z": 11.95,
+   "count": 38,
+   "episodes": 4,
+   "z": 11.64,
    "moments": [
     {
      "episode": "a98eb4198508",
@@ -53,9 +53,9 @@
   },
   {
    "phrase": "end quote",
-   "count": 22,
-   "episodes": 6,
-   "z": 8.95,
+   "count": 21,
+   "episodes": 5,
+   "z": 8.67,
    "moments": [
     {
      "episode": "a98eb4198508",
@@ -70,10 +70,28 @@
    ]
   },
   {
-   "phrase": "holy shit",
-   "count": 21,
+   "phrase": "exactly right",
+   "count": 20,
    "episodes": 10,
-   "z": 8.72,
+   "z": 8.39,
+   "moments": [
+    {
+     "episode": "fd57cfadfbea",
+     "at": 1231,
+     "quote": "This has been an Exactly Right production."
+    },
+    {
+     "episode": "a98eb4198508",
+     "at": 431,
+     "quote": "Exactly right."
+    }
+   ]
+  },
+  {
+   "phrase": "holy shit",
+   "count": 18,
+   "episodes": 9,
+   "z": 8.02,
    "moments": [
     {
      "episode": "a98eb4198508",
@@ -88,20 +106,20 @@
    ]
   },
   {
-   "phrase": "exactly right",
-   "count": 20,
-   "episodes": 10,
-   "z": 8.39,
+   "phrase": "my sister",
+   "count": 17,
+   "episodes": 7,
+   "z": 7.27,
    "moments": [
     {
-     "episode": "a98eb4198508",
-     "at": 431,
-     "quote": "Exactly right."
+     "episode": "fd57cfadfbea",
+     "at": 723,
+     "quote": "At one point, my sister and I thought it would"
     },
     {
-     "episode": "dc67b7f38a52",
-     "at": 1439,
-     "quote": "This has been an Exactly Right production."
+     "episode": "a98eb4198508",
+     "at": 326,
+     "quote": "Oh, my sister's... Oh. What? I thought my sister texted me."
     }
    ]
   },
@@ -109,35 +127,17 @@
    "phrase": "oh my god",
    "count": 55,
    "episodes": 10,
-   "z": 7.44,
+   "z": 7.08,
    "moments": [
+    {
+     "episode": "fd57cfadfbea",
+     "at": 109,
+     "quote": "Oh, my God. That's cute."
+    },
     {
      "episode": "a98eb4198508",
      "at": 358,
      "quote": "I'm so excited. Oh, my God. That's so nice of"
-    },
-    {
-     "episode": "dc67b7f38a52",
-     "at": 911,
-     "quote": "Oh, my God."
-    }
-   ]
-  },
-  {
-   "phrase": "my sister",
-   "count": 15,
-   "episodes": 6,
-   "z": 6.87,
-   "moments": [
-    {
-     "episode": "a98eb4198508",
-     "at": 326,
-     "quote": "Oh, my sister's... Oh. What? I thought my sister texted me."
-    },
-    {
-     "episode": "dc67b7f38a52",
-     "at": 87,
-     "quote": "ask for because my sister had done this two years before."
     }
    ]
   },
@@ -145,7 +145,7 @@
    "phrase": "my grandma",
    "count": 12,
    "episodes": 5,
-   "z": 6.43,
+   "z": 6.56,
    "moments": [
     {
      "episode": "a98eb4198508",
@@ -161,37 +161,37 @@
   },
   {
    "phrase": "subject line",
-   "count": 16,
+   "count": 15,
    "episodes": 5,
-   "z": 6.36,
+   "z": 6.2,
    "moments": [
+    {
+     "episode": "fd57cfadfbea",
+     "at": 28,
+     "quote": "The subject line of this email is, holiday hometowns, the Tonys."
+    },
     {
      "episode": "dc67b7f38a52",
      "at": 28,
      "quote": "The subject line of this, first job, worst job."
-    },
-    {
-     "episode": "0ad046eb11f2",
-     "at": 1550,
-     "quote": "So this one, the subject line is theme song, question mark,"
     }
    ]
   },
   {
-   "phrase": "so basically",
-   "count": 12,
-   "episodes": 5,
-   "z": 6.31,
+   "phrase": "do you want",
+   "count": 23,
+   "episodes": 10,
+   "z": 6.03,
    "moments": [
     {
-     "episode": "dc67b7f38a52",
-     "at": 770,
-     "quote": "Wait a second. So basically this girl's just like, no,"
+     "episode": "fd57cfadfbea",
+     "at": 1222,
+     "quote": "Elvis, do you want a cookie?"
     },
     {
-     "episode": "521fbe5eed6b",
-     "at": 1665,
-     "quote": "working here and I'm going to. So, basically, when she"
+     "episode": "a98eb4198508",
+     "at": 120,
+     "quote": "Thank you. What do you got? What do you want"
     }
    ]
   },
@@ -199,7 +199,7 @@
    "phrase": "man named",
    "count": 10,
    "episodes": 5,
-   "z": 6.03,
+   "z": 5.98,
    "moments": [
     {
      "episode": "a98eb4198508",
@@ -214,20 +214,20 @@
    ]
   },
   {
-   "phrase": "your list",
+   "phrase": "thumbs up",
    "count": 10,
    "episodes": 10,
-   "z": 5.81,
+   "z": 5.98,
    "moments": [
     {
-     "episode": "a98eb4198508",
-     "at": 2348,
-     "quote": "My Favorite Murder, add us to your list, and hit"
+     "episode": "fd57cfadfbea",
+     "at": 1263,
+     "quote": "the double thumbs up button. Goodbye."
     },
     {
-     "episode": "dc67b7f38a52",
-     "at": 1468,
-     "quote": "My Favorite Murder on iTunes, Add us to your list"
+     "episode": "a98eb4198508",
+     "at": 2350,
+     "quote": "the double thumbs up button. Goodbye."
     }
    ]
   }
@@ -238,63 +238,63 @@
  "topics": [
   {
    "topic": "Family and relationships",
-   "per_10k": 47.8,
-   "vs_average": 1.63
+   "per_10k": 49.6,
+   "vs_average": 1.6
   },
   {
    "topic": "Crime and justice",
-   "per_10k": 37.9,
-   "vs_average": 3.95
+   "per_10k": 37.3,
+   "vs_average": 3.61
   },
   {
    "topic": "Business and money",
-   "per_10k": 23.9,
-   "vs_average": 0.96
+   "per_10k": 24.9,
+   "vs_average": 0.98
   },
   {
    "topic": "Food and drink",
-   "per_10k": 23.9,
-   "vs_average": 2.51
+   "per_10k": 24.9,
+   "vs_average": 2.47
   },
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 23.4,
-   "vs_average": 1.14
+   "per_10k": 22.7,
+   "vs_average": 1.13
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 14.0,
-   "vs_average": 1.4
+   "per_10k": 15.0,
+   "vs_average": 1.17
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 13.0,
-   "vs_average": 1.31
-  },
-  {
-   "topic": "Sports",
-   "per_10k": 7.3,
-   "vs_average": 0.18
+   "per_10k": 12.6,
+   "vs_average": 1.19
   },
   {
    "topic": "History",
-   "per_10k": 6.8,
-   "vs_average": 1.25
+   "per_10k": 6.7,
+   "vs_average": 1.09
   },
   {
    "topic": "Politics and government",
-   "per_10k": 6.7,
-   "vs_average": 0.51
+   "per_10k": 6.6,
+   "vs_average": 0.47
+  },
+  {
+   "topic": "Sports",
+   "per_10k": 6.1,
+   "vs_average": 0.25
   },
   {
    "topic": "Science",
-   "per_10k": 5.4,
-   "vs_average": 1.25
+   "per_10k": 5.3,
+   "vs_average": 1.02
   },
   {
    "topic": "Music",
-   "per_10k": 4.8,
-   "vs_average": 0.67
+   "per_10k": 5.2,
+   "vs_average": 0.61
   },
   {
    "topic": "Technology and AI",
@@ -303,11 +303,24 @@
   },
   {
    "topic": "Climate and environment",
-   "per_10k": 0.7,
+   "per_10k": 0.8,
    "vs_average": 0.19
   }
  ],
  "episodes": [
+  {
+   "id": "fd57cfadfbea",
+   "title": "MFM Minisode 518 - The Holiday Minisode",
+   "date": "2026-12-14",
+   "link": "https://omny.fm/shows/my-favorite-murder-with-karen-kilgariff-and-georgi/mfm-minisode-518-the-holiday-minisode",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/34c168f4-6937-4af3-b9f9-b51201424a2b/audio.mp3?utm_source=Podcast&in_playlist=f450d41f-16bc-4ecd-8f6c-b24c004796e2",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/34c168f4-6937-4af3-b9f9-b51201424a2b/transcript?format=WebVTT&t=1797034110",
+   "minutes": 20.8,
+   "words": 3664,
+   "wpm": 176.0,
+   "questions_per_100_sentences": 7.6,
+   "variety": 0.5181
+  },
   {
    "id": "a98eb4198508",
    "title": "562 - As Busy As It Gets",
@@ -424,19 +437,6 @@
    "wpm": 175.2,
    "questions_per_100_sentences": 5.0,
    "variety": 0.5148
-  },
-  {
-   "id": "3ed2e912a364",
-   "title": "MFM Minisode 513",
-   "date": "2026-11-09",
-   "link": "https://omny.fm/shows/my-favorite-murder-with-karen-kilgariff-and-georgi/mfm-minisode-513",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/86e10f46-e199-470f-ad3c-b4ef010ecc85/audio.mp3?utm_source=Podcast&in_playlist=f450d41f-16bc-4ecd-8f6c-b24c004796e2",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/86e10f46-e199-470f-ad3c-b4ef010ecc85/transcript?format=WebVTT&t=1793918229",
-   "minutes": 29.0,
-   "words": 5292,
-   "wpm": 182.5,
-   "questions_per_100_sentences": 5.8,
-   "variety": 0.522
   }
  ]
 }

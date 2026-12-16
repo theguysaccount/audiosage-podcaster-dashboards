@@ -1,71 +1,71 @@
 {
  "slug": "behind-the-bastards",
  "name": "Behind the Bastards",
- "updated": "2026-12-12",
- "built": "2026-12-12",
+ "updated": "2026-12-16",
+ "built": "2026-12-16",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/e5f91208-cc7e-4726-a312-ae280140ad11/d64f756d-6d5e-4fae-b24f-ae280140ad36/podcast.rss",
  "website": "https://www.iheart.com/podcast/105-behind-the-bastards-29236323/",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e5f91208-cc7e-4726-a312-ae280140ad11/image.jpg?t=1749761552&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-11-10",
- "latest_episode": "2026-12-12",
- "words_analyzed": 196932,
- "pace_wpm": 194.7,
- "minutes_median": 71.1,
- "questions_per_100_sentences": 10.8,
- "variety": 0.481,
+ "first_episode": "2026-11-12",
+ "latest_episode": "2026-12-15",
+ "words_analyzed": 195546,
+ "pace_wpm": 194.3,
+ "minutes_median": 70.0,
+ "questions_per_100_sentences": 11.3,
+ "variety": 0.4814,
  "signature_phrases": [
   {
-   "phrase": "people who",
-   "count": 111,
-   "episodes": 10,
-   "z": 8.19,
-   "moments": [
-    {
-     "episode": "a023e55231f4",
-     "at": 289,
-     "quote": "the kind of people who run ESPN, I'm going to guess."
-    },
-    {
-     "episode": "26cc2523faa9",
-     "at": 1190,
-     "quote": "of people who are all locked in a room this way."
-    }
-   ]
-  },
-  {
    "phrase": "jesus christ",
-   "count": 36,
-   "episodes": 8,
-   "z": 7.8,
+   "count": 37,
+   "episodes": 9,
+   "z": 8.37,
    "moments": [
+    {
+     "episode": "0b0c64dc3828",
+     "at": 2551,
+     "quote": "No! Jesus Christ. This is over a dojo. I mean,"
+    },
     {
      "episode": "a023e55231f4",
      "at": 5321,
      "quote": "Jesus Christ. Yeah, it's not great."
+    }
+   ]
+  },
+  {
+   "phrase": "people who",
+   "count": 113,
+   "episodes": 10,
+   "z": 8.37,
+   "moments": [
+    {
+     "episode": "0b0c64dc3828",
+     "at": 28,
+     "quote": "the worst 1% of people who have ever lived, which"
     },
     {
-     "episode": "26cc2523faa9",
-     "at": 2006,
-     "quote": "brother of Jesus Christ. He just kept it hidden from him,"
+     "episode": "a023e55231f4",
+     "at": 289,
+     "quote": "the kind of people who run ESPN, I'm going to guess."
     }
    ]
   },
   {
    "phrase": "he gets",
-   "count": 45,
+   "count": 47,
    "episodes": 9,
-   "z": 7.66,
+   "z": 7.92,
    "moments": [
+    {
+     "episode": "0b0c64dc3828",
+     "at": 1633,
+     "quote": "that he gets a psyche valve because he can't stop lying."
+    },
     {
      "episode": "a023e55231f4",
      "at": 3165,
      "quote": "he gets more votes than the Netanyahu bloc, they can"
-    },
-    {
-     "episode": "26cc2523faa9",
-     "at": 1623,
-     "quote": "he gets sent away a couple of times where they're"
     }
    ]
   },
@@ -73,17 +73,17 @@
    "phrase": "he starts",
    "count": 29,
    "episodes": 6,
-   "z": 7.42,
+   "z": 7.32,
    "moments": [
+    {
+     "episode": "0b0c64dc3828",
+     "at": 1959,
+     "quote": "He starts advertising that he can now certify people as"
+    },
     {
      "episode": "26cc2523faa9",
      "at": 754,
      "quote": "But whatever the case, by 1856, he starts acting and"
-    },
-    {
-     "episode": "34924476ecba",
-     "at": 556,
-     "quote": "first opium war occurs. This happens not when he starts preaching,"
     }
    ]
   },
@@ -91,17 +91,17 @@
    "phrase": "civil war",
    "count": 32,
    "episodes": 7,
-   "z": 7.23,
+   "z": 7.15,
    "moments": [
+    {
+     "episode": "0b0c64dc3828",
+     "at": 1972,
+     "quote": "during the Spanish Civil War. After fleeing, his family would"
+    },
     {
      "episode": "a023e55231f4",
      "at": 4848,
      "quote": "then he loses the civil war, goes to Taiwan, is"
-    },
-    {
-     "episode": "26cc2523faa9",
-     "at": 1669,
-     "quote": "the entire U.S. Civil War was the Battle of Brady Station,"
     }
    ]
   },
@@ -109,7 +109,7 @@
    "phrase": "fucked up",
    "count": 23,
    "episodes": 9,
-   "z": 6.72,
+   "z": 6.61,
    "moments": [
     {
      "episode": "a023e55231f4",
@@ -124,92 +124,56 @@
    ]
   },
   {
-   "phrase": "we're back",
-   "count": 28,
-   "episodes": 10,
-   "z": 6.52,
+   "phrase": "right wing",
+   "count": 21,
+   "episodes": 5,
+   "z": 6.31,
    "moments": [
     {
-     "episode": "a023e55231f4",
-     "at": 616,
-     "quote": "our sponsors, and then we'll be back. We're back, and"
+     "episode": "0b0c64dc3828",
+     "at": 2259,
+     "quote": "right-wing club dedicated to attacking the left in Japanese politics"
     },
     {
-     "episode": "26cc2523faa9",
-     "at": 5,
-     "quote": "And we're back. Welcome back to Behind the Bastards, a"
+     "episode": "a023e55231f4",
+     "at": 4872,
+     "quote": "with this absolute maniac, fanatical right-wing anti-communist guy that they've"
     }
    ]
   },
   {
-   "phrase": "period of time",
-   "count": 25,
-   "episodes": 6,
-   "z": 6.49,
+   "phrase": "we're back",
+   "count": 27,
+   "episodes": 10,
+   "z": 6.25,
    "moments": [
     {
-     "episode": "26cc2523faa9",
-     "at": 2673,
-     "quote": "this period of time. Um, So the general in charge"
+     "episode": "0b0c64dc3828",
+     "at": 1406,
+     "quote": "We're back and, our sponsors were really just shit talking."
     },
     {
-     "episode": "34924476ecba",
-     "at": 623,
-     "quote": "like mainly for the river area in this period of time."
+     "episode": "a023e55231f4",
+     "at": 616,
+     "quote": "our sponsors, and then we'll be back. We're back, and"
     }
    ]
   },
   {
    "phrase": "guy who",
-   "count": 35,
+   "count": 33,
    "episodes": 9,
-   "z": 6.32,
+   "z": 6.17,
    "moments": [
+    {
+     "episode": "0b0c64dc3828",
+     "at": 157,
+     "quote": "And Frank Dukes is like a white Californian guy who"
+    },
     {
      "episode": "a023e55231f4",
      "at": 354,
      "quote": "the proper name of the guy who did like the"
-    },
-    {
-     "episode": "26cc2523faa9",
-     "at": 1353,
-     "quote": "So really, really bad chaos. Like the guy who has"
-    }
-   ]
-  },
-  {
-   "phrase": "right wing",
-   "count": 20,
-   "episodes": 4,
-   "z": 6.26,
-   "moments": [
-    {
-     "episode": "a023e55231f4",
-     "at": 4872,
-     "quote": "with this absolute maniac, fanatical right-wing anti-communist guy that they've"
-    },
-    {
-     "episode": "1ffa5803e513",
-     "at": 756,
-     "quote": "the right wing can like mobilize like against. And then"
-    }
-   ]
-  },
-  {
-   "phrase": "his family",
-   "count": 26,
-   "episodes": 7,
-   "z": 6.06,
-   "moments": [
-    {
-     "episode": "a023e55231f4",
-     "at": 11828,
-     "quote": "to support his family. He had been working as a"
-    },
-    {
-     "episode": "26cc2523faa9",
-     "at": 1325,
-     "quote": "all of his family members. Next, to continue with that"
     }
    ]
   },
@@ -217,7 +181,7 @@
    "phrase": "could happen",
    "count": 20,
    "episodes": 5,
-   "z": 5.98,
+   "z": 6.06,
    "moments": [
     {
      "episode": "a023e55231f4",
@@ -230,6 +194,42 @@
      "quote": "any mistake. Anything could happen to you here. And then"
     }
    ]
+  },
+  {
+   "phrase": "period of time",
+   "count": 23,
+   "episodes": 6,
+   "z": 5.96,
+   "moments": [
+    {
+     "episode": "0b0c64dc3828",
+     "at": 303,
+     "quote": "empires from fucking with them for a long period of time."
+    },
+    {
+     "episode": "26cc2523faa9",
+     "at": 2673,
+     "quote": "this period of time. Um, So the general in charge"
+    }
+   ]
+  },
+  {
+   "phrase": "his family",
+   "count": 28,
+   "episodes": 7,
+   "z": 5.89,
+   "moments": [
+    {
+     "episode": "0b0c64dc3828",
+     "at": 775,
+     "quote": "his family could have been impoverished. There were certainly poor"
+    },
+    {
+     "episode": "a023e55231f4",
+     "at": 11828,
+     "quote": "to support his family. He had been working as a"
+    }
+   ]
   }
  ],
  "speakers": [],
@@ -238,76 +238,89 @@
  "topics": [
   {
    "topic": "Religion and spirituality",
-   "per_10k": 35.5,
-   "vs_average": 3.55
+   "per_10k": 35.4,
+   "vs_average": 2.75
   },
   {
    "topic": "Politics and government",
-   "per_10k": 33.2,
-   "vs_average": 2.55
+   "per_10k": 33.1,
+   "vs_average": 2.39
   },
   {
    "topic": "Family and relationships",
-   "per_10k": 28.9,
-   "vs_average": 0.99
-  },
-  {
-   "topic": "Movies, TV and entertainment",
-   "per_10k": 27.6,
-   "vs_average": 1.35
+   "per_10k": 27.2,
+   "vs_average": 0.88
   },
   {
    "topic": "Business and money",
-   "per_10k": 24.9,
-   "vs_average": 1.0
-  },
-  {
-   "topic": "Crime and justice",
-   "per_10k": 14.3,
-   "vs_average": 1.49
-  },
-  {
-   "topic": "History",
-   "per_10k": 14.3,
-   "vs_average": 2.63
-  },
-  {
-   "topic": "Technology and AI",
-   "per_10k": 14.0,
+   "per_10k": 22.9,
    "vs_average": 0.9
   },
   {
+   "topic": "Movies, TV and entertainment",
+   "per_10k": 21.3,
+   "vs_average": 1.06
+  },
+  {
+   "topic": "History",
+   "per_10k": 16.5,
+   "vs_average": 2.68
+  },
+  {
+   "topic": "Crime and justice",
+   "per_10k": 14.6,
+   "vs_average": 1.41
+  },
+  {
+   "topic": "Technology and AI",
+   "per_10k": 14.1,
+   "vs_average": 0.93
+  },
+  {
    "topic": "Health and medicine",
-   "per_10k": 13.6,
-   "vs_average": 1.37
+   "per_10k": 12.6,
+   "vs_average": 1.19
   },
   {
    "topic": "Climate and environment",
-   "per_10k": 11.1,
-   "vs_average": 2.76
-  },
-  {
-   "topic": "Food and drink",
-   "per_10k": 5.6,
-   "vs_average": 0.59
-  },
-  {
-   "topic": "Sports",
-   "per_10k": 5.4,
-   "vs_average": 0.13
+   "per_10k": 11.2,
+   "vs_average": 2.77
   },
   {
    "topic": "Science",
    "per_10k": 5.2,
-   "vs_average": 1.19
+   "vs_average": 1.0
+  },
+  {
+   "topic": "Food and drink",
+   "per_10k": 5.1,
+   "vs_average": 0.51
+  },
+  {
+   "topic": "Sports",
+   "per_10k": 4.0,
+   "vs_average": 0.17
   },
   {
    "topic": "Music",
-   "per_10k": 3.0,
-   "vs_average": 0.42
+   "per_10k": 2.8,
+   "vs_average": 0.33
   }
  ],
  "episodes": [
+  {
+   "id": "0b0c64dc3828",
+   "title": "Part One: Frank Dux: The Fakest Ninja In Fake Ninja History",
+   "date": "2026-12-15",
+   "link": "https://omny.fm/shows/behind-the-bastards/part-one-frank-dux-the-fakest-ninja-in-fake-ninja-history",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e5f91208-cc7e-4726-a312-ae280140ad11/7a0e3451-2cb0-45a6-95bd-b5200166c1e9/audio.mp3?utm_source=Podcast&in_playlist=d64f756d-6d5e-4fae-b24f-ae280140ad36",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/7a0e3451-2cb0-45a6-95bd-b5200166c1e9/transcript?format=WebVTT&t=1797285090",
+   "minutes": 65.7,
+   "words": 12767,
+   "wpm": 194.4,
+   "questions_per_100_sentences": 13.2,
+   "variety": 0.4814
+  },
   {
    "id": "a023e55231f4",
    "title": "It Could happen Here Weekly 261",
@@ -424,19 +437,6 @@
    "wpm": 196.0,
    "questions_per_100_sentences": 10.1,
    "variety": 0.487
-  },
-  {
-   "id": "eb204fbd2376",
-   "title": "Part One: Don Simpson: The Producer of Top Gun Also Ruined Hollywood",
-   "date": "2026-11-10",
-   "link": "https://omny.fm/shows/behind-the-bastards/part-one-don-simpson-the-producer-of-top-gun-also-ruined-hollywood",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e5f91208-cc7e-4726-a312-ae280140ad11/2bd81600-cd28-4fca-9582-b4fd016e07ab/audio.mp3?utm_source=Podcast&in_playlist=d64f756d-6d5e-4fae-b24f-ae280140ad36",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/2bd81600-cd28-4fca-9582-b4fd016e07ab/transcript?format=WebVTT&t=1794262948",
-   "minutes": 70.2,
-   "words": 14153,
-   "wpm": 201.6,
-   "questions_per_100_sentences": 8.7,
-   "variety": 0.4807
   }
  ]
 }

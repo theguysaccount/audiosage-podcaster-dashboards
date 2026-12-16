@@ -1,133 +1,151 @@
 {
  "slug": "las-culturistas",
  "name": "Las Culturistas",
- "updated": "2026-12-12",
- "built": "2026-12-12",
+ "updated": "2026-12-16",
+ "built": "2026-12-16",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/935c500f-8bb0-436b-ba7f-ae2700391b49/podcast.rss",
  "website": "https://twitter.com/LasCulturistas",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/image.jpg?t=1794944259&size=Large",
  "episodes_analyzed": 9,
- "first_episode": "2026-10-21",
- "latest_episode": "2026-12-09",
- "words_analyzed": 143232,
+ "first_episode": "2026-10-28",
+ "latest_episode": "2026-12-11",
+ "words_analyzed": 141144,
  "pace_wpm": 193.4,
  "minutes_median": 83.9,
  "questions_per_100_sentences": 8.5,
  "variety": 0.4187,
  "signature_phrases": [
   {
-   "phrase": "feel like",
-   "count": 156,
-   "episodes": 9,
-   "z": 13.72,
-   "moments": [
-    {
-     "episode": "57468bc8e80a",
-     "at": 128,
-     "quote": "I feel like I've been shot up into the heavens"
-    },
-    {
-     "episode": "42dbbff51620",
-     "at": 530,
-     "quote": "So I feel like it's the same kind of thing"
-    }
-   ]
-  },
-  {
    "phrase": "oh my god",
-   "count": 109,
+   "count": 112,
    "episodes": 9,
-   "z": 13.31,
+   "z": 13.29,
    "moments": [
+    {
+     "episode": "a880922fe96d",
+     "at": 471,
+     "quote": "Oh, my god."
+    },
     {
      "episode": "57468bc8e80a",
      "at": 194,
      "quote": "And then Anton says, oh my God, me and Bowen"
+    }
+   ]
+  },
+  {
+   "phrase": "feel like",
+   "count": 142,
+   "episodes": 9,
+   "z": 12.06,
+   "moments": [
+    {
+     "episode": "a880922fe96d",
+     "at": 319,
+     "quote": "I feel like is like we can actually kind of"
     },
     {
-     "episode": "42dbbff51620",
-     "at": 888,
-     "quote": "they were like, oh my God, this is what it is?"
+     "episode": "57468bc8e80a",
+     "at": 128,
+     "quote": "I feel like I've been shot up into the heavens"
     }
    ]
   },
   {
    "phrase": "you guys",
-   "count": 147,
+   "count": 141,
    "episodes": 9,
-   "z": 12.74,
+   "z": 11.77,
    "moments": [
+    {
+     "episode": "a880922fe96d",
+     "at": 5055,
+     "quote": "Hannah, Julian, go to bed. I love you guys. Good night."
+    },
     {
      "episode": "57468bc8e80a",
      "at": 168,
      "quote": "Actually, can I say that? This, you guys saying that,"
-    },
-    {
-     "episode": "42dbbff51620",
-     "at": 249,
-     "quote": "experience because you guys have certainly done everything else under"
     }
    ]
   },
   {
    "phrase": "so funny",
-   "count": 42,
+   "count": 37,
    "episodes": 9,
-   "z": 9.77,
+   "z": 8.85,
    "moments": [
+    {
+     "episode": "a880922fe96d",
+     "at": 272,
+     "quote": "to the Golden Globes. It's so funny."
+    },
     {
      "episode": "57468bc8e80a",
      "at": 308,
      "quote": "That is so funny."
-    },
-    {
-     "episode": "42dbbff51620",
-     "at": 963,
-     "quote": "Oh, that's so funny."
-    }
-   ]
-  },
-  {
-   "phrase": "time it's",
-   "count": 30,
-   "episodes": 8,
-   "z": 8.96,
-   "moments": [
-    {
-     "episode": "57468bc8e80a",
-     "at": 6,
-     "quote": "with me for promoting my tour. This time, it's really Christmas."
-    },
-    {
-     "episode": "42dbbff51620",
-     "at": 7,
-     "quote": "my tour. This time, it's really Christmas. I am hitting"
     }
    ]
   },
   {
    "phrase": "i loved",
-   "count": 30,
+   "count": 32,
    "episodes": 8,
-   "z": 8.33,
+   "z": 8.62,
    "moments": [
+    {
+     "episode": "a880922fe96d",
+     "at": 1230,
+     "quote": "I loved it."
+    },
     {
      "episode": "57468bc8e80a",
      "at": 220,
      "quote": "Anton going. I loved Easy A."
+    }
+   ]
+  },
+  {
+   "phrase": "time it's",
+   "count": 28,
+   "episodes": 8,
+   "z": 8.55,
+   "moments": [
+    {
+     "episode": "a880922fe96d",
+     "at": 7,
+     "quote": "my tour. This time, it's really Christmas. I am hitting"
     },
     {
-     "episode": "42dbbff51620",
-     "at": 664,
-     "quote": "Which I loved this thing in this New York magazine"
+     "episode": "57468bc8e80a",
+     "at": 6,
+     "quote": "with me for promoting my tour. This time, it's really Christmas."
+    }
+   ]
+  },
+  {
+   "phrase": "you heard",
+   "count": 27,
+   "episodes": 9,
+   "z": 7.41,
+   "moments": [
+    {
+     "episode": "a880922fe96d",
+     "at": 28,
+     "quote": "hands my album, Have You Heard of Christmas?, I'm doing"
+    },
+    {
+     "episode": "57468bc8e80a",
+     "at": 26,
+     "quote": "I'm holding in my hands my album, Have You Heard"
     }
    ]
   },
   {
    "phrase": "one minute",
-   "count": 23,
-   "episodes": 9,
-   "z": 8.0,
+   "count": 20,
+   "episodes": 8,
+   "z": 7.39,
    "moments": [
     {
      "episode": "57468bc8e80a",
@@ -142,46 +160,28 @@
    ]
   },
   {
-   "phrase": "you heard",
-   "count": 27,
-   "episodes": 9,
-   "z": 7.76,
-   "moments": [
-    {
-     "episode": "57468bc8e80a",
-     "at": 26,
-     "quote": "I'm holding in my hands my album, Have You Heard"
-    },
-    {
-     "episode": "42dbbff51620",
-     "at": 28,
-     "quote": "hands my album, Have You Heard of Christmas?, I'm doing"
-    }
-   ]
-  },
-  {
-   "phrase": "we love",
-   "count": 31,
+   "phrase": "every single",
+   "count": 35,
    "episodes": 8,
-   "z": 7.26,
+   "z": 6.65,
    "moments": [
     {
-     "episode": "57468bc8e80a",
-     "at": 3940,
-     "quote": "We love you so much."
+     "episode": "a880922fe96d",
+     "at": 859,
+     "quote": "what every single nominee and everyone does with their own podcast,"
     },
     {
-     "episode": "42dbbff51620",
-     "at": 505,
-     "quote": "it is a testament to the fact that we love her,"
+     "episode": "57468bc8e80a",
+     "at": 2113,
+     "quote": "is such a perfect show for you. Every single character"
     }
    ]
   },
   {
    "phrase": "so honey",
-   "count": 109,
-   "episodes": 9,
-   "z": 7.05,
+   "count": 96,
+   "episodes": 8,
+   "z": 6.6,
    "moments": [
     {
      "episode": "57468bc8e80a",
@@ -196,20 +196,20 @@
    ]
   },
   {
-   "phrase": "so much",
-   "count": 87,
-   "episodes": 9,
-   "z": 6.71,
+   "phrase": "over the country",
+   "count": 16,
+   "episodes": 8,
+   "z": 6.52,
    "moments": [
     {
-     "episode": "57468bc8e80a",
-     "at": 1937,
-     "quote": "you so much. That's when you came on In Your Dreams."
+     "episode": "a880922fe96d",
+     "at": 16,
+     "quote": "all over the country. All the dates are listed on"
     },
     {
-     "episode": "42dbbff51620",
-     "at": 262,
-     "quote": "also so much more. I mean, one of our favorites,"
+     "episode": "57468bc8e80a",
+     "at": 16,
+     "quote": "and then traveling all over the country. All the dates"
     }
    ]
   },
@@ -217,17 +217,17 @@
    "phrase": "so good",
    "count": 31,
    "episodes": 8,
-   "z": 6.67,
+   "z": 6.35,
    "moments": [
+    {
+     "episode": "a880922fe96d",
+     "at": 2368,
+     "quote": "so good to me, and they have really navigated the"
+    },
     {
      "episode": "57468bc8e80a",
      "at": 2276,
      "quote": "They're kind of like, don't touch that because it's so good."
-    },
-    {
-     "episode": "42dbbff51620",
-     "at": 1585,
-     "quote": "our intimacy coordinator, she comes in and is so good"
     }
    ]
   }
@@ -238,76 +238,89 @@
  "topics": [
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 40.8,
-   "vs_average": 1.99
+   "per_10k": 38.2,
+   "vs_average": 1.9
   },
   {
    "topic": "Family and relationships",
-   "per_10k": 23.4,
-   "vs_average": 0.8
+   "per_10k": 21.4,
+   "vs_average": 0.69
   },
   {
    "topic": "Music",
-   "per_10k": 17.2,
-   "vs_average": 2.39
+   "per_10k": 17.8,
+   "vs_average": 2.1
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 14.6,
-   "vs_average": 1.46
-  },
-  {
-   "topic": "Health and medicine",
-   "per_10k": 9.2,
-   "vs_average": 0.93
-  },
-  {
-   "topic": "Sports",
-   "per_10k": 8.4,
-   "vs_average": 0.21
-  },
-  {
-   "topic": "Food and drink",
-   "per_10k": 8.4,
-   "vs_average": 0.88
+   "per_10k": 14.4,
+   "vs_average": 1.12
   },
   {
    "topic": "Politics and government",
-   "per_10k": 7.1,
-   "vs_average": 0.55
+   "per_10k": 9.1,
+   "vs_average": 0.65
+  },
+  {
+   "topic": "Health and medicine",
+   "per_10k": 8.9,
+   "vs_average": 0.84
+  },
+  {
+   "topic": "Sports",
+   "per_10k": 8.7,
+   "vs_average": 0.36
+  },
+  {
+   "topic": "Food and drink",
+   "per_10k": 8.1,
+   "vs_average": 0.81
   },
   {
    "topic": "Business and money",
-   "per_10k": 7.0,
-   "vs_average": 0.28
+   "per_10k": 6.0,
+   "vs_average": 0.24
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 4.3,
+   "per_10k": 5.7,
+   "vs_average": 0.37
+  },
+  {
+   "topic": "Crime and justice",
+   "per_10k": 2.9,
    "vs_average": 0.28
   },
   {
    "topic": "History",
-   "per_10k": 3.3,
-   "vs_average": 0.6
-  },
-  {
-   "topic": "Crime and justice",
-   "per_10k": 2.2,
-   "vs_average": 0.23
+   "per_10k": 2.6,
+   "vs_average": 0.43
   },
   {
    "topic": "Climate and environment",
-   "per_10k": 2.0,
-   "vs_average": 0.51
+   "per_10k": 1.9,
+   "vs_average": 0.47
   },
   {
    "topic": "Science",
-   "per_10k": 1.7,
-   "vs_average": 0.38
+   "per_10k": 1.4,
+   "vs_average": 0.27
   }
  ],
  "episodes": [
+  {
+   "id": "a880922fe96d",
+   "title": "\"Just Talking on a Golden Globe Nominated Podcast\" (w/ Matt + Bowen)",
+   "date": "2026-12-11",
+   "link": "https://omny.fm/shows/las-culturistas-with-matt-rogers-and-bowen-yang/just-talking-on-a-golden-globe-nominated-podcast-w-matt-bowen",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/3e7f1d08-70e8-4ea2-9016-b51c01363352/audio.mp3?utm_source=Podcast&in_playlist=935c500f-8bb0-436b-ba7f-ae2700391b49",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/3e7f1d08-70e8-4ea2-9016-b51c01363352/transcript?format=WebVTT&t=1796962200",
+   "minutes": 85.3,
+   "words": 14048,
+   "wpm": 164.7,
+   "questions_per_100_sentences": 5.7,
+   "variety": 0.4248
+  },
   {
    "id": "57468bc8e80a",
    "title": "\"This Is Our World\" (w/ Owen Thiele)",
@@ -411,19 +424,6 @@
    "wpm": 200.3,
    "questions_per_100_sentences": 8.4,
    "variety": 0.4169
-  },
-  {
-   "id": "52428592da41",
-   "title": "\"Friends With Ariel\" (w/ Ariana Madix)",
-   "date": "2026-10-21",
-   "link": "https://omny.fm/shows/las-culturistas-with-matt-rogers-and-bowen-yang/friends-with-ariel-w-ariana-madix",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/86652a5f-6a43-4439-a1c6-b4e801148d63/audio.mp3?utm_source=Podcast&in_playlist=935c500f-8bb0-436b-ba7f-ae2700391b49",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/86652a5f-6a43-4439-a1c6-b4e801148d63/transcript?format=WebVTT&t=1792541644",
-   "minutes": 86.1,
-   "words": 16136,
-   "wpm": 187.4,
-   "questions_per_100_sentences": 8.5,
-   "variety": 0.4199
   }
  ]
 }

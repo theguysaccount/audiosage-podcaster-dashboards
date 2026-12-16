@@ -1,179 +1,161 @@
 {
  "slug": "the-dan-patrick-show",
  "name": "The Dan Patrick Show",
- "updated": "2026-12-12",
- "built": "2026-12-12",
+ "updated": "2026-12-16",
+ "built": "2026-12-16",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/4818243e-950b-4fc4-8a22-ae320005bb09/podcast.rss",
  "website": "https://www.iheart.com/podcast/1119-the-dan-patrick-show-60330018/",
  "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/4818243e-950b-4fc4-8a22-ae320005bb09/image.jpg?t=1758907311&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-12-08",
- "latest_episode": "2026-12-11",
- "words_analyzed": 68723,
- "pace_wpm": 167.9,
- "minutes_median": 41.1,
- "questions_per_100_sentences": 9.9,
- "variety": 0.4701,
+ "first_episode": "2026-12-10",
+ "latest_episode": "2026-12-15",
+ "words_analyzed": 71172,
+ "pace_wpm": 168.8,
+ "minutes_median": 41.7,
+ "questions_per_100_sentences": 9.4,
+ "variety": 0.471,
  "signature_phrases": [
   {
-   "phrase": "wake forest",
-   "count": 77,
-   "episodes": 9,
-   "z": 16.13,
-   "moments": [
-    {
-     "episode": "f3abd980de21",
-     "at": 182,
-     "quote": "getting the Wake Forest head coach? So we'll talk to"
-    },
-    {
-     "episode": "e81fffe75174",
-     "at": 198,
-     "quote": "Dickard leaving Wake Forest for Michigan and the crying and"
-    }
-   ]
-  },
-  {
    "phrase": "college football",
-   "count": 53,
-   "episodes": 10,
-   "z": 14.45,
+   "count": 38,
+   "episodes": 9,
+   "z": 11.24,
    "moments": [
     {
-     "episode": "f3abd980de21",
-     "at": 167,
-     "quote": "voice of college football, will join us in an hour"
+     "episode": "7730c2a0b1e5",
+     "at": 733,
+     "quote": "Yeah, he lost Oregon versus Indiana in the college football"
     },
     {
-     "episode": "e81fffe75174",
-     "at": 581,
-     "quote": "college football this weekend. It's Army plus 2.5 against Navy."
-    }
-   ]
-  },
-  {
-   "phrase": "sports radio",
-   "count": 52,
-   "episodes": 10,
-   "z": 14.41,
-   "moments": [
-    {
-     "episode": "f3abd980de21",
-     "at": 3,
-     "quote": "Sports Radio."
-    },
-    {
-     "episode": "e81fffe75174",
-     "at": 3,
-     "quote": "Sports Radio."
+     "episode": "72c9f417882f",
+     "at": 2175,
+     "quote": "college football. And I don't know when it's going to happen,"
     }
    ]
   },
   {
    "phrase": "super bowl",
-   "count": 46,
-   "episodes": 9,
-   "z": 13.5,
+   "count": 32,
+   "episodes": 8,
+   "z": 11.12,
    "moments": [
     {
-     "episode": "f3abd980de21",
-     "at": 339,
-     "quote": "Well, to win the Super Bowl, would you take the"
+     "episode": "7730c2a0b1e5",
+     "at": 219,
+     "quote": "be the Super Bowl matchup that Vegas thinks is going"
     },
     {
-     "episode": "e81fffe75174",
-     "at": 464,
-     "quote": "in the Super Bowl era. We'll talk to Chris Fowler."
+     "episode": "72c9f417882f",
+     "at": 533,
+     "quote": "The AFC team playing in Super Bowl LXI will be"
     }
    ]
   },
   {
-   "phrase": "fox sports",
-   "count": 41,
-   "episodes": 10,
-   "z": 12.45,
+   "phrase": "phone calls",
+   "count": 24,
+   "episodes": 8,
+   "z": 9.6,
    "moments": [
     {
-     "episode": "f3abd980de21",
-     "at": 1140,
-     "quote": "on Fox Sports Radio and the iHeartRadio app. Fox Sports"
+     "episode": "7730c2a0b1e5",
+     "at": 97,
+     "quote": "Tyler's sitting by. He'll take your phone calls."
     },
     {
-     "episode": "e81fffe75174",
-     "at": 1059,
-     "quote": "on Fox Sports Radio and the iHeartRadio app. Fox Sports"
-    }
-   ]
-  },
-  {
-   "phrase": "notre dame",
-   "count": 33,
-   "episodes": 7,
-   "z": 11.26,
-   "moments": [
-    {
-     "episode": "f3abd980de21",
-     "at": 2197,
-     "quote": "in for losses, Notre Dame neutral site in Charlotte and"
-    },
-    {
-     "episode": "e81fffe75174",
-     "at": 556,
-     "quote": "Georgia is still your big favorite. Then it's Notre Dame."
-    }
-   ]
-  },
-  {
-   "phrase": "head coach",
-   "count": 31,
-   "episodes": 9,
-   "z": 11.15,
-   "moments": [
-    {
-     "episode": "f3abd980de21",
-     "at": 182,
-     "quote": "getting the Wake Forest head coach? So we'll talk to"
-    },
-    {
-     "episode": "e81fffe75174",
-     "at": 22,
-     "quote": "former NFL head coach, longtime defensive coordinator. But Matt Patricia"
+     "episode": "72c9f417882f",
+     "at": 617,
+     "quote": "A couple of phone calls in here. Let's see. Jamin"
     }
    ]
   },
   {
    "phrase": "take a break",
-   "count": 25,
-   "episodes": 10,
-   "z": 10.07,
+   "count": 23,
+   "episodes": 9,
+   "z": 9.43,
    "moments": [
     {
-     "episode": "f3abd980de21",
-     "at": 1034,
-     "quote": "from a source here. Let me take a break. Let"
+     "episode": "72c9f417882f",
+     "at": 1114,
+     "quote": "Let's take a break here."
     },
     {
-     "episode": "e81fffe75174",
-     "at": 2172,
-     "quote": "bit there. Take a break here. Most must-win game of"
+     "episode": "bb70fe19708d",
+     "at": 1134,
+     "quote": "Let me take a break. Chase Daniel."
     }
    ]
   },
   {
-   "phrase": "next year",
-   "count": 26,
-   "episodes": 8,
-   "z": 8.35,
+   "phrase": "coming up",
+   "count": 32,
+   "episodes": 10,
+   "z": 9.29,
    "moments": [
     {
-     "episode": "f3abd980de21",
-     "at": 835,
-     "quote": "Oh, boy. Yeah, so, you know, there'll be somebody next year."
+     "episode": "7730c2a0b1e5",
+     "at": 69,
+     "quote": "work week and you got the Texans coming up next weekend."
     },
     {
-     "episode": "e81fffe75174",
-     "at": 1419,
-     "quote": "happen next year. I don't know what's going to happen"
+     "episode": "72c9f417882f",
+     "at": 1840,
+     "quote": "Toddcast coming up after the show."
+    }
+   ]
+  },
+  {
+   "phrase": "last night",
+   "count": 35,
+   "episodes": 7,
+   "z": 8.72,
+   "moments": [
+    {
+     "episode": "7730c2a0b1e5",
+     "at": 30,
+     "quote": "Mothership will stop by. We'll recap what we saw last night."
+    },
+    {
+     "episode": "bb70fe19708d",
+     "at": 1961,
+     "quote": "Last night was Mason Rudolph running around and on a"
+    }
+   ]
+  },
+  {
+   "phrase": "most valuable",
+   "count": 18,
+   "episodes": 4,
+   "z": 8.19,
+   "moments": [
+    {
+     "episode": "72c9f417882f",
+     "at": 21,
+     "quote": "Most valuable, least valuable, Danette. I just found out that"
+    },
+    {
+     "episode": "bb70fe19708d",
+     "at": 6,
+     "quote": "yours truly. Next Monday, you get to vote most valuable,"
+    }
+   ]
+  },
+  {
+   "phrase": "first round",
+   "count": 19,
+   "episodes": 6,
+   "z": 8.07,
+   "moments": [
+    {
+     "episode": "7730c2a0b1e5",
+     "at": 347,
+     "quote": "and probably bowing out in the first round. And I"
+    },
+    {
+     "episode": "72c9f417882f",
+     "at": 2448,
+     "quote": "drafted in the first round. Sean loves to develop quarterbacks."
     }
    ]
   },
@@ -181,53 +163,71 @@
    "phrase": "join us",
    "count": 19,
    "episodes": 8,
-   "z": 8.23,
+   "z": 8.07,
    "moments": [
     {
-     "episode": "f3abd980de21",
-     "at": 167,
-     "quote": "voice of college football, will join us in an hour"
+     "episode": "7730c2a0b1e5",
+     "at": 934,
+     "quote": "He'll join us a little bit later on. We're back"
     },
     {
-     "episode": "e81fffe75174",
-     "at": 479,
-     "quote": "He'll join us in about 15 minutes from now. I'm"
+     "episode": "bb70fe19708d",
+     "at": 250,
+     "quote": "join us coming up in a little bit. The Overshadow Tuesday. Now,"
     }
    ]
   },
   {
-   "phrase": "your favorite",
-   "count": 20,
-   "episodes": 10,
-   "z": 7.44,
+   "phrase": "big day",
+   "count": 16,
+   "episodes": 6,
+   "z": 7.7,
    "moments": [
     {
-     "episode": "f3abd980de21",
-     "at": 154,
-     "quote": "Throw in your favorite teams. Ask chat to create a"
+     "episode": "7730c2a0b1e5",
+     "at": 13,
+     "quote": "yours truly, and the backroom guys as well. Big Day Ray,"
     },
     {
-     "episode": "e81fffe75174",
-     "at": 1072,
-     "quote": "And catch all the videos from your favorite shows. Two"
+     "episode": "72c9f417882f",
+     "at": 40,
+     "quote": "And Big Day Ray did say, I'll come in. And"
     }
    ]
   },
   {
-   "phrase": "big ten",
-   "count": 14,
-   "episodes": 4,
-   "z": 7.3,
+   "phrase": "head coach",
+   "count": 17,
+   "episodes": 8,
+   "z": 7.16,
    "moments": [
     {
-     "episode": "f3abd980de21",
-     "at": 579,
-     "quote": "a unanimous, all-bent Big Ten wide receiver. Now, this might"
+     "episode": "bb70fe19708d",
+     "at": 1239,
+     "quote": "new head coach, $ 850, 000 per year, five-year deal, and gets"
     },
     {
-     "episode": "e81fffe75174",
-     "at": 1546,
-     "quote": "that the Big Ten was disrespected. The Big Ten got screwed."
+     "episode": "4b850a307e3d",
+     "at": 65,
+     "quote": "head coach Bill Cower. Coach will join us coming up"
+    }
+   ]
+  },
+  {
+   "phrase": "want him",
+   "count": 12,
+   "episodes": 6,
+   "z": 6.8,
+   "moments": [
+    {
+     "episode": "7730c2a0b1e5",
+     "at": 514,
+     "quote": "don't want him."
+    },
+    {
+     "episode": "bb70fe19708d",
+     "at": 782,
+     "quote": "like Josh Allen. I want him to use his legs"
     }
    ]
   }
@@ -238,76 +238,154 @@
  "topics": [
   {
    "topic": "Sports",
-   "per_10k": 154.1,
-   "vs_average": 3.82
+   "per_10k": 157.8,
+   "vs_average": 6.55
   },
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 31.0,
-   "vs_average": 1.51
-  },
-  {
-   "topic": "Family and relationships",
-   "per_10k": 16.9,
-   "vs_average": 0.58
+   "per_10k": 32.3,
+   "vs_average": 1.61
   },
   {
    "topic": "Business and money",
    "per_10k": 13.2,
-   "vs_average": 0.53
+   "vs_average": 0.52
+  },
+  {
+   "topic": "Family and relationships",
+   "per_10k": 11.8,
+   "vs_average": 0.38
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 8.3,
-   "vs_average": 0.54
-  },
-  {
-   "topic": "Food and drink",
-   "per_10k": 6.3,
-   "vs_average": 0.66
+   "per_10k": 7.6,
+   "vs_average": 0.5
   },
   {
    "topic": "Politics and government",
-   "per_10k": 6.0,
-   "vs_average": 0.46
+   "per_10k": 6.7,
+   "vs_average": 0.49
+  },
+  {
+   "topic": "Food and drink",
+   "per_10k": 5.1,
+   "vs_average": 0.5
   },
   {
    "topic": "Music",
-   "per_10k": 5.4,
-   "vs_average": 0.75
-  },
-  {
-   "topic": "History",
-   "per_10k": 3.1,
+   "per_10k": 4.8,
    "vs_average": 0.56
   },
   {
-   "topic": "Crime and justice",
-   "per_10k": 2.9,
-   "vs_average": 0.3
-  },
-  {
-   "topic": "Health and medicine",
-   "per_10k": 2.5,
-   "vs_average": 0.25
+   "topic": "History",
+   "per_10k": 2.4,
+   "vs_average": 0.39
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 1.9,
-   "vs_average": 0.19
-  },
-  {
-   "topic": "Climate and environment",
-   "per_10k": 1.9,
-   "vs_average": 0.47
+   "per_10k": 2.2,
+   "vs_average": 0.17
   },
   {
    "topic": "Science",
-   "per_10k": 0.7,
-   "vs_average": 0.17
+   "per_10k": 1.7,
+   "vs_average": 0.32
+  },
+  {
+   "topic": "Health and medicine",
+   "per_10k": 1.4,
+   "vs_average": 0.13
+  },
+  {
+   "topic": "Crime and justice",
+   "per_10k": 1.3,
+   "vs_average": 0.12
+  },
+  {
+   "topic": "Climate and environment",
+   "per_10k": 1.1,
+   "vs_average": 0.28
   }
  ],
  "episodes": [
+  {
+   "id": "7730c2a0b1e5",
+   "title": "Hour 1 – LeBron Could Use Anthony Davis, DK Metcalf Needs to Be Better",
+   "date": "2026-12-15",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-1-lebron-could-use-anthony-davis-dk-metcalf-needs-to-be-better",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/f5608d88-abe8-4eaf-91a4-b52101186413/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/f5608d88-abe8-4eaf-91a4-b52101186413/transcript?format=WebVTT&t=1797354330",
+   "minutes": 42.3,
+   "words": 6941,
+   "wpm": 164.3,
+   "questions_per_100_sentences": 9.3,
+   "variety": 0.4694
+  },
+  {
+   "id": "72c9f417882f",
+   "title": "Hour 2 – Holiday Party Tips, Behind the Curtain",
+   "date": "2026-12-15",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-2-holiday-party-tips-behind-the-curtain",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/ae6bb6df-d804-48bb-bc1e-b5210119fc69/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/ae6bb6df-d804-48bb-bc1e-b5210119fc69/transcript?format=WebVTT&t=1797354768",
+   "minutes": 42.1,
+   "words": 7134,
+   "wpm": 169.3,
+   "questions_per_100_sentences": 11.8,
+   "variety": 0.4624
+  },
+  {
+   "id": "bb70fe19708d",
+   "title": "Hour 3 – Voting Is Open, Chase Daniel",
+   "date": "2026-12-15",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-3-voting-is-open-chase-daniel",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/cf3991c6-9eb8-40c7-abaf-b521011b36e1/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/cf3991c6-9eb8-40c7-abaf-b521011b36e1/transcript?format=WebVTT&t=1797355044",
+   "minutes": 41.7,
+   "words": 7515,
+   "wpm": 180.3,
+   "questions_per_100_sentences": 9.1,
+   "variety": 0.4608
+  },
+  {
+   "id": "4b850a307e3d",
+   "title": "Hour 1 - Shedeur Sanders Impresses, Josh Allen Comes Back",
+   "date": "2026-12-14",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-1-shedeur-sanders-impresses-josh-allen-comes-back",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/cb7646c8-8d58-4ff7-be80-b520011eaa72/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/cb7646c8-8d58-4ff7-be80-b520011eaa72/transcript?format=WebVTT&t=1797269502",
+   "minutes": 42.4,
+   "words": 7152,
+   "wpm": 168.6,
+   "questions_per_100_sentences": 8.2,
+   "variety": 0.4808
+  },
+  {
+   "id": "39f82e8f3d07",
+   "title": "Hour 2 - Bill Cowher, Defining The Heisman",
+   "date": "2026-12-14",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-2-bill-cowher-defining-the-heisman",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/ede4e5bb-a49d-467e-bc46-b520011ea729/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/ede4e5bb-a49d-467e-bc46-b520011ea729/transcript?format=WebVTT&t=1797270879",
+   "minutes": 42.7,
+   "words": 7771,
+   "wpm": 182.2,
+   "questions_per_100_sentences": 10.7,
+   "variety": 0.4529
+  },
+  {
+   "id": "3ca3f78bb216",
+   "title": "Hour 3 - Best And Worst, Ian Eagle",
+   "date": "2026-12-14",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-3-best-and-worst-ian-eagle",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/6c9cd1ed-2bb6-4925-aaa9-b520011ea425/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/6c9cd1ed-2bb6-4925-aaa9-b520011ea425/transcript?format=WebVTT&t=1797269508",
+   "minutes": 40.3,
+   "words": 6709,
+   "wpm": 166.7,
+   "questions_per_100_sentences": 11.0,
+   "variety": 0.4727
+  },
   {
    "id": "f3abd980de21",
    "title": "Hour 1 – Jake and Wake, NCAA Leadership Void",
@@ -359,84 +437,6 @@
    "wpm": 168.9,
    "questions_per_100_sentences": 9.4,
    "variety": 0.4517
-  },
-  {
-   "id": "3c511e23d7f0",
-   "title": "Hour 2 – Aikman Vs. Buck Continues, Picking a Winner",
-   "date": "2026-12-10",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-2-aikman-vs-buck-continues-picking-a-winner",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/577fef05-81fc-4d40-a612-b51c01147169/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/577fef05-81fc-4d40-a612-b51c01147169/transcript?format=WebVTT&t=1796921518",
-   "minutes": 41.2,
-   "words": 6483,
-   "wpm": 157.5,
-   "questions_per_100_sentences": 10.2,
-   "variety": 0.4595
-  },
-  {
-   "id": "c7071611a690",
-   "title": "Hour 3 – Time Sports Story of the Year, Michael Strahan",
-   "date": "2026-12-10",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-3-time-sports-story-of-the-year-michael-strahan",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/c75b2033-8ad9-4a58-a949-b51c0119f843/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/c75b2033-8ad9-4a58-a949-b51c0119f843/transcript?format=WebVTT&t=1796922751",
-   "minutes": 41.3,
-   "words": 6991,
-   "wpm": 169.4,
-   "questions_per_100_sentences": 10.6,
-   "variety": 0.4667
-  },
-  {
-   "id": "ab67b6dd8d29",
-   "title": "Hour 1 – Sacramento Kings Historically Bad, NFL DPoY",
-   "date": "2026-12-09",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-1-sacramento-kings-historically-bad-nfl-dpoy",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/f80908dc-ead6-4ec2-93c3-b51b010e7875/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/f80908dc-ead6-4ec2-93c3-b51b010e7875/transcript?format=WebVTT&t=1796834511",
-   "minutes": 40.5,
-   "words": 6810,
-   "wpm": 168.0,
-   "questions_per_100_sentences": 9.3,
-   "variety": 0.4544
-  },
-  {
-   "id": "4018670242d2",
-   "title": "Hour 2 – Pro Football Hall of Fame Bona Fides, Louis Riddick",
-   "date": "2026-12-09",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-2-pro-football-hall-of-fame-bona-fides-louis-riddick",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/5c6ddb19-224c-4850-8604-b51b010ef627/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/5c6ddb19-224c-4850-8604-b51b010ef627/transcript?format=WebVTT&t=1796834563",
-   "minutes": 40.6,
-   "words": 7217,
-   "wpm": 177.8,
-   "questions_per_100_sentences": 10.1,
-   "variety": 0.4475
-  },
-  {
-   "id": "ef873e40706f",
-   "title": "Hour 3 – The NBA Is a Different Game, Charles Davis",
-   "date": "2026-12-09",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-3-the-nba-is-a-different-game-charles-davis",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/5ec6e113-5115-475a-97d5-b51b011a1a5e/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/5ec6e113-5115-475a-97d5-b51b011a1a5e/transcript?format=WebVTT&t=1796836271",
-   "minutes": 40.6,
-   "words": 6715,
-   "wpm": 165.2,
-   "questions_per_100_sentences": 11.0,
-   "variety": 0.4794
-  },
-  {
-   "id": "e92e59d5b3a9",
-   "title": "Hour 1 – Won’t Back Down",
-   "date": "2026-12-08",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-1-won-t-back-down",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/78a1ecc2-91c2-4676-a509-b51a011bdb0b/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/78a1ecc2-91c2-4676-a509-b51a011bdb0b/transcript?format=WebVTT&t=1796750698",
-   "minutes": 41.6,
-   "words": 6557,
-   "wpm": 157.7,
-   "questions_per_100_sentences": 10.4,
-   "variety": 0.4801
   }
  ]
 }

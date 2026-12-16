@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12",
+ "built": "2026-12-16",
  "shows_in_this_run": [
   "behind-the-bastards",
   "heavyweight",
@@ -11,24 +11,23 @@
   "the-breakfast-club",
   "the-dan-patrick-show",
   "the-diary-of-a-ceo",
-  "the-herd",
   "the-meateater-podcast"
  ],
  "topic_average_per_10k": {
-  "Technology and AI": 15.5,
-  "Business and money": 25.0,
-  "Health and medicine": 9.9,
-  "Science": 4.4,
-  "Politics and government": 13.0,
-  "Crime and justice": 9.6,
-  "Sports": 40.3,
-  "Movies, TV and entertainment": 20.5,
-  "Music": 7.2,
-  "History": 5.4,
-  "Family and relationships": 29.2,
-  "Food and drink": 9.5,
-  "Religion and spirituality": 10.0,
+  "Technology and AI": 15.2,
+  "Business and money": 25.3,
+  "Health and medicine": 10.6,
+  "Science": 5.2,
+  "Politics and government": 13.8,
+  "Crime and justice": 10.3,
+  "Sports": 24.1,
+  "Movies, TV and entertainment": 20.1,
+  "Music": 8.5,
+  "History": 6.1,
+  "Family and relationships": 31.0,
+  "Food and drink": 10.1,
+  "Religion and spirituality": 12.9,
   "Climate and environment": 4.0
  },
- "words": 1381289
+ "words": 1327246
 }

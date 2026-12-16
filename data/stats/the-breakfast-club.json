@@ -1,233 +1,233 @@
 {
  "slug": "the-breakfast-club",
  "name": "The Breakfast Club",
- "updated": "2026-12-12",
- "built": "2026-12-12",
+ "updated": "2026-12-16",
+ "built": "2026-12-16",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/0660e13d-8aa3-45f5-90ef-ae33005f6621/podcast.rss",
  "website": "https://www.iheart.com/podcast/the-breakfast-club-24992238/",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/image.jpg?t=1749760462&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-11-20",
- "latest_episode": "2026-12-11",
- "words_analyzed": 204663,
+ "first_episode": "2026-12-02",
+ "latest_episode": "2026-12-15",
+ "words_analyzed": 200045,
  "pace_wpm": 203.8,
  "minutes_median": 98.8,
  "questions_per_100_sentences": 11.1,
- "variety": 0.4326,
+ "variety": 0.4327,
  "signature_phrases": [
   {
    "phrase": "good morning",
-   "count": 282,
+   "count": 285,
    "episodes": 10,
-   "z": 21.42,
+   "z": 20.87,
    "moments": [
     {
-     "episode": "d16e5b7fa60f",
-     "at": 5,
-     "quote": "Good morning, USA! <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL> <HAL>…"
+     "episode": "f0cd30e918c5",
+     "at": 211,
+     "quote": "Good morning, Envy."
     },
     {
-     "episode": "d578119affbe",
-     "at": 0,
-     "quote": "Good morning, USA."
+     "episode": "97b43687b33e",
+     "at": 7,
+     "quote": "Good morning, USA!"
     }
    ]
   },
   {
    "phrase": "i'm saying",
-   "count": 108,
+   "count": 120,
    "episodes": 10,
-   "z": 12.69,
+   "z": 13.63,
    "moments": [
     {
-     "episode": "d16e5b7fa60f",
-     "at": 785,
+     "episode": "f0cd30e918c5",
+     "at": 146,
+     "quote": "Like, it's Jack Black. You know what I'm saying? It's"
+    },
+    {
+     "episode": "97b43687b33e",
+     "at": 1447,
      "quote": "I'm saying?"
-    },
-    {
-     "episode": "d578119affbe",
-     "at": 1098,
-     "quote": "You know what I'm saying? You had to be focused."
-    }
-   ]
-  },
-  {
-   "phrase": "year old",
-   "count": 104,
-   "episodes": 9,
-   "z": 11.34,
-   "moments": [
-    {
-     "episode": "d578119affbe",
-     "at": 1923,
-     "quote": "So those girls have now been identified as 12-year-old Malia"
-    },
-    {
-     "episode": "411a84e096fd",
-     "at": 1445,
-     "quote": "37-year-old Alisa Young, she shot two girls who were fighting"
     }
    ]
   },
   {
    "phrase": "shout out",
-   "count": 63,
+   "count": 77,
    "episodes": 10,
-   "z": 11.19,
+   "z": 12.22,
    "moments": [
     {
-     "episode": "d16e5b7fa60f",
-     "at": 55,
-     "quote": "Yeah, it's Big Boy's show. Shout out to Big Boy."
+     "episode": "f0cd30e918c5",
+     "at": 647,
+     "quote": "A special shout out."
     },
     {
-     "episode": "d578119affbe",
-     "at": 1300,
-     "quote": "was amazing though shout out to bt and hbc."
+     "episode": "97b43687b33e",
+     "at": 73,
+     "quote": "Shout out to DJ Self Self."
+    }
+   ]
+  },
+  {
+   "phrase": "year old",
+   "count": 120,
+   "episodes": 9,
+   "z": 11.92,
+   "moments": [
+    {
+     "episode": "f0cd30e918c5",
+     "at": 1038,
+     "quote": "was like, 100-year-old seniors?"
+    },
+    {
+     "episode": "97b43687b33e",
+     "at": 554,
+     "quote": "A 21-year-old volunteer security guard is being called a hero"
     }
    ]
   },
   {
    "phrase": "joining us",
-   "count": 65,
+   "count": 58,
    "episodes": 10,
-   "z": 10.97,
+   "z": 10.3,
    "moments": [
     {
-     "episode": "d16e5b7fa60f",
-     "at": 114,
-     "quote": "get the show cracking leia will be joining us this"
+     "episode": "f0cd30e918c5",
+     "at": 100,
+     "quote": "Kevin Hart will be joining us this morning. That's our guy."
     },
     {
-     "episode": "d578119affbe",
-     "at": 270,
-     "quote": "DJ Red Alert will be joining us this morning."
+     "episode": "97b43687b33e",
+     "at": 1928,
+     "quote": "Now, if you're just joining us, we're going to open"
     }
    ]
   },
   {
    "phrase": "breakfast club",
-   "count": 247,
+   "count": 258,
    "episodes": 10,
-   "z": 9.9,
+   "z": 10.07,
    "moments": [
     {
-     "episode": "d16e5b7fa60f",
-     "at": 173,
-     "quote": "We are The Breakfast Club. Let's get in some front"
+     "episode": "f0cd30e918c5",
+     "at": 57,
+     "quote": "Of course, we had our Breakfast Club dinner, but then"
     },
     {
-     "episode": "d578119affbe",
-     "at": 42,
-     "quote": "Yesterday, they honored the Breakfast Club for 16 years of service,"
-    }
-   ]
-  },
-  {
-   "phrase": "i ain't",
-   "count": 54,
-   "episodes": 10,
-   "z": 9.87,
-   "moments": [
-    {
-     "episode": "d16e5b7fa60f",
-     "at": 36,
-     "quote": "there for one day. I'm just happy I ain't got"
-    },
-    {
-     "episode": "d578119affbe",
-     "at": 3069,
-     "quote": "I ain't saying they make it bigger. They can make"
-    }
-   ]
-  },
-  {
-   "phrase": "let's take",
-   "count": 45,
-   "episodes": 10,
-   "z": 9.51,
-   "moments": [
-    {
-     "episode": "d16e5b7fa60f",
-     "at": 1462,
-     "quote": "it no let's take a listen let's take a listen let's."
-    },
-    {
-     "episode": "d578119affbe",
-     "at": 1612,
-     "quote": "the state of hip hop let's take."
-    }
-   ]
-  },
-  {
-   "phrase": "want to hear",
-   "count": 45,
-   "episodes": 10,
-   "z": 9.11,
-   "moments": [
-    {
-     "episode": "d16e5b7fa60f",
-     "at": 588,
-     "quote": "Call up now. 800-585-1051. We want to hear from you"
-    },
-    {
-     "episode": "d578119affbe",
-     "at": 685,
-     "quote": "We want to hear from you on The Breakfast Club. Hello,"
-    }
-   ]
-  },
-  {
-   "phrase": "hip hop",
-   "count": 64,
-   "episodes": 8,
-   "z": 9.07,
-   "moments": [
-    {
-     "episode": "d16e5b7fa60f",
-     "at": 5186,
-     "quote": "Just a straight boom bap, hip hop."
-    },
-    {
-     "episode": "d578119affbe",
-     "at": 301,
-     "quote": "comes to hip-hop radio. One of the first to play"
-    }
-   ]
-  },
-  {
-   "phrase": "i appreciate",
-   "count": 43,
-   "episodes": 9,
-   "z": 8.98,
-   "moments": [
-    {
-     "episode": "d16e5b7fa60f",
-     "at": 60,
-     "quote": "to put me back on it, so I appreciate it."
-    },
-    {
-     "episode": "d578119affbe",
-     "at": 2391,
-     "quote": "little bit. So I just want to say, I appreciate you, brother."
+     "episode": "97b43687b33e",
+     "at": 244,
+     "quote": "It's the Breakfast Club."
     }
    ]
   },
   {
    "phrase": "we come",
-   "count": 43,
+   "count": 48,
    "episodes": 10,
-   "z": 8.78,
+   "z": 9.54,
    "moments": [
     {
-     "episode": "d16e5b7fa60f",
-     "at": 1228,
-     "quote": "All right, when we come back, we got the latest"
+     "episode": "f0cd30e918c5",
+     "at": 1699,
+     "quote": "When we come back, we got front page news. It's"
     },
     {
-     "episode": "d578119affbe",
-     "at": 1840,
-     "quote": "When we come back, we got front page news. Red,"
+     "episode": "97b43687b33e",
+     "at": 1102,
+     "quote": "We'll get into all that when we come back. So"
+    }
+   ]
+  },
+  {
+   "phrase": "let's take",
+   "count": 44,
+   "episodes": 10,
+   "z": 9.29,
+   "moments": [
+    {
+     "episode": "f0cd30e918c5",
+     "at": 1533,
+     "quote": "Let's take a listen."
+    },
+    {
+     "episode": "97b43687b33e",
+     "at": 1250,
+     "quote": "let's take a listen You."
+    }
+   ]
+  },
+  {
+   "phrase": "santa claus",
+   "count": 40,
+   "episodes": 5,
+   "z": 8.83,
+   "moments": [
+    {
+     "episode": "97b43687b33e",
+     "at": 2044,
+     "quote": "into Christmas. It's all about Santa Claus."
+    },
+    {
+     "episode": "d16e5b7fa60f",
+     "at": 650,
+     "quote": "The babies that believe in Santa Claus."
+    }
+   ]
+  },
+  {
+   "phrase": "she gets",
+   "count": 41,
+   "episodes": 10,
+   "z": 8.83,
+   "moments": [
+    {
+     "episode": "f0cd30e918c5",
+     "at": 1253,
+     "quote": "She gets them from somebody that knows somebody. She gets"
+    },
+    {
+     "episode": "97b43687b33e",
+     "at": 4403,
+     "quote": "She gets them from somebody that knows somebody."
+    }
+   ]
+  },
+  {
+   "phrase": "want to hear",
+   "count": 43,
+   "episodes": 10,
+   "z": 8.82,
+   "moments": [
+    {
+     "episode": "f0cd30e918c5",
+     "at": 591,
+     "quote": "Call up now. 800-585-1051. We want to hear from you"
+    },
+    {
+     "episode": "97b43687b33e",
+     "at": 581,
+     "quote": "We want to hear from you on The Breakfast Club."
+    }
+   ]
+  },
+  {
+   "phrase": "last night",
+   "count": 60,
+   "episodes": 9,
+   "z": 8.81,
+   "moments": [
+    {
+     "episode": "f0cd30e918c5",
+     "at": 54,
+     "quote": "I went to a couple of holiday functions last night."
+    },
+    {
+     "episode": "97b43687b33e",
+     "at": 44,
+     "quote": "And I had to bring out A Boogie last night."
     }
    ]
   }
@@ -238,76 +238,102 @@
  "topics": [
   {
    "topic": "Family and relationships",
-   "per_10k": 42.8,
-   "vs_average": 1.46
-  },
-  {
-   "topic": "Politics and government",
-   "per_10k": 25.5,
-   "vs_average": 1.96
+   "per_10k": 48.8,
+   "vs_average": 1.57
   },
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 25.3,
-   "vs_average": 1.23
+   "per_10k": 25.9,
+   "vs_average": 1.29
+  },
+  {
+   "topic": "Politics and government",
+   "per_10k": 25.4,
+   "vs_average": 1.84
   },
   {
    "topic": "Business and money",
-   "per_10k": 24.8,
-   "vs_average": 0.99
+   "per_10k": 22.9,
+   "vs_average": 0.91
   },
   {
    "topic": "Music",
-   "per_10k": 17.7,
-   "vs_average": 2.45
-  },
-  {
-   "topic": "Crime and justice",
-   "per_10k": 14.7,
-   "vs_average": 1.53
-  },
-  {
-   "topic": "Sports",
-   "per_10k": 13.9,
-   "vs_average": 0.34
+   "per_10k": 16.8,
+   "vs_average": 1.99
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 13.4,
-   "vs_average": 1.34
+   "per_10k": 16.8,
+   "vs_average": 1.31
+  },
+  {
+   "topic": "Crime and justice",
+   "per_10k": 14.9,
+   "vs_average": 1.44
+  },
+  {
+   "topic": "Sports",
+   "per_10k": 12.3,
+   "vs_average": 0.51
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 7.1,
-   "vs_average": 0.46
-  },
-  {
-   "topic": "Health and medicine",
-   "per_10k": 7.0,
-   "vs_average": 0.71
+   "per_10k": 8.3,
+   "vs_average": 0.55
   },
   {
    "topic": "Food and drink",
-   "per_10k": 5.8,
-   "vs_average": 0.61
+   "per_10k": 6.9,
+   "vs_average": 0.68
+  },
+  {
+   "topic": "Health and medicine",
+   "per_10k": 5.9,
+   "vs_average": 0.56
   },
   {
    "topic": "History",
-   "per_10k": 4.1,
-   "vs_average": 0.76
+   "per_10k": 2.9,
+   "vs_average": 0.48
   },
   {
    "topic": "Climate and environment",
-   "per_10k": 2.4,
-   "vs_average": 0.61
+   "per_10k": 1.9,
+   "vs_average": 0.47
   },
   {
    "topic": "Science",
-   "per_10k": 1.6,
-   "vs_average": 0.36
+   "per_10k": 1.4,
+   "vs_average": 0.28
   }
  ],
  "episodes": [
+  {
+   "id": "f0cd30e918c5",
+   "title": "FULL SHOW: Michael Biopic Makes Variety’s Worst Films List; Kendrick Sampson Opens Up + Dwayne Johnson, Jack Black, Kevin Hart & Karen Gillan Interview",
+   "date": "2026-12-15",
+   "link": "https://omny.fm/shows/the-breakfast-club/full-show-michael-biopic-makes-variety-s-worst-films-list-kendrick-sampson-opens-up-dwayne-johnson-jack-black-kevin-hart-karen-gillan-interview",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/0f789577-9c6c-477c-9195-b521011efcec/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/0f789577-9c6c-477c-9195-b521011efcec/transcript?format=WebVTT&t=1797356515",
+   "minutes": 100.5,
+   "words": 20034,
+   "wpm": 199.4,
+   "questions_per_100_sentences": 12.2,
+   "variety": 0.4398
+  },
+  {
+   "id": "97b43687b33e",
+   "title": "FULL SHOW: Usher & Chris Brown Celebrate Each Other on Closing Night of Joint Tour",
+   "date": "2026-12-14",
+   "link": "https://omny.fm/shows/the-breakfast-club/full-show-usher-chris-brown-celebrate-each-other-on-closing-night-of-joint-tour",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/f5ab6e52-8caa-4cea-a3ed-b52001057657/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/f5ab6e52-8caa-4cea-a3ed-b52001057657/transcript?format=WebVTT&t=1797264311",
+   "minutes": 84.2,
+   "words": 17680,
+   "wpm": 209.9,
+   "questions_per_100_sentences": 11.3,
+   "variety": 0.4346
+  },
   {
    "id": "d16e5b7fa60f",
    "title": "FULL SHOW: Billboard Drops 10 Hottest Female Rappers of 2026 List + Laya Interview",
@@ -411,32 +437,6 @@
    "wpm": 202.4,
    "questions_per_100_sentences": 10.1,
    "variety": 0.4309
-  },
-  {
-   "id": "15e9b64a82f4",
-   "title": "FULL SHOW: Rihanna Opens Up About LA Home Robbery & Getting Turned Down By Victoria’s Secret + Erykah Badu Interview",
-   "date": "2026-12-01",
-   "link": "https://omny.fm/shows/the-breakfast-club/full-show-rihanna-opens-up-about-la-home-robbery-getting-turned-down-by-victoria-s-secret-erykah-badu-interview",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/6889c4ed-f11b-4d1e-8496-b51300fd2e84/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/6889c4ed-f11b-4d1e-8496-b51300fd2e84/transcript?format=WebVTT&t=1796140328",
-   "minutes": 106.3,
-   "words": 21534,
-   "wpm": 202.5,
-   "questions_per_100_sentences": 11.1,
-   "variety": 0.4393
-  },
-  {
-   "id": "41b863b2b6e9",
-   "title": "FULL SHOW: Marlon Humphrey Deactivated After ‘Criminals’ Comments About Baltimore City + Karlie Redd, Yandy Smith, Kie Fair & Erika Alexander & Precious Way Interview",
-   "date": "2026-11-20",
-   "link": "https://omny.fm/shows/the-breakfast-club/full-show-marlon-humphrey-deactivated-after-criminals-comments-about-baltimore-city-karlie-redd-yandy-smith-kie-fair-erika-alexander-precious-way-interview",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/9d8c5d9b-000b-43ae-98c0-b508010790da/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/9d8c5d9b-000b-43ae-98c0-b508010790da/transcript?format=WebVTT&t=1795190937",
-   "minutes": 98.3,
-   "words": 20798,
-   "wpm": 211.6,
-   "questions_per_100_sentences": 11.2,
-   "variety": 0.4344
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
  "slug": "heavyweight",
  "name": "Heavyweight",
- "updated": "2026-12-12",
- "built": "2026-12-12",
+ "updated": "2026-12-16",
+ "built": "2026-12-16",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/afbd76b8-eff2-442a-b938-b28e0126edad/d08826cd-f888-4cd3-b700-b28e0126edbb/podcast.rss",
  "website": "https://www.pushkin.fm/podcasts",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/afbd76b8-eff2-442a-b938-b28e0126edad/image.jpg?t=1753291848&size=Large",
@@ -19,7 +19,7 @@
    "phrase": "i remember",
    "count": 56,
    "episodes": 9,
-   "z": 10.66,
+   "z": 10.79,
    "moments": [
     {
      "episode": "0da7a58be6d0",
@@ -37,7 +37,7 @@
    "phrase": "you remember",
    "count": 22,
    "episodes": 6,
-   "z": 7.82,
+   "z": 8.05,
    "moments": [
     {
      "episode": "05656f525473",
@@ -55,7 +55,7 @@
    "phrase": "his mom",
    "count": 13,
    "episodes": 5,
-   "z": 7.56,
+   "z": 7.48,
    "moments": [
     {
      "episode": "05656f525473",
@@ -73,7 +73,7 @@
    "phrase": "tells me",
    "count": 13,
    "episodes": 7,
-   "z": 7.53,
+   "z": 7.43,
    "moments": [
     {
      "episode": "0da7a58be6d0",
@@ -91,7 +91,7 @@
    "phrase": "after the break",
    "count": 18,
    "episodes": 10,
-   "z": 7.01,
+   "z": 6.95,
    "moments": [
     {
      "episode": "23914d387b7c",
@@ -127,7 +127,7 @@
    "phrase": "one day",
    "count": 18,
    "episodes": 8,
-   "z": 6.13,
+   "z": 5.89,
    "moments": [
     {
      "episode": "23914d387b7c",
@@ -145,7 +145,7 @@
    "phrase": "feeling like",
    "count": 8,
    "episodes": 5,
-   "z": 5.93,
+   "z": 5.86,
    "moments": [
     {
      "episode": "05656f525473",
@@ -160,28 +160,10 @@
    ]
   },
   {
-   "phrase": "theme song",
-   "count": 8,
-   "episodes": 8,
-   "z": 5.76,
-   "moments": [
-    {
-     "episode": "23914d387b7c",
-     "at": 1727,
-     "quote": "Hue Time. Our theme song is by The Weaker Thans,"
-    },
-    {
-     "episode": "0da7a58be6d0",
-     "at": 2394,
-     "quote": "Dot Sessions. Our theme song is by The Weaker Thans,"
-    }
-   ]
-  },
-  {
    "phrase": "eight years",
    "count": 9,
    "episodes": 6,
-   "z": 5.56,
+   "z": 5.8,
    "moments": [
     {
      "episode": "05656f525473",
@@ -196,20 +178,38 @@
    ]
   },
   {
-   "phrase": "just remember",
-   "count": 7,
-   "episodes": 4,
+   "phrase": "theme song",
+   "count": 8,
+   "episodes": 8,
+   "z": 5.68,
+   "moments": [
+    {
+     "episode": "23914d387b7c",
+     "at": 1727,
+     "quote": "Hue Time. Our theme song is by The Weaker Thans,"
+    },
+    {
+     "episode": "0da7a58be6d0",
+     "at": 2394,
+     "quote": "Dot Sessions. Our theme song is by The Weaker Thans,"
+    }
+   ]
+  },
+  {
+   "phrase": "tell him",
+   "count": 9,
+   "episodes": 6,
    "z": 5.55,
    "moments": [
     {
-     "episode": "05656f525473",
-     "at": 1982,
-     "quote": "I just remember you going through a really, really hard time."
+     "episode": "23914d387b7c",
+     "at": 1055,
+     "quote": "tell him I'd love to conference in Devin and Susan."
     },
     {
-     "episode": "61cd708fc418",
-     "at": 484,
-     "quote": "I just remember this very distinctly that my foster father"
+     "episode": "0da7a58be6d0",
+     "at": 1199,
+     "quote": "I tell him. I'll have sorted out my whole identity"
     }
    ]
   },
@@ -217,7 +217,7 @@
    "phrase": "email us",
    "count": 7,
    "episodes": 7,
-   "z": 5.55,
+   "z": 5.48,
    "moments": [
     {
      "episode": "23914d387b7c",
@@ -239,52 +239,52 @@
   {
    "topic": "Family and relationships",
    "per_10k": 83.6,
-   "vs_average": 2.86
+   "vs_average": 2.7
   },
   {
    "topic": "Sports",
    "per_10k": 20.3,
-   "vs_average": 0.5
+   "vs_average": 0.84
   },
   {
    "topic": "Music",
    "per_10k": 13.9,
-   "vs_average": 1.92
+   "vs_average": 1.64
   },
   {
    "topic": "Religion and spirituality",
    "per_10k": 13.3,
-   "vs_average": 1.34
+   "vs_average": 1.04
   },
   {
    "topic": "Health and medicine",
    "per_10k": 12.1,
-   "vs_average": 1.22
+   "vs_average": 1.14
   },
   {
    "topic": "Food and drink",
    "per_10k": 8.9,
-   "vs_average": 0.94
+   "vs_average": 0.88
   },
   {
    "topic": "Movies, TV and entertainment",
    "per_10k": 5.3,
-   "vs_average": 0.26
+   "vs_average": 0.27
   },
   {
    "topic": "Business and money",
    "per_10k": 5.2,
-   "vs_average": 0.21
+   "vs_average": 0.2
   },
   {
    "topic": "Crime and justice",
    "per_10k": 5.2,
-   "vs_average": 0.54
+   "vs_average": 0.5
   },
   {
    "topic": "History",
    "per_10k": 2.7,
-   "vs_average": 0.49
+   "vs_average": 0.43
   },
   {
    "topic": "Technology and AI",
@@ -294,12 +294,12 @@
   {
    "topic": "Politics and government",
    "per_10k": 2.5,
-   "vs_average": 0.19
+   "vs_average": 0.18
   },
   {
    "topic": "Science",
    "per_10k": 2.3,
-   "vs_average": 0.53
+   "vs_average": 0.45
   },
   {
    "topic": "Climate and environment",
