@@ -1,233 +1,233 @@
 {
  "slug": "the-breakfast-club",
  "name": "The Breakfast Club",
- "updated": "2026-12-16",
- "built": "2026-12-16",
+ "updated": "2026-12-18",
+ "built": "2026-12-18",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/0660e13d-8aa3-45f5-90ef-ae33005f6621/podcast.rss",
  "website": "https://www.iheart.com/podcast/the-breakfast-club-24992238/",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/image.jpg?t=1749760462&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-12-02",
- "latest_episode": "2026-12-15",
- "words_analyzed": 200045,
- "pace_wpm": 203.8,
- "minutes_median": 98.8,
+ "first_episode": "2026-12-07",
+ "latest_episode": "2026-12-18",
+ "words_analyzed": 204648,
+ "pace_wpm": 209.8,
+ "minutes_median": 99.7,
  "questions_per_100_sentences": 11.1,
- "variety": 0.4327,
+ "variety": 0.4314,
  "signature_phrases": [
   {
    "phrase": "good morning",
-   "count": 285,
+   "count": 306,
    "episodes": 10,
-   "z": 20.87,
+   "z": 22.4,
    "moments": [
     {
-     "episode": "f0cd30e918c5",
-     "at": 211,
-     "quote": "Good morning, Envy."
+     "episode": "95827f43994a",
+     "at": 7,
+     "quote": "Good morning, USA!"
     },
     {
-     "episode": "97b43687b33e",
-     "at": 7,
+     "episode": "fff697df4435",
+     "at": 6,
      "quote": "Good morning, USA!"
     }
    ]
   },
   {
    "phrase": "i'm saying",
-   "count": 120,
+   "count": 150,
    "episodes": 10,
-   "z": 13.63,
+   "z": 15.8,
    "moments": [
     {
-     "episode": "f0cd30e918c5",
-     "at": 146,
-     "quote": "Like, it's Jack Black. You know what I'm saying? It's"
+     "episode": "95827f43994a",
+     "at": 1045,
+     "quote": "I'm like, Nick Cannon ain't got nothing. I'm saying Nick"
     },
     {
-     "episode": "97b43687b33e",
-     "at": 1447,
-     "quote": "I'm saying?"
+     "episode": "fff697df4435",
+     "at": 2232,
+     "quote": "You know what I'm saying? What I got going on."
     }
    ]
   },
   {
    "phrase": "shout out",
-   "count": 77,
+   "count": 89,
    "episodes": 10,
-   "z": 12.22,
+   "z": 13.26,
    "moments": [
     {
-     "episode": "f0cd30e918c5",
-     "at": 647,
-     "quote": "A special shout out."
+     "episode": "95827f43994a",
+     "at": 857,
+     "quote": "shout out Lil Boss, man. That respect video, fire. Fire."
     },
     {
-     "episode": "97b43687b33e",
-     "at": 73,
-     "quote": "Shout out to DJ Self Self."
+     "episode": "fff697df4435",
+     "at": 857,
+     "quote": "love and shout out to y'all, man."
     }
    ]
   },
   {
    "phrase": "year old",
-   "count": 120,
+   "count": 118,
    "episodes": 9,
-   "z": 11.92,
+   "z": 12.15,
    "moments": [
     {
-     "episode": "f0cd30e918c5",
-     "at": 1038,
-     "quote": "was like, 100-year-old seniors?"
+     "episode": "95827f43994a",
+     "at": 1327,
+     "quote": "other story in. So yesterday on The View, 84-year-old Joy"
     },
     {
-     "episode": "97b43687b33e",
-     "at": 554,
-     "quote": "A 21-year-old volunteer security guard is being called a hero"
+     "episode": "fff697df4435",
+     "at": 86,
+     "quote": "you have a five-year-old, I was."
     }
    ]
   },
   {
-   "phrase": "joining us",
-   "count": 58,
-   "episodes": 10,
-   "z": 10.3,
+   "phrase": "santa claus",
+   "count": 65,
+   "episodes": 7,
+   "z": 11.31,
    "moments": [
     {
-     "episode": "f0cd30e918c5",
-     "at": 100,
-     "quote": "Kevin Hart will be joining us this morning. That's our guy."
+     "episode": "95827f43994a",
+     "at": 111,
+     "quote": "And number two, Santa Claus is not real. So what's"
     },
     {
-     "episode": "97b43687b33e",
-     "at": 1928,
-     "quote": "Now, if you're just joining us, we're going to open"
+     "episode": "a75eb427ca35",
+     "at": 259,
+     "quote": "About Jackson 5? Oh, Santa Claus is coming to town."
     }
    ]
   },
   {
    "phrase": "breakfast club",
-   "count": 258,
+   "count": 280,
    "episodes": 10,
-   "z": 10.07,
+   "z": 10.51,
    "moments": [
     {
-     "episode": "f0cd30e918c5",
-     "at": 57,
-     "quote": "Of course, we had our Breakfast Club dinner, but then"
+     "episode": "95827f43994a",
+     "at": 70,
+     "quote": "here in the Breakfast Club Studios, in our."
     },
     {
-     "episode": "97b43687b33e",
-     "at": 244,
+     "episode": "fff697df4435",
+     "at": 206,
      "quote": "It's the Breakfast Club."
     }
    ]
   },
   {
    "phrase": "we come",
-   "count": 48,
+   "count": 49,
    "episodes": 10,
-   "z": 9.54,
+   "z": 9.84,
    "moments": [
     {
-     "episode": "f0cd30e918c5",
-     "at": 1699,
-     "quote": "When we come back, we got front page news. It's"
+     "episode": "95827f43994a",
+     "at": 2085,
+     "quote": "When we come back, Lil Rel will be joining us."
     },
     {
-     "episode": "97b43687b33e",
-     "at": 1102,
-     "quote": "We'll get into all that when we come back. So"
+     "episode": "fff697df4435",
+     "at": 1569,
+     "quote": "All right. When we come back, we got front page news."
     }
    ]
   },
   {
-   "phrase": "let's take",
-   "count": 44,
+   "phrase": "joining us",
+   "count": 52,
    "episodes": 10,
-   "z": 9.29,
+   "z": 9.67,
    "moments": [
     {
-     "episode": "f0cd30e918c5",
-     "at": 1533,
-     "quote": "Let's take a listen."
+     "episode": "95827f43994a",
+     "at": 167,
+     "quote": "the show cracking. Lil Rel will be joining us this morning."
     },
     {
-     "episode": "97b43687b33e",
-     "at": 1250,
-     "quote": "let's take a listen You."
-    }
-   ]
-  },
-  {
-   "phrase": "santa claus",
-   "count": 40,
-   "episodes": 5,
-   "z": 8.83,
-   "moments": [
-    {
-     "episode": "97b43687b33e",
-     "at": 2044,
-     "quote": "into Christmas. It's all about Santa Claus."
-    },
-    {
-     "episode": "d16e5b7fa60f",
-     "at": 650,
-     "quote": "The babies that believe in Santa Claus."
-    }
-   ]
-  },
-  {
-   "phrase": "she gets",
-   "count": 41,
-   "episodes": 10,
-   "z": 8.83,
-   "moments": [
-    {
-     "episode": "f0cd30e918c5",
-     "at": 1253,
-     "quote": "She gets them from somebody that knows somebody. She gets"
-    },
-    {
-     "episode": "97b43687b33e",
-     "at": 4403,
-     "quote": "She gets them from somebody that knows somebody."
+     "episode": "fff697df4435",
+     "at": 192,
+     "quote": "Ali Sadiq will be joining us."
     }
    ]
   },
   {
    "phrase": "want to hear",
-   "count": 43,
+   "count": 45,
    "episodes": 10,
-   "z": 8.82,
+   "z": 9.06,
    "moments": [
     {
-     "episode": "f0cd30e918c5",
-     "at": 591,
-     "quote": "Call up now. 800-585-1051. We want to hear from you"
+     "episode": "95827f43994a",
+     "at": 603,
+     "quote": "Pool we want to hear from you on the breakfast"
     },
     {
-     "episode": "97b43687b33e",
-     "at": 581,
-     "quote": "We want to hear from you on The Breakfast Club."
+     "episode": "fff697df4435",
+     "at": 577,
+     "quote": "We want to hear from you on The Breakfast Club. Hello,"
     }
    ]
   },
   {
-   "phrase": "last night",
-   "count": 60,
-   "episodes": 9,
-   "z": 8.81,
+   "phrase": "hip hop",
+   "count": 44,
+   "episodes": 7,
+   "z": 9.06,
    "moments": [
     {
-     "episode": "f0cd30e918c5",
-     "at": 54,
-     "quote": "I went to a couple of holiday functions last night."
+     "episode": "95827f43994a",
+     "at": 3683,
+     "quote": "just got this information in. They partnered with hip hop group."
     },
     {
-     "episode": "97b43687b33e",
-     "at": 44,
-     "quote": "And I had to bring out A Boogie last night."
+     "episode": "fff697df4435",
+     "at": 4222,
+     "quote": "library of old hip-hop stories. You need to do something"
+    }
+   ]
+  },
+  {
+   "phrase": "let's take",
+   "count": 40,
+   "episodes": 10,
+   "z": 8.83,
+   "moments": [
+    {
+     "episode": "95827f43994a",
+     "at": 1347,
+     "quote": "still be, you know, on the show. Let's take a listen."
+    },
+    {
+     "episode": "fff697df4435",
+     "at": 1201,
+     "quote": "the cover of his Take Care release. Let's take a"
+    }
+   ]
+  },
+  {
+   "phrase": "your chest",
+   "count": 72,
+   "episodes": 10,
+   "z": 8.8,
+   "moments": [
+    {
+     "episode": "95827f43994a",
+     "at": 209,
+     "quote": "News is next. And get it off your chest."
+    },
+    {
+     "episode": "fff697df4435",
+     "at": 565,
+     "quote": "All right. And everybody else, get it off your chest."
     }
    ]
   }
@@ -238,76 +238,115 @@
  "topics": [
   {
    "topic": "Family and relationships",
-   "per_10k": 48.8,
-   "vs_average": 1.57
+   "per_10k": 50.4,
+   "vs_average": 1.58
   },
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 25.9,
-   "vs_average": 1.29
+   "per_10k": 27.7,
+   "vs_average": 1.5
   },
   {
    "topic": "Politics and government",
-   "per_10k": 25.4,
-   "vs_average": 1.84
+   "per_10k": 22.1,
+   "vs_average": 1.72
   },
   {
    "topic": "Business and money",
-   "per_10k": 22.9,
-   "vs_average": 0.91
-  },
-  {
-   "topic": "Music",
-   "per_10k": 16.8,
-   "vs_average": 1.99
+   "per_10k": 21.7,
+   "vs_average": 0.87
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 16.8,
-   "vs_average": 1.31
+   "per_10k": 19.6,
+   "vs_average": 1.55
+  },
+  {
+   "topic": "Music",
+   "per_10k": 15.2,
+   "vs_average": 1.54
   },
   {
    "topic": "Crime and justice",
-   "per_10k": 14.9,
-   "vs_average": 1.44
+   "per_10k": 13.8,
+   "vs_average": 1.4
   },
   {
    "topic": "Sports",
-   "per_10k": 12.3,
-   "vs_average": 0.51
-  },
-  {
-   "topic": "Technology and AI",
-   "per_10k": 8.3,
-   "vs_average": 0.55
+   "per_10k": 12.8,
+   "vs_average": 0.5
   },
   {
    "topic": "Food and drink",
-   "per_10k": 6.9,
-   "vs_average": 0.68
+   "per_10k": 7.8,
+   "vs_average": 0.75
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 5.9,
-   "vs_average": 0.56
+   "per_10k": 7.2,
+   "vs_average": 0.76
+  },
+  {
+   "topic": "Technology and AI",
+   "per_10k": 6.6,
+   "vs_average": 0.41
   },
   {
    "topic": "History",
-   "per_10k": 2.9,
-   "vs_average": 0.48
-  },
-  {
-   "topic": "Climate and environment",
-   "per_10k": 1.9,
-   "vs_average": 0.47
+   "per_10k": 2.8,
+   "vs_average": 0.38
   },
   {
    "topic": "Science",
-   "per_10k": 1.4,
-   "vs_average": 0.28
+   "per_10k": 1.6,
+   "vs_average": 0.32
+  },
+  {
+   "topic": "Climate and environment",
+   "per_10k": 1.5,
+   "vs_average": 0.45
   }
  ],
  "episodes": [
+  {
+   "id": "95827f43994a",
+   "title": "FULL SHOW: Rihanna New Details Emerge Regarding Shooting Suspect Who Consulted ChatGPT + Lil Rel Howery Interview",
+   "date": "2026-12-18",
+   "link": "https://omny.fm/shows/the-breakfast-club/full-show-rihanna-new-details-emerge-regarding-shooting-suspect-who-consulted-chatgpt-lil-rel-howery-interview",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/f8e3cb04-187c-49a6-9b62-b52400f6ca47/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/f8e3cb04-187c-49a6-9b62-b52400f6ca47/transcript?format=WebVTT&t=1797606576",
+   "minutes": 105.3,
+   "words": 22075,
+   "wpm": 209.6,
+   "questions_per_100_sentences": 10.1,
+   "variety": 0.4273
+  },
+  {
+   "id": "fff697df4435",
+   "title": "FULL SHOW: Drake Reveals He Was $7M In Debt During Take Care Era & Reflects On 2026 + Ali Siddiq Interview",
+   "date": "2026-12-17",
+   "link": "https://omny.fm/shows/the-breakfast-club/full-show-drake-reveals-he-was-7m-in-debt-during-take-care-era-reflects-on-2026-ali-siddiq-interview",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/11f24650-b1bc-42e8-b892-b52301146f26/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/11f24650-b1bc-42e8-b892-b52301146f26/transcript?format=WebVTT&t=1797526789",
+   "minutes": 100.5,
+   "words": 21644,
+   "wpm": 215.5,
+   "questions_per_100_sentences": 11.2,
+   "variety": 0.4234
+  },
+  {
+   "id": "a75eb427ca35",
+   "title": "FULL SHOW: Charlamagne Makes Mediaite’s Most Influential In News Media List For 2026 + Victoria Monai Richards, Sherrie Richards, & Nijah Brenea Interview",
+   "date": "2026-12-16",
+   "link": "https://omny.fm/shows/the-breakfast-club/full-show-charlamagne-makes-mediaite-s-most-influential-in-news-media-list-for-2026-victoria-monai-richards-sherrie-richards-nijah-brenea-interview",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/bf9f27f4-f0d1-4da4-857b-b52200fc778f/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/bf9f27f4-f0d1-4da4-857b-b52200fc778f/transcript?format=WebVTT&t=1797435175",
+   "minutes": 106.3,
+   "words": 22338,
+   "wpm": 210.1,
+   "questions_per_100_sentences": 10.6,
+   "variety": 0.4397
+  },
   {
    "id": "f0cd30e918c5",
    "title": "FULL SHOW: Michael Biopic Makes Variety’s Worst Films List; Kendrick Sampson Opens Up + Dwayne Johnson, Jack Black, Kevin Hart & Karen Gillan Interview",
@@ -398,45 +437,6 @@
    "wpm": 203.4,
    "questions_per_100_sentences": 11.4,
    "variety": 0.4435
-  },
-  {
-   "id": "00c7cfb7db99",
-   "title": "FULL SHOW: Drake Heads Back to Court in Appeal Over Kendrick Lamar’s “Not Like Us” + Ava DuVernay & Erica Ford Interview",
-   "date": "2026-12-04",
-   "link": "https://omny.fm/shows/the-breakfast-club/full-show-drake-heads-back-to-court-in-appeal-over-kendrick-lamar-s-not-like-us-ava-duvernay-erica-ford-interview",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/08dff712-d26b-4c91-bfe3-b516010d139d/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/08dff712-d26b-4c91-bfe3-b516010d139d/transcript?format=WebVTT&t=1796401862",
-   "minutes": 100.1,
-   "words": 20027,
-   "wpm": 200.1,
-   "questions_per_100_sentences": 11.1,
-   "variety": 0.4425
-  },
-  {
-   "id": "aba11211c69a",
-   "title": "FULL SHOW: Angie Martinez Releases The Full 2-Hour Interview With 2Pac + Kandi Burruss Interview",
-   "date": "2026-12-03",
-   "link": "https://omny.fm/shows/the-breakfast-club/full-show-angie-martinez-releases-the-full-2-hour-interview-with-2pac-kandi-burruss-interview",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/5f339aee-2f00-4ca0-a535-b515011f58d9/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/5f339aee-2f00-4ca0-a535-b515011f58d9/transcript?format=WebVTT&t=1796319420",
-   "minutes": 105.4,
-   "words": 21529,
-   "wpm": 204.2,
-   "questions_per_100_sentences": 10.1,
-   "variety": 0.4306
-  },
-  {
-   "id": "030012ede54c",
-   "title": "FULL SHOW:  Druski Premieres New Netflix Series ‘Collect & Praise’ In NYC + Carl Thomas & Brad Gerstner Interview",
-   "date": "2026-12-02",
-   "link": "https://omny.fm/shows/the-breakfast-club/full-show-druski-premieres-new-netflix-series-collect-praise-in-nyc-carl-thomas-brad-gerstner-interview",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/cb584fa3-7775-4df8-b2e2-b5140103e90b/audio.mp3?utm_source=Podcast&in_playlist=0660e13d-8aa3-45f5-90ef-ae33005f6621",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/cb584fa3-7775-4df8-b2e2-b5140103e90b/transcript?format=WebVTT&t=1796227342",
-   "minutes": 98.3,
-   "words": 19898,
-   "wpm": 202.4,
-   "questions_per_100_sentences": 10.1,
-   "variety": 0.4309
   }
  ]
 }

@@ -1,233 +1,233 @@
 {
  "slug": "stuff-you-should-know",
  "name": "Stuff You Should Know",
- "updated": "2026-12-16",
- "built": "2026-12-16",
+ "updated": "2026-12-18",
+ "built": "2026-12-18",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/44710ecc-10bb-48d1-93c7-ae270180c33e/podcast.rss",
  "website": "https://www.iheart.com/podcast/105-stuff-you-should-know-26940277/",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/image.jpg?t=1749759419&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-11-24",
- "latest_episode": "2026-12-15",
- "words_analyzed": 64365,
- "pace_wpm": 168.9,
- "minutes_median": 44.6,
- "questions_per_100_sentences": 7.2,
- "variety": 0.4533,
+ "first_episode": "2026-12-18",
+ "latest_episode": "2026-12-18",
+ "words_analyzed": 92831,
+ "pace_wpm": 174.1,
+ "minutes_median": 51.9,
+ "questions_per_100_sentences": 8.4,
+ "variety": 0.4429,
  "signature_phrases": [
   {
-   "phrase": "yeah for sure",
-   "count": 26,
-   "episodes": 8,
-   "z": 10.47,
+   "phrase": "wake up",
+   "count": 28,
+   "episodes": 4,
+   "z": 8.48,
    "moments": [
     {
-     "episode": "b5ec18f69ab8",
-     "at": 106,
-     "quote": "Yeah, for sure."
+     "episode": "f78dc6408f8f",
+     "at": 558,
+     "quote": "you wake up and be like, I think I'm going"
     },
     {
-     "episode": "0e82e44251f4",
-     "at": 302,
-     "quote": "Yeah, for sure. Because the second one is Plato. And"
+     "episode": "258768b1a1ac",
+     "at": 261,
+     "quote": "I don't know. Who knows? I might just wake up"
     }
    ]
   },
   {
-   "phrase": "i guess",
-   "count": 69,
-   "episodes": 10,
-   "z": 8.49,
-   "moments": [
-    {
-     "episode": "b5ec18f69ab8",
-     "at": 590,
-     "quote": "It was a really good idea. And he, I guess,"
-    },
-    {
-     "episode": "0e82e44251f4",
-     "at": 139,
-     "quote": "Because I guess the current understanding, like what Joseph E."
-    }
-   ]
-  },
-  {
-   "phrase": "stuff like",
-   "count": 29,
-   "episodes": 7,
-   "z": 7.58,
-   "moments": [
-    {
-     "episode": "0e82e44251f4",
-     "at": 2430,
-     "quote": "and emotions and desires and stuff like that. Then you've"
-    },
-    {
-     "episode": "9c132bfbc58b",
-     "at": 610,
-     "quote": "hermits like, you know, Thoreau and stuff like that. We'll"
-    }
-   ]
-  },
-  {
-   "phrase": "we're talking about",
-   "count": 20,
-   "episodes": 8,
-   "z": 6.86,
-   "moments": [
-    {
-     "episode": "b5ec18f69ab8",
-     "at": 125,
-     "quote": "So since we're talking about the discovery of insulin, we"
-    },
-    {
-     "episode": "0e82e44251f4",
-     "at": 455,
-     "quote": "ago that we're talking about. We kind of have to"
-    }
-   ]
-  },
-  {
-   "phrase": "pretty good",
+   "phrase": "19th century",
    "count": 21,
-   "episodes": 6,
-   "z": 6.62,
+   "episodes": 7,
+   "z": 7.78,
    "moments": [
     {
-     "episode": "b5ec18f69ab8",
-     "at": 1118,
-     "quote": "An audience member actually had a pretty good suggestion in"
+     "episode": "45a0fbb94728",
+     "at": 822,
+     "quote": "And this, we should say, this was the mid-19th century."
     },
     {
-     "episode": "5756aa70f23f",
-     "at": 457,
-     "quote": "And they have what's called a plant, a pretty good"
+     "episode": "f78dc6408f8f",
+     "at": 657,
+     "quote": "latter half of the 19th century. But this article goes"
     }
    ]
   },
   {
-   "phrase": "favorite shows",
-   "count": 10,
+   "phrase": "you want",
+   "count": 96,
    "episodes": 10,
-   "z": 6.46,
+   "z": 7.18,
    "moments": [
     {
-     "episode": "b5ec18f69ab8",
-     "at": 2623,
-     "quote": "are wherever you listen to your favorite shows."
+     "episode": "45a0fbb94728",
+     "at": 1093,
+     "quote": "Yeah. Depending on the kind of tea you want, you"
     },
     {
-     "episode": "0e82e44251f4",
-     "at": 3070,
-     "quote": "or wherever you listen to your favorite shows."
+     "episode": "b9b3b74f6dab",
+     "at": 926,
+     "quote": "And that when your fire's not burning, you want to"
     }
    ]
   },
   {
    "phrase": "take a break",
+   "count": 16,
+   "episodes": 8,
+   "z": 6.87,
+   "moments": [
+    {
+     "episode": "b9b3b74f6dab",
+     "at": 1035,
+     "quote": "All right, well, let's take a break, and we'll talk"
+    },
+    {
+     "episode": "f78dc6408f8f",
+     "at": 1112,
+     "quote": "we take a break. How about that?"
+    }
+   ]
+  },
+  {
+   "phrase": "little more",
+   "count": 20,
+   "episodes": 8,
+   "z": 6.64,
+   "moments": [
+    {
+     "episode": "b9b3b74f6dab",
+     "at": 393,
+     "quote": "Here's a little more rope."
+    },
+    {
+     "episode": "f78dc6408f8f",
+     "at": 140,
+     "quote": "little more unstable. Yeah. And then the big gust."
+    }
+   ]
+  },
+  {
+   "phrase": "little while",
    "count": 12,
    "episodes": 8,
-   "z": 6.12,
+   "z": 6.49,
    "moments": [
     {
-     "episode": "b5ec18f69ab8",
-     "at": 897,
-     "quote": "Let's take a break and come back and talk about"
+     "episode": "45a0fbb94728",
+     "at": 575,
+     "quote": "Took a little while, though."
     },
     {
-     "episode": "0e82e44251f4",
-     "at": 758,
-     "quote": "I say we take a break because we're at about"
+     "episode": "f78dc6408f8f",
+     "at": 44,
+     "quote": "Pretty good. I mean, power was out for a little while."
     }
    ]
   },
   {
-   "phrase": "kind of stuff",
+   "phrase": "pretty good",
+   "count": 24,
+   "episodes": 9,
+   "z": 6.39,
+   "moments": [
+    {
+     "episode": "45a0fbb94728",
+     "at": 299,
+     "quote": "It's a pretty good story, though."
+    },
+    {
+     "episode": "b9b3b74f6dab",
+     "at": 563,
+     "quote": "we pay, like, some pretty good dough to get it"
+    }
+   ]
+  },
+  {
+   "phrase": "oh interesting",
    "count": 11,
    "episodes": 6,
-   "z": 5.78,
+   "z": 6.05,
    "moments": [
     {
-     "episode": "0e82e44251f4",
-     "at": 2200,
-     "quote": "kind of stuff. And this guy named Mark Snyder came"
+     "episode": "bf74130334f6",
+     "at": 2998,
+     "quote": "Oh, interesting. Yeah. All right. I'll buy that."
     },
     {
-     "episode": "9c132bfbc58b",
-     "at": 70,
-     "quote": "how nice it was to write this kind of stuff again."
+     "episode": "05d6cf5ad729",
+     "at": 1259,
+     "quote": "Oh, interesting. I've never really, I guess it depends on"
     }
    ]
   },
   {
-   "phrase": "almost like",
-   "count": 14,
-   "episodes": 5,
-   "z": 5.46,
-   "moments": [
-    {
-     "episode": "0e82e44251f4",
-     "at": 546,
-     "quote": "it's almost like a transition period that we're talking about"
-    },
-    {
-     "episode": "9c132bfbc58b",
-     "at": 369,
-     "quote": "Yeah, almost like the people that protest the cutting down"
-    }
-   ]
-  },
-  {
-   "phrase": "if you want",
-   "count": 21,
-   "episodes": 8,
-   "z": 5.37,
-   "moments": [
-    {
-     "episode": "b5ec18f69ab8",
-     "at": 2598,
-     "quote": "If you want to get in touch with us like"
-    },
-    {
-     "episode": "0e82e44251f4",
-     "at": 220,
-     "quote": "But she points out, you know, if you want to"
-    }
-   ]
-  },
-  {
-   "phrase": "all that stuff",
-   "count": 11,
-   "episodes": 4,
-   "z": 5.28,
-   "moments": [
-    {
-     "episode": "0e82e44251f4",
-     "at": 2367,
-     "quote": "and your subconscious thoughts and all that stuff. Right. And"
-    },
-    {
-     "episode": "687c99b2947f",
-     "at": 1041,
-     "quote": "like all that stuff costs money. Uh, it seems like"
-    }
-   ]
-  },
-  {
-   "phrase": "other stuff",
-   "count": 10,
+   "phrase": "came up",
+   "count": 18,
    "episodes": 6,
-   "z": 5.28,
+   "z": 5.86,
    "moments": [
     {
-     "episode": "b5ec18f69ab8",
-     "at": 582,
-     "quote": "But the other stuff that, whatever that juice is, that"
+     "episode": "f78dc6408f8f",
+     "at": 1740,
+     "quote": "really started to make their money. They came up with"
     },
     {
-     "episode": "0e82e44251f4",
-     "at": 357,
-     "quote": "about it that still sticks with all the other stuff"
+     "episode": "bf74130334f6",
+     "at": 483,
+     "quote": "to take things that other cultures came up with and"
+    }
+   ]
+  },
+  {
+   "phrase": "that's pretty",
+   "count": 15,
+   "episodes": 9,
+   "z": 5.83,
+   "moments": [
+    {
+     "episode": "45a0fbb94728",
+     "at": 434,
+     "quote": "Yeah, that's pretty funny. Because Tang is the opposite of tea, right?"
+    },
+    {
+     "episode": "b9b3b74f6dab",
+     "at": 1482,
+     "quote": "Yeah, that's pretty efficient."
+    }
+   ]
+  },
+  {
+   "phrase": "pretty much",
+   "count": 18,
+   "episodes": 6,
+   "z": 5.74,
+   "moments": [
+    {
+     "episode": "45a0fbb94728",
+     "at": 619,
+     "quote": "Yeah, they pretty much horned in on their trading routes"
+    },
+    {
+     "episode": "b9b3b74f6dab",
+     "at": 679,
+     "quote": "it was pretty much the firebox and the flue that"
+    }
+   ]
+  },
+  {
+   "phrase": "i guess",
+   "count": 70,
+   "episodes": 10,
+   "z": 5.71,
+   "moments": [
+    {
+     "episode": "45a0fbb94728",
+     "at": 108,
+     "quote": "wu long which until I guess today or yesterday, I"
+    },
+    {
+     "episode": "b9b3b74f6dab",
+     "at": 414,
+     "quote": "of Home Builders did a survey, and I guess this"
     }
    ]
   }
@@ -238,205 +238,205 @@
  "topics": [
   {
    "topic": "Food and drink",
-   "per_10k": 22.7,
-   "vs_average": 2.25
-  },
-  {
-   "topic": "Health and medicine",
-   "per_10k": 19.3,
-   "vs_average": 1.82
-  },
-  {
-   "topic": "Business and money",
-   "per_10k": 18.0,
-   "vs_average": 0.71
-  },
-  {
-   "topic": "Movies, TV and entertainment",
-   "per_10k": 15.5,
-   "vs_average": 0.77
-  },
-  {
-   "topic": "Science",
-   "per_10k": 11.8,
-   "vs_average": 2.28
-  },
-  {
-   "topic": "Family and relationships",
-   "per_10k": 11.3,
-   "vs_average": 0.37
+   "per_10k": 27.5,
+   "vs_average": 2.65
   },
   {
    "topic": "History",
-   "per_10k": 10.1,
-   "vs_average": 1.64
+   "per_10k": 19.6,
+   "vs_average": 2.68
   },
   {
-   "topic": "Religion and spirituality",
-   "per_10k": 8.9,
-   "vs_average": 0.69
+   "topic": "Health and medicine",
+   "per_10k": 17.5,
+   "vs_average": 1.84
   },
   {
-   "topic": "Crime and justice",
-   "per_10k": 5.9,
-   "vs_average": 0.57
+   "topic": "Family and relationships",
+   "per_10k": 14.3,
+   "vs_average": 0.45
+  },
+  {
+   "topic": "Movies, TV and entertainment",
+   "per_10k": 11.2,
+   "vs_average": 0.61
+  },
+  {
+   "topic": "Business and money",
+   "per_10k": 9.8,
+   "vs_average": 0.39
+  },
+  {
+   "topic": "Science",
+   "per_10k": 7.6,
+   "vs_average": 1.59
   },
   {
    "topic": "Sports",
-   "per_10k": 3.9,
-   "vs_average": 0.16
-  },
-  {
-   "topic": "Climate and environment",
-   "per_10k": 3.4,
-   "vs_average": 0.85
-  },
-  {
-   "topic": "Politics and government",
-   "per_10k": 3.1,
-   "vs_average": 0.22
+   "per_10k": 5.9,
+   "vs_average": 0.23
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 3.0,
-   "vs_average": 0.19
+   "per_10k": 3.9,
+   "vs_average": 0.24
+  },
+  {
+   "topic": "Religion and spirituality",
+   "per_10k": 3.8,
+   "vs_average": 0.3
+  },
+  {
+   "topic": "Crime and justice",
+   "per_10k": 3.6,
+   "vs_average": 0.36
   },
   {
    "topic": "Music",
-   "per_10k": 3.0,
-   "vs_average": 0.35
+   "per_10k": 3.6,
+   "vs_average": 0.36
+  },
+  {
+   "topic": "Politics and government",
+   "per_10k": 3.4,
+   "vs_average": 0.27
+  },
+  {
+   "topic": "Climate and environment",
+   "per_10k": 2.9,
+   "vs_average": 0.87
   }
  ],
  "episodes": [
   {
-   "id": "b5ec18f69ab8",
-   "title": "The Story of Insulin: Canada FTW!",
-   "date": "2026-12-15",
-   "link": "https://omny.fm/shows/stuff-you-should-know-1/the-story-of-insulin-canada-ftw",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/3440db75-66c0-4903-88b8-b50401709ff3/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/3440db75-66c0-4903-88b8-b50401709ff3/transcript?format=WebVTT&t=1794868077",
-   "minutes": 43.7,
-   "words": 7248,
-   "wpm": 165.8,
-   "questions_per_100_sentences": 7.0,
-   "variety": 0.4655
+   "id": "45a0fbb94728",
+   "title": "SYSK Warm and Fuzzy Playlist: How Tea Works",
+   "date": "2026-12-18",
+   "link": "https://omny.fm/shows/stuff-you-should-know-1/sysk-warm-and-fuzzy-playlist-how-tea-works",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/8cf11af0-df74-4ebe-8924-b51a010abe6f/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/8cf11af0-df74-4ebe-8924-b51a010abe6f/transcript?format=WebVTT&t=1796747141",
+   "minutes": 51.6,
+   "words": 8983,
+   "wpm": 174.1,
+   "questions_per_100_sentences": 8.2,
+   "variety": 0.4328
   },
   {
-   "id": "0e82e44251f4",
-   "title": "What Does It Mean To Be An Authentic Person?",
-   "date": "2026-12-10",
-   "link": "https://omny.fm/shows/stuff-you-should-know-1/what-does-it-mean-to-be-an-authentic-person",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/ccff4431-6a83-46cf-88fd-b504016eb6a3/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/ccff4431-6a83-46cf-88fd-b504016eb6a3/transcript?format=WebVTT&t=1794867561",
-   "minutes": 51.2,
-   "words": 8625,
-   "wpm": 168.5,
-   "questions_per_100_sentences": 6.4,
-   "variety": 0.4376
+   "id": "b9b3b74f6dab",
+   "title": "SYSK Warm and Fuzzy Playlist: How Fireplaces Work",
+   "date": "2026-12-18",
+   "link": "https://omny.fm/shows/stuff-you-should-know-1/sysk-warm-and-fuzzy-playlist-how-fireplaces-work",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/972b782c-77a8-49c7-b802-b51a010abe64/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/972b782c-77a8-49c7-b802-b51a010abe64/transcript?format=WebVTT&t=1796747209",
+   "minutes": 56.7,
+   "words": 9859,
+   "wpm": 174.0,
+   "questions_per_100_sentences": 8.3,
+   "variety": 0.4411
   },
   {
-   "id": "5756aa70f23f",
-   "title": "Short Stuff: Blue-Ringed Octopus",
-   "date": "2026-12-09",
-   "link": "https://omny.fm/shows/stuff-you-should-know-1/short-stuff-blue-ringed-octopus",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/df4c0fb3-ae88-4f4b-a41a-b51300eef61f/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/df4c0fb3-ae88-4f4b-a41a-b51300eef61f/transcript?format=WebVTT&t=1796136343",
-   "minutes": 12.2,
-   "words": 1927,
-   "wpm": 158.2,
-   "questions_per_100_sentences": 3.7,
-   "variety": 0.4571
+   "id": "f78dc6408f8f",
+   "title": "SYSK Warm and Fuzzy Playlist: A Nostalgic Look at Crayons",
+   "date": "2026-12-18",
+   "link": "https://omny.fm/shows/stuff-you-should-know-1/sysk-warm-and-fuzzy-playlist-a-nostalgic-look-at-crayons",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/a4dce25a-3afb-41ab-a52d-b51a010abe62/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a4dce25a-3afb-41ab-a52d-b51a010abe62/transcript?format=WebVTT&t=1796747161",
+   "minutes": 52.1,
+   "words": 8979,
+   "wpm": 172.3,
+   "questions_per_100_sentences": 9.3,
+   "variety": 0.4492
   },
   {
-   "id": "9c132bfbc58b",
-   "title": "Hermits: Quiet, Solitary Living",
-   "date": "2026-12-08",
-   "link": "https://omny.fm/shows/stuff-you-should-know-1/hermits-quiet-solitary-living",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/5d44ce29-f1d4-48a3-a971-b504016a5acc/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/5d44ce29-f1d4-48a3-a971-b504016a5acc/transcript?format=WebVTT&t=1794866564",
-   "minutes": 43.8,
-   "words": 7510,
-   "wpm": 171.6,
-   "questions_per_100_sentences": 7.9,
-   "variety": 0.4519
+   "id": "bf74130334f6",
+   "title": "SYSK Warm and Fuzzy Playlist: Cake: So Great. So, So Great",
+   "date": "2026-12-18",
+   "link": "https://omny.fm/shows/stuff-you-should-know-1/sysk-warm-and-fuzzy-playlist-cake-so-great-so-so-great",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/b48dbb76-5058-4e4f-bec8-b51a010abe66/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/b48dbb76-5058-4e4f-bec8-b51a010abe66/transcript?format=WebVTT&t=1796747370",
+   "minutes": 70.8,
+   "words": 12651,
+   "wpm": 178.7,
+   "questions_per_100_sentences": 9.9,
+   "variety": 0.4379
   },
   {
-   "id": "687c99b2947f",
-   "title": "The Galapagos Affair",
-   "date": "2026-12-03",
-   "link": "https://omny.fm/shows/stuff-you-should-know-1/the-galapagos-affair",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/ff365423-c3f2-41cb-b81e-b501015b8afd/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/ff365423-c3f2-41cb-b81e-b501015b8afd/transcript?format=WebVTT&t=1794604268",
-   "minutes": 47.4,
-   "words": 7986,
-   "wpm": 168.5,
-   "questions_per_100_sentences": 4.9,
-   "variety": 0.4623
+   "id": "05d6cf5ad729",
+   "title": "SYSK Warm and Fuzzy Playlist: How Stamp Collecting Works",
+   "date": "2026-12-18",
+   "link": "https://omny.fm/shows/stuff-you-should-know-1/sysk-warm-and-fuzzy-playlist-how-stamp-collecting-works",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/7bb812a3-fc7a-40b3-b3ae-b51a010abe66/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/7bb812a3-fc7a-40b3-b3ae-b51a010abe66/transcript?format=WebVTT&t=1796747184",
+   "minutes": 54.9,
+   "words": 9528,
+   "wpm": 173.5,
+   "questions_per_100_sentences": 7.1,
+   "variety": 0.4461
   },
   {
-   "id": "6158cfbfd987",
-   "title": "Short Stuff: Fear of Needles",
-   "date": "2026-12-02",
-   "link": "https://omny.fm/shows/stuff-you-should-know-1/short-stuff-fear-of-needles",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/a9c76a96-e84d-4d57-b0ad-b4fd013097d6/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a9c76a96-e84d-4d57-b0ad-b4fd013097d6/transcript?format=WebVTT&t=1794249612",
-   "minutes": 12.0,
-   "words": 2161,
-   "wpm": 179.6,
-   "questions_per_100_sentences": 8.1,
-   "variety": 0.4307
+   "id": "85aaa9d7c1b8",
+   "title": "SYSK Warm and Fuzzy Playlist: The Origins of Breakfast Foods",
+   "date": "2026-12-18",
+   "link": "https://omny.fm/shows/stuff-you-should-know-1/sysk-warm-and-fuzzy-playlist-the-origins-of-breakfast-foods",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/0a25e145-1103-4633-8c6c-b51a010abe71/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/0a25e145-1103-4633-8c6c-b51a010abe71/transcript?format=WebVTT&t=1796747141",
+   "minutes": 51.7,
+   "words": 9421,
+   "wpm": 182.2,
+   "questions_per_100_sentences": 8.4,
+   "variety": 0.4568
   },
   {
-   "id": "2923b7fcc2f2",
-   "title": "Can Regenerative Farming Save The Planet?",
-   "date": "2026-12-01",
-   "link": "https://omny.fm/shows/stuff-you-should-know-1/can-regenerative-farming-save-the-planet",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/db5c4ec1-415c-45c4-a8fb-b5010145a3a8/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/db5c4ec1-415c-45c4-a8fb-b5010145a3a8/transcript?format=WebVTT&t=1794599515",
-   "minutes": 48.1,
-   "words": 8145,
-   "wpm": 169.3,
-   "questions_per_100_sentences": 5.0,
-   "variety": 0.4433
+   "id": "258768b1a1ac",
+   "title": "SYSK Warm and Fuzzy Playlist: Naps: Chuck’s Secret Talent",
+   "date": "2026-12-18",
+   "link": "https://omny.fm/shows/stuff-you-should-know-1/sysk-warm-and-fuzzy-playlist-naps-chuck-s-secret-talent",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/594bed02-2343-450e-9b76-b51a010abe65/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/594bed02-2343-450e-9b76-b51a010abe65/transcript?format=WebVTT&t=1796747020",
+   "minutes": 44.5,
+   "words": 7756,
+   "wpm": 174.1,
+   "questions_per_100_sentences": 7.3,
+   "variety": 0.441
   },
   {
-   "id": "66c9a5a2e634",
-   "title": "SYSK Live in Akron, Ohio",
-   "date": "2026-11-26",
-   "link": "https://omny.fm/shows/stuff-you-should-know-1/sysk-live-in-akron-ohio",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/dcefe2c3-8806-40a1-a029-b50401665ac2/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/dcefe2c3-8806-40a1-a029-b50401665ac2/transcript?format=WebVTT&t=1794865784",
-   "minutes": 64.1,
-   "words": 11029,
-   "wpm": 172.1,
-   "questions_per_100_sentences": 7.8,
-   "variety": 0.4547
+   "id": "5edcc0f96528",
+   "title": "SYSK Warm and Fuzzy Playlist: That’s Amaro!",
+   "date": "2026-12-18",
+   "link": "https://omny.fm/shows/stuff-you-should-know-1/sysk-warm-and-fuzzy-playlist-that-s-amaro",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/2ce02fe1-deb2-4b80-870c-b51a010abe67/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/2ce02fe1-deb2-4b80-870c-b51a010abe67/transcript?format=WebVTT&t=1796747116",
+   "minutes": 53.4,
+   "words": 9440,
+   "wpm": 176.7,
+   "questions_per_100_sentences": 7.2,
+   "variety": 0.4448
   },
   {
-   "id": "1094f72614d7",
-   "title": "Short Stuff: Great Lego Spill of '97",
-   "date": "2026-11-25",
-   "link": "https://omny.fm/shows/stuff-you-should-know-1/short-stuff-great-lego-spill-of-97",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/13a0057e-0d8c-4b6a-af0e-b4fd012ffa22/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/13a0057e-0d8c-4b6a-af0e-b4fd012ffa22/transcript?format=WebVTT&t=1794249274",
-   "minutes": 11.9,
-   "words": 1944,
-   "wpm": 163.4,
-   "questions_per_100_sentences": 7.9,
-   "variety": 0.4683
+   "id": "621199292ccd",
+   "title": "SYSK Warm and Fuzzy Playlist: Playing Cards? You Got That Right!",
+   "date": "2026-12-18",
+   "link": "https://omny.fm/shows/stuff-you-should-know-1/sysk-warm-and-fuzzy-playlist-playing-cards-you-got-that-right",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/57ea5b1d-d741-4505-951f-b51a010abe68/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/57ea5b1d-d741-4505-951f-b51a010abe68/transcript?format=WebVTT&t=1796747057",
+   "minutes": 47.1,
+   "words": 8093,
+   "wpm": 171.8,
+   "questions_per_100_sentences": 9.8,
+   "variety": 0.4383
   },
   {
-   "id": "6ed3e6be28c3",
-   "title": "Protein: Yes, But How Much?",
-   "date": "2026-11-24",
-   "link": "https://omny.fm/shows/stuff-you-should-know-1/protein-yes-but-how-much",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/a007c4ee-5dbf-419c-b37e-b500010db27d/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a007c4ee-5dbf-419c-b37e-b500010db27d/transcript?format=WebVTT&t=1794500971",
-   "minutes": 45.5,
-   "words": 7790,
-   "wpm": 171.3,
-   "questions_per_100_sentences": 7.4,
-   "variety": 0.4387
+   "id": "3a6009b5c081",
+   "title": "SYSK Warm and Fuzzy Playlist: Dear Diary…",
+   "date": "2026-12-18",
+   "link": "https://omny.fm/shows/stuff-you-should-know-1/sysk-warm-and-fuzzy-playlist-dear-diary",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/58bb2e87-aa4e-4426-a421-b51a010abe7b/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/58bb2e87-aa4e-4426-a421-b51a010abe7b/transcript?format=WebVTT&t=1796747071",
+   "minutes": 47.9,
+   "words": 8121,
+   "wpm": 169.4,
+   "questions_per_100_sentences": 9.1,
+   "variety": 0.4619
   }
  ]
 }

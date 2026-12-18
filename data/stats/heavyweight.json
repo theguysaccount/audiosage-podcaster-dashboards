@@ -1,79 +1,79 @@
 {
  "slug": "heavyweight",
  "name": "Heavyweight",
- "updated": "2026-12-16",
- "built": "2026-12-16",
+ "updated": "2026-12-18",
+ "built": "2026-12-18",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/afbd76b8-eff2-442a-b938-b28e0126edad/d08826cd-f888-4cd3-b700-b28e0126edbb/podcast.rss",
  "website": "https://www.pushkin.fm/podcasts",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/afbd76b8-eff2-442a-b938-b28e0126edad/image.jpg?t=1753291848&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2025-11-20",
- "latest_episode": "2026-12-10",
- "words_analyzed": 56187,
- "pace_wpm": 142.3,
+ "first_episode": "2025-12-11",
+ "latest_episode": "2026-12-17",
+ "words_analyzed": 54464,
+ "pace_wpm": 143.6,
  "minutes_median": 39.5,
- "questions_per_100_sentences": 10.4,
- "variety": 0.4684,
+ "questions_per_100_sentences": 10.6,
+ "variety": 0.4717,
  "signature_phrases": [
   {
    "phrase": "i remember",
-   "count": 56,
+   "count": 42,
    "episodes": 9,
-   "z": 10.79,
+   "z": 8.05,
    "moments": [
+    {
+     "episode": "029b15af8534",
+     "at": 1619,
+     "quote": "And I remember when the women would be disrespectful, I"
+    },
     {
      "episode": "0da7a58be6d0",
      "at": 408,
      "quote": "like I was committing racial stolen valor. I remember once"
+    }
+   ]
+  },
+  {
+   "phrase": "after the break",
+   "count": 19,
+   "episodes": 10,
+   "z": 7.15,
+   "moments": [
+    {
+     "episode": "029b15af8534",
+     "at": 54,
+     "quote": "Today's episode, Mrs. Jones. Right after the break. Sometimes, it's"
     },
     {
-     "episode": "05656f525473",
-     "at": 129,
-     "quote": "I remember it perfectly. I'm 13 years old. It's towards"
+     "episode": "23914d387b7c",
+     "at": 91,
+     "quote": "Today's episode, The Fishman. Right after the break. In July,"
     }
    ]
   },
   {
    "phrase": "you remember",
-   "count": 22,
+   "count": 20,
    "episodes": 6,
-   "z": 8.05,
+   "z": 7.07,
    "moments": [
+    {
+     "episode": "029b15af8534",
+     "at": 162,
+     "quote": "Do you remember, like, a specific turning point where you"
+    },
     {
      "episode": "05656f525473",
      "at": 15,
      "quote": "Pushkin. Yeah. Hey, do you remember that commercial about how"
-    },
-    {
-     "episode": "61d2def36c18",
-     "at": 1260,
-     "quote": "What do you remember from that trip?"
-    }
-   ]
-  },
-  {
-   "phrase": "his mom",
-   "count": 13,
-   "episodes": 5,
-   "z": 7.48,
-   "moments": [
-    {
-     "episode": "05656f525473",
-     "at": 1976,
-     "quote": "his dad being at work all the time, his mom"
-    },
-    {
-     "episode": "27f3b50f668f",
-     "at": 2227,
-     "quote": "at home after graduation when the phone rang. His mom answered."
     }
    ]
   },
   {
    "phrase": "tells me",
-   "count": 13,
-   "episodes": 7,
-   "z": 7.43,
+   "count": 11,
+   "episodes": 6,
+   "z": 6.91,
    "moments": [
     {
      "episode": "0da7a58be6d0",
@@ -88,82 +88,136 @@
    ]
   },
   {
-   "phrase": "after the break",
-   "count": 18,
-   "episodes": 10,
-   "z": 6.95,
+   "phrase": "his parents",
+   "count": 9,
+   "episodes": 4,
+   "z": 6.25,
    "moments": [
     {
-     "episode": "23914d387b7c",
-     "at": 91,
-     "quote": "Today's episode, The Fishman. Right after the break. In July,"
+     "episode": "029b15af8534",
+     "at": 571,
+     "quote": "was violent, and sometimes his parents' fights would get really bad."
     },
     {
-     "episode": "0da7a58be6d0",
-     "at": 80,
-     "quote": "Today's episode, Sea-Doo. Right after the break. Some journeys are"
+     "episode": "05656f525473",
+     "at": 1753,
+     "quote": "his parents."
     }
    ]
   },
   {
-   "phrase": "living room",
+   "phrase": "theme song",
    "count": 9,
-   "episodes": 4,
-   "z": 6.21,
+   "episodes": 9,
+   "z": 6.18,
    "moments": [
     {
-     "episode": "05656f525473",
-     "at": 647,
-     "quote": "I have my jersey framed in my living room. I"
+     "episode": "029b15af8534",
+     "at": 2725,
+     "quote": "and Hue Time. Our theme song is by The Weaker Thans,"
     },
     {
-     "episode": "7aa6655d0e80",
-     "at": 543,
-     "quote": "For proof, you need look no further than Deborah's living room."
+     "episode": "23914d387b7c",
+     "at": 1727,
+     "quote": "Hue Time. Our theme song is by The Weaker Thans,"
+    }
+   ]
+  },
+  {
+   "phrase": "years since",
+   "count": 8,
+   "episodes": 4,
+   "z": 5.95,
+   "moments": [
+    {
+     "episode": "029b15af8534",
+     "at": 2025,
+     "quote": "In the years since Maude's death, Jade and her parents"
+    },
+    {
+     "episode": "27f3b50f668f",
+     "at": 1342,
+     "quote": "year is 2020, two years since Tamara and I first spoke."
+    }
+   ]
+  },
+  {
+   "phrase": "his mom",
+   "count": 8,
+   "episodes": 5,
+   "z": 5.89,
+   "moments": [
+    {
+     "episode": "029b15af8534",
+     "at": 331,
+     "quote": "Maude's son. He says his mom met Billy Paul's wife, Blanche,"
+    },
+    {
+     "episode": "05656f525473",
+     "at": 1976,
+     "quote": "his dad being at work all the time, his mom"
     }
    ]
   },
   {
    "phrase": "one day",
-   "count": 18,
+   "count": 17,
    "episodes": 8,
-   "z": 5.89,
+   "z": 5.81,
    "moments": [
+    {
+     "episode": "029b15af8534",
+     "at": 185,
+     "quote": "And then one day she asked, like, you know what,"
+    },
     {
      "episode": "23914d387b7c",
      "at": 480,
      "quote": "and he was still leaving me messages. And then one day,"
-    },
-    {
-     "episode": "0da7a58be6d0",
-     "at": 1027,
-     "quote": "one day... I'm doing dishes and listening to a podcast."
     }
    ]
   },
   {
-   "phrase": "feeling like",
-   "count": 8,
-   "episodes": 5,
-   "z": 5.86,
+   "phrase": "we tried",
+   "count": 9,
+   "episodes": 8,
+   "z": 5.71,
    "moments": [
     {
-     "episode": "05656f525473",
-     "at": 139,
-     "quote": "on second base feeling like I belonged."
+     "episode": "029b15af8534",
+     "at": 2342,
+     "quote": "can tell Jade is disappointed. As hard as we tried"
+    },
+    {
+     "episode": "23914d387b7c",
+     "at": 1686,
+     "quote": "It if we tried This episode of Heavyweight was produced"
+    }
+   ]
+  },
+  {
+   "phrase": "told her",
+   "count": 8,
+   "episodes": 4,
+   "z": 5.49,
+   "moments": [
+    {
+     "episode": "0da7a58be6d0",
+     "at": 1512,
+     "quote": "And then he told her, like, it's okay, we're just"
     },
     {
      "episode": "27f3b50f668f",
-     "at": 862,
-     "quote": "I can't help feeling like Tamara is being hard on herself."
+     "at": 840,
+     "quote": "Satan is after you. Like, someone told her she was possessed. Like,"
     }
    ]
   },
   {
    "phrase": "eight years",
-   "count": 9,
-   "episodes": 6,
-   "z": 5.8,
+   "count": 8,
+   "episodes": 5,
+   "z": 5.32,
    "moments": [
     {
      "episode": "05656f525473",
@@ -176,60 +230,6 @@
      "quote": "around eight years ago, the summer and fall he was 19."
     }
    ]
-  },
-  {
-   "phrase": "theme song",
-   "count": 8,
-   "episodes": 8,
-   "z": 5.68,
-   "moments": [
-    {
-     "episode": "23914d387b7c",
-     "at": 1727,
-     "quote": "Hue Time. Our theme song is by The Weaker Thans,"
-    },
-    {
-     "episode": "0da7a58be6d0",
-     "at": 2394,
-     "quote": "Dot Sessions. Our theme song is by The Weaker Thans,"
-    }
-   ]
-  },
-  {
-   "phrase": "tell him",
-   "count": 9,
-   "episodes": 6,
-   "z": 5.55,
-   "moments": [
-    {
-     "episode": "23914d387b7c",
-     "at": 1055,
-     "quote": "tell him I'd love to conference in Devin and Susan."
-    },
-    {
-     "episode": "0da7a58be6d0",
-     "at": 1199,
-     "quote": "I tell him. I'll have sorted out my whole identity"
-    }
-   ]
-  },
-  {
-   "phrase": "email us",
-   "count": 7,
-   "episodes": 7,
-   "z": 5.48,
-   "moments": [
-    {
-     "episode": "23914d387b7c",
-     "at": 1734,
-     "quote": "or email us at heavyweight at pushkin.fm. You can also"
-    },
-    {
-     "episode": "0da7a58be6d0",
-     "at": 2402,
-     "quote": "or email us at heavyweight at pushkin.fm. We also have"
-    }
-   ]
   }
  ],
  "speakers": [],
@@ -238,76 +238,89 @@
  "topics": [
   {
    "topic": "Family and relationships",
-   "per_10k": 83.6,
-   "vs_average": 2.7
+   "per_10k": 76.6,
+   "vs_average": 2.4
   },
   {
    "topic": "Sports",
-   "per_10k": 20.3,
-   "vs_average": 0.84
+   "per_10k": 20.0,
+   "vs_average": 0.79
   },
   {
    "topic": "Music",
-   "per_10k": 13.9,
-   "vs_average": 1.64
+   "per_10k": 18.5,
+   "vs_average": 1.88
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 13.3,
-   "vs_average": 1.04
+   "per_10k": 14.7,
+   "vs_average": 1.16
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 12.1,
-   "vs_average": 1.14
+   "per_10k": 11.6,
+   "vs_average": 1.22
   },
   {
    "topic": "Food and drink",
-   "per_10k": 8.9,
-   "vs_average": 0.88
-  },
-  {
-   "topic": "Movies, TV and entertainment",
-   "per_10k": 5.3,
-   "vs_average": 0.27
+   "per_10k": 8.3,
+   "vs_average": 0.8
   },
   {
    "topic": "Business and money",
-   "per_10k": 5.2,
-   "vs_average": 0.2
+   "per_10k": 5.1,
+   "vs_average": 0.21
+  },
+  {
+   "topic": "Movies, TV and entertainment",
+   "per_10k": 5.0,
+   "vs_average": 0.27
   },
   {
    "topic": "Crime and justice",
-   "per_10k": 5.2,
-   "vs_average": 0.5
-  },
-  {
-   "topic": "History",
-   "per_10k": 2.7,
-   "vs_average": 0.43
-  },
-  {
-   "topic": "Technology and AI",
-   "per_10k": 2.5,
-   "vs_average": 0.16
-  },
-  {
-   "topic": "Politics and government",
-   "per_10k": 2.5,
-   "vs_average": 0.18
-  },
-  {
-   "topic": "Science",
-   "per_10k": 2.3,
+   "per_10k": 4.4,
    "vs_average": 0.45
   },
   {
+   "topic": "Politics and government",
+   "per_10k": 2.9,
+   "vs_average": 0.23
+  },
+  {
+   "topic": "Technology and AI",
+   "per_10k": 2.8,
+   "vs_average": 0.17
+  },
+  {
+   "topic": "Science",
+   "per_10k": 2.6,
+   "vs_average": 0.53
+  },
+  {
+   "topic": "History",
+   "per_10k": 2.6,
+   "vs_average": 0.35
+  },
+  {
    "topic": "Climate and environment",
-   "per_10k": 0.5,
-   "vs_average": 0.13
+   "per_10k": 0.6,
+   "vs_average": 0.16
   }
  ],
  "episodes": [
+  {
+   "id": "029b15af8534",
+   "title": "#74 Mrs. Jones",
+   "date": "2026-12-17",
+   "link": "https://omny.fm/shows/heavyweight/74-mrs-jones",
+   "audio": "https://prefix.up.audio/s/pdrl.fm/a95070/podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/afbd76b8-eff2-442a-b938-b28e0126edad/b38f436d-61cf-4630-bd61-b522015908b4/audio.mp3?utm_source=Podcast&in_playlist=d08826cd-f888-4cd3-b700-b28e0126edbb",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/b38f436d-61cf-4630-bd61-b522015908b4/transcript?format=WebVTT&t=1797456433",
+   "minutes": 46.0,
+   "words": 6868,
+   "wpm": 149.3,
+   "questions_per_100_sentences": 12.0,
+   "variety": 0.4754
+  },
   {
    "id": "23914d387b7c",
    "title": "#73 The Fish Man",
@@ -424,19 +437,6 @@
    "wpm": 144.3,
    "questions_per_100_sentences": 17.8,
    "variety": 0.4791
-  },
-  {
-   "id": "9988a421910b",
-   "title": "#64 Kevin",
-   "date": "2025-11-20",
-   "link": "https://omny.fm/shows/heavyweight/64-kevin",
-   "audio": "https://prefix.up.audio/s/pdrl.fm/a95070/podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/afbd76b8-eff2-442a-b938-b28e0126edad/a847ce6e-135d-4cb8-ba1e-b39a00f2b287/audio.mp3?utm_source=Podcast&in_playlist=d08826cd-f888-4cd3-b700-b28e0126edbb",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a847ce6e-135d-4cb8-ba1e-b39a00f2b287/transcript?format=WebVTT&t=1763564662",
-   "minutes": 60.6,
-   "words": 8591,
-   "wpm": 141.7,
-   "questions_per_100_sentences": 8.3,
-   "variety": 0.4688
   }
  ]
 }

@@ -1,89 +1,71 @@
 {
  "slug": "my-favorite-murder",
  "name": "My Favorite Murder",
- "updated": "2026-12-16",
- "built": "2026-12-16",
+ "updated": "2026-12-18",
+ "built": "2026-12-18",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/f450d41f-16bc-4ecd-8f6c-b24c004796e2/podcast.rss",
  "website": "https://www.myfavoritemurder.com/",
  "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/f450d41f-16bc-4ecd-8f6c-b24c004796e2/image.jpg?t=1738339997&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-11-12",
- "latest_episode": "2026-12-14",
- "words_analyzed": 79164,
- "pace_wpm": 180.0,
- "minutes_median": 34.6,
+ "first_episode": "2026-11-16",
+ "latest_episode": "2026-12-17",
+ "words_analyzed": 74787,
+ "pace_wpm": 182.1,
+ "minutes_median": 33.0,
  "questions_per_100_sentences": 7.3,
- "variety": 0.5016,
+ "variety": 0.4961,
  "signature_phrases": [
   {
    "phrase": "my favorite",
    "count": 57,
    "episodes": 10,
-   "z": 12.55,
+   "z": 12.74,
    "moments": [
+    {
+     "episode": "6854f0449914",
+     "at": 18,
+     "quote": "To My Favorite Murder."
+    },
     {
      "episode": "fd57cfadfbea",
      "at": 18,
      "quote": "To my favorite murder."
-    },
-    {
-     "episode": "a98eb4198508",
-     "at": 19,
-     "quote": "To My Favorite Murder."
-    }
-   ]
-  },
-  {
-   "phrase": "san francisco",
-   "count": 38,
-   "episodes": 4,
-   "z": 11.64,
-   "moments": [
-    {
-     "episode": "a98eb4198508",
-     "at": 1770,
-     "quote": "just north of Union Square in San Francisco, California. This"
-    },
-    {
-     "episode": "521fbe5eed6b",
-     "at": 353,
-     "quote": "bars in San Francisco, and that they had a great new, like,"
     }
    ]
   },
   {
    "phrase": "end quote",
-   "count": 21,
+   "count": 19,
    "episodes": 5,
-   "z": 8.67,
+   "z": 8.47,
    "moments": [
+    {
+     "episode": "6854f0449914",
+     "at": 499,
+     "quote": "I was seized with shaking excitement. End quote. This is"
+    },
     {
      "episode": "a98eb4198508",
      "at": 1102,
      "quote": "is a holdup, end quote, and orders everyone to lie"
-    },
-    {
-     "episode": "798333378640",
-     "at": 995,
-     "quote": "I always thought he looked like Tom Jones. End quote."
     }
    ]
   },
   {
    "phrase": "exactly right",
-   "count": 20,
+   "count": 19,
    "episodes": 10,
-   "z": 8.39,
+   "z": 8.42,
    "moments": [
+    {
+     "episode": "6854f0449914",
+     "at": 198,
+     "quote": "That's right, because we have one. It's called Exactly Right Media."
+    },
     {
      "episode": "fd57cfadfbea",
      "at": 1231,
      "quote": "This has been an Exactly Right production."
-    },
-    {
-     "episode": "a98eb4198508",
-     "at": 431,
-     "quote": "Exactly right."
     }
    ]
   },
@@ -91,25 +73,25 @@
    "phrase": "holy shit",
    "count": 18,
    "episodes": 9,
-   "z": 8.02,
+   "z": 8.26,
    "moments": [
+    {
+     "episode": "6854f0449914",
+     "at": 1537,
+     "quote": "Holy shit."
+    },
     {
      "episode": "a98eb4198508",
      "at": 240,
      "quote": "like a moment of Fear and excitement and holy shit."
-    },
-    {
-     "episode": "dc67b7f38a52",
-     "at": 1290,
-     "quote": "Holy shit."
     }
    ]
   },
   {
    "phrase": "my sister",
-   "count": 17,
-   "episodes": 7,
-   "z": 7.27,
+   "count": 16,
+   "episodes": 6,
+   "z": 6.84,
    "moments": [
     {
      "episode": "fd57cfadfbea",
@@ -124,28 +106,10 @@
    ]
   },
   {
-   "phrase": "oh my god",
-   "count": 55,
-   "episodes": 10,
-   "z": 7.08,
-   "moments": [
-    {
-     "episode": "fd57cfadfbea",
-     "at": 109,
-     "quote": "Oh, my God. That's cute."
-    },
-    {
-     "episode": "a98eb4198508",
-     "at": 358,
-     "quote": "I'm so excited. Oh, my God. That's so nice of"
-    }
-   ]
-  },
-  {
    "phrase": "my grandma",
    "count": 12,
    "episodes": 5,
-   "z": 6.56,
+   "z": 6.66,
    "moments": [
     {
      "episode": "a98eb4198508",
@@ -163,7 +127,7 @@
    "phrase": "subject line",
    "count": 15,
    "episodes": 5,
-   "z": 6.2,
+   "z": 6.32,
    "moments": [
     {
      "episode": "fd57cfadfbea",
@@ -178,38 +142,74 @@
    ]
   },
   {
-   "phrase": "do you want",
-   "count": 23,
+   "phrase": "oh my god",
+   "count": 49,
    "episodes": 10,
-   "z": 6.03,
+   "z": 6.31,
    "moments": [
     {
-     "episode": "fd57cfadfbea",
-     "at": 1222,
-     "quote": "Elvis, do you want a cookie?"
+     "episode": "6854f0449914",
+     "at": 1612,
+     "quote": "Oh, my God."
     },
     {
-     "episode": "a98eb4198508",
-     "at": 120,
-     "quote": "Thank you. What do you got? What do you want"
+     "episode": "fd57cfadfbea",
+     "at": 109,
+     "quote": "Oh, my God. That's cute."
     }
    ]
   },
   {
-   "phrase": "man named",
-   "count": 10,
-   "episodes": 5,
-   "z": 5.98,
+   "phrase": "do you want",
+   "count": 23,
+   "episodes": 10,
+   "z": 6.28,
    "moments": [
     {
-     "episode": "a98eb4198508",
-     "at": 1107,
-     "quote": "manager to come forward. And it's a man named Robert Holmes,"
+     "episode": "6854f0449914",
+     "at": 2098,
+     "quote": "Elvis, do you want a cookie?"
     },
     {
-     "episode": "dc67b7f38a52",
-     "at": 332,
-     "quote": "the body of a young man named Joe Davidoff at"
+     "episode": "fd57cfadfbea",
+     "at": 1222,
+     "quote": "Elvis, do you want a cookie?"
+    }
+   ]
+  },
+  {
+   "phrase": "your list",
+   "count": 11,
+   "episodes": 10,
+   "z": 6.12,
+   "moments": [
+    {
+     "episode": "6854f0449914",
+     "at": 348,
+     "quote": "to shop for those last few names on your list."
+    },
+    {
+     "episode": "fd57cfadfbea",
+     "at": 1260,
+     "quote": "My Favorite Murder, Add us to your list and hit"
+    }
+   ]
+  },
+  {
+   "phrase": "says quote",
+   "count": 12,
+   "episodes": 6,
+   "z": 5.91,
+   "moments": [
+    {
+     "episode": "6854f0449914",
+     "at": 1775,
+     "quote": "though there's still a lot of public clamor, Ian says, quote,"
+    },
+    {
+     "episode": "a98eb4198508",
+     "at": 1099,
+     "quote": "wearing stockings over their faces. The Santa says, quote, this"
     }
    ]
   },
@@ -217,16 +217,16 @@
    "phrase": "thumbs up",
    "count": 10,
    "episodes": 10,
-   "z": 5.98,
+   "z": 5.91,
    "moments": [
+    {
+     "episode": "6854f0449914",
+     "at": 2141,
+     "quote": "the double thumbs up button."
+    },
     {
      "episode": "fd57cfadfbea",
      "at": 1263,
-     "quote": "the double thumbs up button. Goodbye."
-    },
-    {
-     "episode": "a98eb4198508",
-     "at": 2350,
      "quote": "the double thumbs up button. Goodbye."
     }
    ]
@@ -238,76 +238,89 @@
  "topics": [
   {
    "topic": "Family and relationships",
-   "per_10k": 49.6,
-   "vs_average": 1.6
+   "per_10k": 51.5,
+   "vs_average": 1.62
   },
   {
    "topic": "Crime and justice",
-   "per_10k": 37.3,
-   "vs_average": 3.61
-  },
-  {
-   "topic": "Business and money",
-   "per_10k": 24.9,
-   "vs_average": 0.98
+   "per_10k": 34.5,
+   "vs_average": 3.5
   },
   {
    "topic": "Food and drink",
-   "per_10k": 24.9,
-   "vs_average": 2.47
+   "per_10k": 25.1,
+   "vs_average": 2.43
   },
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 22.7,
-   "vs_average": 1.13
+   "per_10k": 22.6,
+   "vs_average": 1.22
+  },
+  {
+   "topic": "Business and money",
+   "per_10k": 21.5,
+   "vs_average": 0.87
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 15.0,
-   "vs_average": 1.17
+   "per_10k": 14.3,
+   "vs_average": 1.13
   },
   {
    "topic": "Health and medicine",
    "per_10k": 12.6,
-   "vs_average": 1.19
+   "vs_average": 1.33
   },
   {
    "topic": "History",
-   "per_10k": 6.7,
-   "vs_average": 1.09
+   "per_10k": 9.0,
+   "vs_average": 1.22
   },
   {
    "topic": "Politics and government",
-   "per_10k": 6.6,
-   "vs_average": 0.47
+   "per_10k": 6.7,
+   "vs_average": 0.52
   },
   {
    "topic": "Sports",
-   "per_10k": 6.1,
-   "vs_average": 0.25
+   "per_10k": 5.9,
+   "vs_average": 0.23
   },
   {
    "topic": "Science",
-   "per_10k": 5.3,
-   "vs_average": 1.02
+   "per_10k": 5.7,
+   "vs_average": 1.19
   },
   {
    "topic": "Music",
-   "per_10k": 5.2,
-   "vs_average": 0.61
+   "per_10k": 4.4,
+   "vs_average": 0.45
   },
   {
    "topic": "Technology and AI",
    "per_10k": 3.3,
-   "vs_average": 0.22
+   "vs_average": 0.21
   },
   {
    "topic": "Climate and environment",
-   "per_10k": 0.8,
-   "vs_average": 0.19
+   "per_10k": 0.4,
+   "vs_average": 0.12
   }
  ],
  "episodes": [
+  {
+   "id": "6854f0449914",
+   "title": "563 - Get Coronated",
+   "date": "2026-12-17",
+   "link": "https://omny.fm/shows/my-favorite-murder-with-karen-kilgariff-and-georgi/563-get-coronated",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/50c31c7c-6722-4409-80a9-b5120142f6e4/audio.mp3?utm_source=Podcast&in_playlist=f450d41f-16bc-4ecd-8f6c-b24c004796e2",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/50c31c7c-6722-4409-80a9-b5120142f6e4/transcript?format=WebVTT&t=1797458642",
+   "minutes": 35.5,
+   "words": 6514,
+   "wpm": 183.7,
+   "questions_per_100_sentences": 5.3,
+   "variety": 0.4923
+  },
   {
    "id": "fd57cfadfbea",
    "title": "MFM Minisode 518 - The Holiday Minisode",
@@ -424,19 +437,6 @@
    "wpm": 182.2,
    "questions_per_100_sentences": 6.2,
    "variety": 0.5038
-  },
-  {
-   "id": "e83e7fe8ab3c",
-   "title": "558 - Eat the Wrapper",
-   "date": "2026-11-12",
-   "link": "https://omny.fm/shows/my-favorite-murder-with-karen-kilgariff-and-georgi/558-eat-the-wrapper",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/ed749ed9-cff1-463d-abaa-b4ef010f4d4f/audio.mp3?utm_source=Podcast&in_playlist=f450d41f-16bc-4ecd-8f6c-b24c004796e2",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/ed749ed9-cff1-463d-abaa-b4ef010f4d4f/transcript?format=WebVTT&t=1794353058",
-   "minutes": 62.2,
-   "words": 10891,
-   "wpm": 175.2,
-   "questions_per_100_sentences": 5.0,
-   "variety": 0.5148
   }
  ]
 }
