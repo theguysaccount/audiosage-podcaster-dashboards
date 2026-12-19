@@ -70,16 +70,20 @@ def moment_link(ep, at):
     return ep.get("link") if ep else None
 
 
-NAV = [("", "Leaderboard"), ("compare/", "Compare"), ("method/", "Method"), ("about/", "About")]
+NAV = [("", "Leaderboard"), ("compare/", "Compare"), ("method/", "Method"), ("about/", "About"), ("lead/", "Lead")]
 LOGO = ('<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2d1b69"/>'
         '<path d="M8 20v-8M12 23V9M16 26V6M20 22v-12M24 18v-4" stroke="#ffb347" stroke-width="2.6" stroke-linecap="round"/></svg>')
 
 
 def shell(*, path, title, description, body, og="assets/og/home.png", head="", scripts="", index=True):
     canonical = absolute(path)
-    robots = "" if index else '<meta name="robots" content="noindex,follow">\n'
+    robots = '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">\n' if index else '<meta name="robots" content="noindex,follow">\n'
     verification = f'<meta name="google-site-verification" content="{e(GOOGLE_SITE_VERIFICATION)}">\n' if GOOGLE_SITE_VERIFICATION and path == "" else ""
     analytics = f'<script data-goatcounter="{e(GOATCOUNTER_URL)}" async src="https://gc.zgo.at/count.js"></script>\n' if GOATCOUNTER_URL else ""
+    telemetry = (
+        '<script defer src="https://rsio.org/vital.js" data-site="dashboards.audiosage.org"></script>\n'
+        '<script defer src="https://rsio-capi.cuelayer.workers.dev/p.js?site=dashboards.audiosage.org"></script>\n'
+    )
     current = ' aria-current="page"'
     links = "".join(f'<a href="{url(p)}"{current if p == path else ""}>{e(label)}</a>' for p, label in NAV)
     return f"""<!doctype html>
@@ -90,6 +94,7 @@ def shell(*, path, title, description, body, og="assets/og/home.png", head="", s
 <title>{e(title)}</title>
 <meta name="description" content="{e(description)}">
 {robots}{verification}<link rel="canonical" href="{e(canonical)}">
+<link rel="alternate" type="text/plain" title="LLMs Context" href="{e(absolute('llms.txt'))}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{NAME}">
 <meta property="og:title" content="{e(title)}">
@@ -102,15 +107,15 @@ def shell(*, path, title, description, body, og="assets/og/home.png", head="", s
 <meta name="theme-color" content="#2d1b69">
 <link rel="icon" href="{url('favicon.svg')}" type="image/svg+xml">
 <link rel="stylesheet" href="{asset('site.css')}">
-{head}{analytics}</head>
+{head}{analytics}{telemetry}</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap"><a class="brand" href="{url()}">{LOGO}{NAME}</a><nav class="top" aria-label="Site">{links}</nav></div></header>
 <main id="main"><div class="wrap">
 {body}
 </div></main>
-<footer class="site"><div class="wrap"><nav aria-label="Footer"><a href="{url('method/')}">How the numbers are made</a><a href="{REPO_URL}/issues/new?template=correction.yml">Report a mistake</a>
-<a href="{url('about/')}#shows">For shows: corrections and opting out</a><a href="{url('data/stats.json')}">Data (JSON)</a><a href="{REPO_URL}">Source on GitHub</a></nav>
+<footer class="site"><div class="wrap"><nav aria-label="Footer"><a href="{url('method/')}">How the numbers are made</a><a href="{url('lead/')}">Lead &amp; Steward AudioSage</a><a href="{REPO_URL}/issues/new?template=correction.yml">Report a mistake</a>
+<a href="{url('about/')}#shows">For shows: corrections and opting out</a><a href="{url('data/stats.json')}">Data (JSON)</a><a href="{url('llms.txt')}">llms.txt</a><a href="{REPO_URL}">Source on GitHub</a></nav>
 <p>Counts from the transcripts each show publishes in its own podcast feed. Short quotes only, each linked to its moment. No ratings of people's views. Not affiliated with any show.</p></div></footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 {scripts}
@@ -343,12 +348,35 @@ def page_home(shows):
 <ul><li><strong>Talk pace</strong>: words per minute across each episode, from the timestamps in the show's transcript.</li>
 <li><strong>Vocabulary variety</strong>: how many different words appear in a typical 100, averaged over 500-word stretches so long and short episodes compare fairly.</li>
 <li><strong>Signature phrases</strong>: two- and three-word phrases a show says far more often than the others here. Ads and sponsor reads are filtered out as far as possible.</li>
-<li>No scores for opinions, bias or beliefs: AudioSage counts words, it doesn't rate people. <a href="{url('method/')}">More on the method</a>.</li></ul>
+<li>No scores for opinions or character: AudioSage counts words, it doesn't rate people. <a href="{url('method/')}">More on the method</a>.</li></ul>
+<aside class="box"><h2>Help expand the podcast transcript index</h2>
+<p>AudioSage tracks {len(shows)} shows ({eps} episodes, {words:,} words) under a public CC BY 4.0 license. If you study media discourse, open audio feeds, or transcript pipelines, step in to help steward new show additions and empirical analyses.</p>
+<p class="cta"><a class="button" href="{url('lead/')}" data-vital-event="lead_intent">Lead AudioSage</a> <a href="{url('method/')}">Read the counting methodology</a></p></aside>
+<section class="faq" aria-labelledby="home-faq">
+<h2 id="home-faq">Frequently asked questions</h2>
+<details><summary>How does AudioSage calculate signature podcast phrases?</summary><p>Every two- and three-word phrase in a show's published podcast:transcript files is counted across its recent analyzed episodes and ranked via log-odds ratio with an informative Dirichlet prior against the rest of the tracked shows, excluding common stop-words and sponsor-read phrases.</p></details>
+<details><summary>Where do the podcast transcripts and talk pace numbers come from?</summary><p>AudioSage reads only official timed transcripts linked through the RSS podcast:transcript tag and measures words per minute between the first and last transcript timestamps across {eps} episodes ({words:,} words indexed).</p></details>
+<details><summary>Can I download the dataset or add another podcast show?</summary><p>Yes. Aggregate statistics are published openly at data/stats.json under CC BY 4.0, and anyone can propose new transcript-enabled shows or steward index expansions on the Lead AudioSage page.</p></details>
+</section>
 {sponsor_box()}"""
-    data = {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": absolute(),
-            "description": "Podcast stats from shows' own transcripts: signature phrases, talk pace, topics and guests."}
-    write("index.html", shell(path="", title="AudioSage: podcast stats from real transcripts (signature phrases, talk pace)",
-                              description=f"What top podcasters actually say: signature phrases, talk pace, topics and guests for {len(shows)} popular shows, counted from their own transcripts, each linked to the moment.",
+    faqs = [
+        ("How does AudioSage calculate signature podcast phrases?", "Every two- and three-word phrase in a show's published podcast:transcript files is counted across its recent analyzed episodes and ranked via log-odds ratio with an informative Dirichlet prior against the rest of the tracked shows, excluding common stop-words and sponsor-read phrases."),
+        ("Where do the podcast transcripts and talk pace numbers come from?", f"AudioSage reads only official timed transcripts linked through the RSS podcast:transcript tag and measures words per minute between the first and last transcript timestamps across {eps} episodes ({words:,} words indexed)."),
+        ("Can I download the dataset or add another podcast show?", "Yes. Aggregate statistics are published openly at data/stats.json under CC BY 4.0, and anyone can propose new transcript-enabled shows or steward index expansions on the Lead AudioSage page."),
+    ]
+    data = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {"@type": "Organization", "name": NAME, "url": absolute(), "sameAs": [REPO_URL]},
+            {"@type": "WebSite", "name": NAME, "url": absolute(),
+             "description": f"Podcast transcript intelligence across {len(shows)} shows ({eps} episodes, {words:,} words): signature phrases, talk pace, topics and guests."},
+            {"@type": "FAQPage", "mainEntity": [
+                {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs
+            ]},
+        ],
+    }
+    write("index.html", shell(path="", title=f"AudioSage: What {len(shows)} Top Podcasts Actually Say (Transcript Stats & Signature Phrases)",
+                              description=f"Compare talk pace, vocabulary variety, topics, guests, and moment-linked signature phrases across {len(shows)} podcasts ({eps} episodes, {words:,} transcript words).",
                               body=body, head=jsonld(data) + "\n"))
 
 
@@ -393,6 +421,60 @@ def page_about(shows):
                                     description="What AudioSage is, which podcasts it covers and why, and how shows can correct a number or opt out.", body=body))
 
 
+def page_lead(shows):
+    words = sum(s["words_analyzed"] for s in shows)
+    eps = sum(s["episodes_analyzed"] for s in shows)
+    body = f"""<p class="crumbs"><a href="{url()}">Leaderboard</a> › Lead AudioSage</p>
+<h1>Lead &amp; Steward AudioSage</h1>
+<p class="lead">Help expand open, verifiable podcast transcript intelligence across public audio feeds—currently indexing {len(shows)} shows, {eps} episodes, and {words:,} words with direct links back to each episode moment.</p>
+<div class="two">
+<section class="box">
+<h2>Steward Track · Open Mission Application</h2>
+<p>Join RSIO and Persist Ventures to lead AudioSage's growth across transcript-enabled podcasts, automated feed quality checks, and open-data research partnerships.</p>
+<p class="cta"><a class="button" href="https://rsio.org/vision#join" rel="noopener" target="_blank" data-vital-event="operator_applied">Apply to Lead via RSIO Vision</a></p>
+</section>
+<section class="box">
+<h2>Builder &amp; Co-Foundathon Track</h2>
+<p>Collaborate directly with Persist operators on shipping open transcript tooling, RSS <code>podcast:transcript</code> ingestion pipelines, and public media benchmarks.</p>
+<p class="cta"><a class="button" href="https://persist.org/apply-to-cofoundathon" rel="noopener" target="_blank" data-vital-event="operator_applied">Apply via Persist Co-Foundathon</a></p>
+</section>
+</div>
+<h2>What AudioSage Stewards Own</h2>
+<ul>
+<li><strong>Index expansion:</strong> Identify and verify podcasts publishing timed <code>podcast:transcript</code> feeds under reproducible checks.</li>
+<li><strong>Methodology rigor:</strong> Refine ad-read filtering, speaker attribution, and log-odds phrase scoring in open source (<a href="{REPO_URL}">GitHub repository</a>).</li>
+<li><strong>Open ecosystem adoption:</strong> Share the public <a href="{url('data/stats.json')}">CC BY 4.0 statistics dataset</a> with journalists, podcast creators, and researchers.</li>
+</ul>
+<section class="faq" aria-labelledby="lead-faq">
+<h2 id="lead-faq">Stewardship Questions</h2>
+<details><summary>Who is the AudioSage stewardship track designed for?</summary><p>Researchers, podcast data engineers, civic-media builders, and technical operators who care about transparent, primary-source speech counts without editorializing.</p></details>
+<details><summary>How is AudioSage data licensed and maintained?</summary><p>All aggregate counts in data/stats.json are published under CC BY 4.0, generated from feeds' own published transcripts, and updated weekly from the open-source pipeline.</p></details>
+<details><summary>How do I apply or contribute a show correction right away?</summary><p>Apply through either the RSIO Vision mission track or the Persist Co-Foundathon link above, or open a correction issue on GitHub to flag a transcript or suggest a feed.</p></details>
+</section>"""
+    faqs = [
+        ("Who is the AudioSage stewardship track designed for?", "Researchers, podcast data engineers, civic-media builders, and technical operators who care about transparent, primary-source speech counts without editorializing."),
+        ("How is AudioSage data licensed and maintained?", "All aggregate counts in data/stats.json are published under CC BY 4.0, generated from feeds' own published transcripts, and updated weekly from the open-source pipeline."),
+        ("How do I apply or contribute a show correction right away?", "Apply through either the RSIO Vision mission track or the Persist Co-Foundathon link above, or open a correction issue on GitHub to flag a transcript or suggest a feed."),
+    ]
+    data = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {"@type": "WebPage", "name": "Lead & Steward AudioSage", "url": absolute("lead/"),
+             "description": f"Step up to steward open podcast transcript intelligence across {len(shows)} shows ({eps} episodes, {words:,} words) on AudioSage."},
+            {"@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Leaderboard", "item": absolute()},
+                {"@type": "ListItem", "position": 2, "name": "Lead", "item": absolute("lead/")},
+            ]},
+            {"@type": "FAQPage", "mainEntity": [
+                {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs
+            ]},
+        ],
+    }
+    write("lead/index.html", shell(path="lead/", title="Lead & Steward AudioSage — Open Podcast Transcript Intelligence",
+                                    description=f"Apply to steward open podcast transcript intelligence on AudioSage ({len(shows)} shows, {eps} episodes indexed).",
+                                    body=body, head=jsonld(data) + "\n"))
+
+
 def page_404():
     write("404.html", shell(path="404.html", title="Page not found", description="Page not found.", index=False,
                             body=f'<h1>That page isn\'t here</h1><p><a href="{url()}">See the leaderboard</a>.</p>'))
@@ -407,12 +489,39 @@ def write_static(shows):
     key = (SITE / "indexnow-key.txt").read_text().strip()
     write(f"{key}.txt", key)
     pages = ["", "compare/"] + [f"show/{s['slug']}/" for s in shows] + \
-            [f"compare/{pair_slug(a, b)}/" for a, b in itertools.combinations(shows, 2)] + ["method/", "about/"]
+            [f"compare/{pair_slug(a, b)}/" for a, b in itertools.combinations(shows, 2)] + ["method/", "about/", "lead/"]
     lastmod = {f"show/{s['slug']}/": s["updated"] for s in shows}
     newest = max(s["updated"] for s in shows)
+    words = sum(s["words_analyzed"] for s in shows)
+    eps = sum(s["episodes_analyzed"] for s in shows)
     items = "".join(f"<url><loc>{e(absolute(p))}</loc><lastmod>{lastmod.get(p, newest)}</lastmod></url>\n" for p in pages)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{items}</urlset>\n')
-    write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {absolute('sitemap.xml')}\n")
+    robots_txt = "\n".join([
+        "User-agent: GPTBot", "Allow: /", "",
+        "User-agent: ChatGPT-User", "Allow: /", "",
+        "User-agent: OAI-SearchBot", "Allow: /", "",
+        "User-agent: ClaudeBot", "Allow: /", "",
+        "User-agent: Claude-Web", "Allow: /", "",
+        "User-agent: anthropic-ai", "Allow: /", "",
+        "User-agent: PerplexityBot", "Allow: /", "",
+        "User-agent: Google-Extended", "Allow: /", "",
+        "User-agent: *", "Allow: /", "",
+        f"Sitemap: {absolute('sitemap.xml')}", "",
+    ])
+    write("robots.txt", robots_txt)
+    show_lines = "\n".join(f"- [{s['name']}]({absolute('show/' + s['slug'] + '/')}) — {s['pace_wpm']:.0f} wpm, {s['episodes_analyzed']} episodes" for s in shows)
+    write("llms.txt", (
+        f"# AudioSage Podcast Transcript Dashboards\n\n"
+        f"> Open, source-linked transcript intelligence across {len(shows)} podcasts ({eps} episodes, {words:,} words).\n\n"
+        f"## Core Pages\n"
+        f"- [Leaderboard]({absolute()})\n"
+        f"- [Compare Podcasts]({absolute('compare/')})\n"
+        f"- [Methodology]({absolute('method/')})\n"
+        f"- [About & Show Opt-Out]({absolute('about/')})\n"
+        f"- [Lead & Steward AudioSage]({absolute('lead/')})\n"
+        f"- [Open Statistics JSON (CC BY 4.0)]({absolute('data/stats.json')})\n\n"
+        f"## Tracked Shows\n{show_lines}\n"
+    ))
     write("urls.txt", "\n".join(absolute(p) for p in pages) + "\n")
     public = [{k: v for k, v in s.items() if k != "eps"} for s in shows]
     write("data/stats.json", json.dumps({"built": TODAY.isoformat(), "license": "CC BY 4.0", "shows": public}, ensure_ascii=False))
@@ -447,6 +556,7 @@ def build():
         page_compare(a, b, shows)
     page_method(shows)
     page_about(shows)
+    page_lead(shows)
     page_404()
     print(f"built {sum(1 for _ in DIST.rglob('*.html'))} pages for {len(shows)} shows; site {SITE_URL}")
 
