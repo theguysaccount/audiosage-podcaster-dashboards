@@ -1,25 +1,25 @@
 {
  "slug": "the-meateater-podcast",
  "name": "The MeatEater Podcast",
- "updated": "2026-12-18",
- "built": "2026-12-18",
+ "updated": "2026-12-22",
+ "built": "2026-12-22",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/63aba8bc-2dc8-4f89-807a-ae280065a7cd/3892b9a1-a960-4f9e-bee7-ae280065a7db/podcast.rss",
  "website": "https://themeateater.com/listen/meateater",
  "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/63aba8bc-2dc8-4f89-807a-ae280065a7cd/3892b9a1-a960-4f9e-bee7-ae280065a7db/image.jpg?t=1788302418&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-11-30",
- "latest_episode": "2026-12-18",
- "words_analyzed": 128564,
- "pace_wpm": 170.1,
+ "first_episode": "2026-12-02",
+ "latest_episode": "2026-12-21",
+ "words_analyzed": 128874,
+ "pace_wpm": 164.1,
  "minutes_median": 84.6,
- "questions_per_100_sentences": 8.2,
- "variety": 0.444,
+ "questions_per_100_sentences": 8.6,
+ "variety": 0.4496,
  "signature_phrases": [
   {
    "phrase": "we're looking",
    "count": 23,
    "episodes": 6,
-   "z": 7.97,
+   "z": 7.98,
    "moments": [
     {
      "episode": "7895ce011c37",
@@ -34,20 +34,20 @@
    ]
   },
   {
-   "phrase": "go ahead",
-   "count": 31,
+   "phrase": "that's a good",
+   "count": 25,
    "episodes": 7,
-   "z": 5.43,
+   "z": 5.62,
    "moments": [
     {
-     "episode": "fd21e0fca1f7",
-     "at": 2458,
-     "quote": "No, no, go ahead."
+     "episode": "bd0b239bbb7c",
+     "at": 192,
+     "quote": "Could be. Well, that's a good point, right? Because caribou"
     },
     {
-     "episode": "7895ce011c37",
-     "at": 1480,
-     "quote": "Yeah, you can discuss it. Go ahead. But Laura gets"
+     "episode": "fd21e0fca1f7",
+     "at": 68,
+     "quote": "Maybe that's a good way. If there was a better one,"
     }
    ]
   },
@@ -58,32 +58,14 @@
    "z": 5.15,
    "moments": [
     {
+     "episode": "bd0b239bbb7c",
+     "at": 4731,
+     "quote": "Oh, so big old chunks of ground."
+    },
+    {
      "episode": "23cfbf76f455",
      "at": 2257,
      "quote": "And meanwhile, some big old dude might get like 12 cracks."
-    },
-    {
-     "episode": "f5ab11286961",
-     "at": 1256,
-     "quote": "So if that song, if that big old jet airliner"
-    }
-   ]
-  },
-  {
-   "phrase": "my kids",
-   "count": 19,
-   "episodes": 5,
-   "z": 5.02,
-   "moments": [
-    {
-     "episode": "fd21e0fca1f7",
-     "at": 1337,
-     "quote": "Phil, my kids have that skill set too. I feel"
-    },
-    {
-     "episode": "23cfbf76f455",
-     "at": 2501,
-     "quote": "My kids use the word literally a lot and it's"
     }
    ]
   },
@@ -91,7 +73,7 @@
    "phrase": "great question",
    "count": 13,
    "episodes": 4,
-   "z": 4.95,
+   "z": 4.87,
    "moments": [
     {
      "episode": "23cfbf76f455",
@@ -106,74 +88,56 @@
    ]
   },
   {
-   "phrase": "like dude",
-   "count": 9,
+   "phrase": "endangered species",
+   "count": 13,
+   "episodes": 4,
+   "z": 4.76,
+   "moments": [
+    {
+     "episode": "bd0b239bbb7c",
+     "at": 3696,
+     "quote": "But we have the endangered species law in Canada and"
+    },
+    {
+     "episode": "c17c294b4256",
+     "at": 1187,
+     "quote": "the Convention on International Trade in Endangered Species. I got"
+    }
+   ]
+  },
+  {
+   "phrase": "number one",
+   "count": 32,
    "episodes": 5,
    "z": 4.71,
    "moments": [
     {
-     "episode": "fd21e0fca1f7",
-     "at": 223,
-     "quote": "but anyhow, let's say you're sitting there and you're like, dude,"
-    },
-    {
-     "episode": "23cfbf76f455",
-     "at": 1471,
-     "quote": "gets where he's like, dude, I bed in places where"
-    }
-   ]
-  },
-  {
-   "phrase": "like man",
-   "count": 18,
-   "episodes": 5,
-   "z": 4.68,
-   "moments": [
-    {
-     "episode": "eb8ec3a6f125",
-     "at": 3560,
-     "quote": "it's like, man, nothing's moving in this stuff. So why"
-    },
-    {
-     "episode": "fd21e0fca1f7",
-     "at": 5351,
-     "quote": "be like, man, what's he talking about? Tell me the thing."
-    }
-   ]
-  },
-  {
-   "phrase": "that's a good",
-   "count": 21,
-   "episodes": 6,
-   "z": 4.54,
-   "moments": [
-    {
-     "episode": "fd21e0fca1f7",
-     "at": 68,
-     "quote": "Maybe that's a good way. If there was a better one,"
+     "episode": "bd0b239bbb7c",
+     "at": 249,
+     "quote": "is a total BS-er here. This will be test number one."
     },
     {
      "episode": "7895ce011c37",
-     "at": 588,
-     "quote": "Buffalo. That's a good one."
+     "at": 182,
+     "quote": "Number one answer."
     }
    ]
   },
   {
-   "phrase": "one year",
-   "count": 18,
+   "phrase": "go ahead",
+   "count": 28,
    "episodes": 6,
-   "z": 4.49,
+   "z": 4.69,
    "moments": [
     {
      "episode": "fd21e0fca1f7",
-     "at": 5088,
-     "quote": "going to get the prize? Yeah, he'll get the one-year subscription, Moultrie,"
+     "at": 2458,
+     "quote": "No, no, go ahead."
     },
     {
-     "episode": "23cfbf76f455",
-     "at": 301,
-     "quote": "like one-year-old bucks. And so that kind of assumes that"
+     "episode": "7895ce011c37",
+     "at": 1480,
+     "quote": "Yeah, you can discuss it. Go ahead. But Laura gets"
     }
    ]
   },
@@ -181,7 +145,7 @@
    "phrase": "big game",
    "count": 7,
    "episodes": 4,
-   "z": 4.43,
+   "z": 4.45,
    "moments": [
     {
      "episode": "eb8ec3a6f125",
@@ -196,38 +160,74 @@
    ]
   },
   {
-   "phrase": "public lands",
-   "count": 7,
-   "episodes": 5,
-   "z": 4.36,
+   "phrase": "national park",
+   "count": 10,
+   "episodes": 4,
+   "z": 4.41,
    "moments": [
     {
-     "episode": "fd21e0fca1f7",
-     "at": 2988,
-     "quote": "claim to control access to public lands or come, or"
+     "episode": "bd0b239bbb7c",
+     "at": 3245,
+     "quote": "Oh yeah. They've just been reintroduced to Banff national park."
     },
     {
-     "episode": "f5ab11286961",
-     "at": 130,
-     "quote": "public lands coverage, and I have a few big takeaways"
+     "episode": "eb8ec3a6f125",
+     "at": 2239,
+     "quote": "visiting Yellowstone National Park and watching them from afar and thinking, oh,"
     }
    ]
   },
   {
-   "phrase": "can shoot",
-   "count": 7,
+   "phrase": "we might",
+   "count": 13,
    "episodes": 4,
-   "z": 4.35,
+   "z": 4.37,
    "moments": [
     {
-     "episode": "eb8ec3a6f125",
-     "at": 4378,
-     "quote": "You can shoot a limit of wolves and get reimbursed"
+     "episode": "bd0b239bbb7c",
+     "at": 1162,
+     "quote": "Let's do that for a minute. And then we might"
     },
     {
-     "episode": "f5ab11286961",
-     "at": 5049,
-     "quote": "and it's deer season, you can shoot it. It's on"
+     "episode": "eb8ec3a6f125",
+     "at": 1132,
+     "quote": "We might see wolves here, but they could move 10"
+    }
+   ]
+  },
+  {
+   "phrase": "about two",
+   "count": 8,
+   "episodes": 5,
+   "z": 4.33,
+   "moments": [
+    {
+     "episode": "bd0b239bbb7c",
+     "at": 6121,
+     "quote": "which blew me away. And I read that about two"
+    },
+    {
+     "episode": "eb8ec3a6f125",
+     "at": 3432,
+     "quote": "got to go right now, about two in the morning,"
+    }
+   ]
+  },
+  {
+   "phrase": "like dude",
+   "count": 8,
+   "episodes": 5,
+   "z": 4.33,
+   "moments": [
+    {
+     "episode": "bd0b239bbb7c",
+     "at": 1101,
+     "quote": "They got to. He's like, dude, I'm dropping off with"
+    },
+    {
+     "episode": "fd21e0fca1f7",
+     "at": 223,
+     "quote": "but anyhow, let's say you're sitting there and you're like, dude,"
     }
    ]
   }
@@ -237,59 +237,59 @@
  "guests": [],
  "topics": [
   {
-   "topic": "Family and relationships",
-   "per_10k": 19.2,
-   "vs_average": 0.6
+   "topic": "Sports",
+   "per_10k": 17.2,
+   "vs_average": 0.69
   },
   {
-   "topic": "Sports",
-   "per_10k": 17.8,
-   "vs_average": 0.7
+   "topic": "Family and relationships",
+   "per_10k": 16.6,
+   "vs_average": 0.53
   },
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 15.7,
-   "vs_average": 0.85
-  },
-  {
-   "topic": "Crime and justice",
-   "per_10k": 10.1,
-   "vs_average": 1.03
-  },
-  {
-   "topic": "Food and drink",
-   "per_10k": 9.6,
-   "vs_average": 0.92
+   "per_10k": 15.1,
+   "vs_average": 0.82
   },
   {
    "topic": "Science",
-   "per_10k": 8.2,
-   "vs_average": 1.71
+   "per_10k": 10.7,
+   "vs_average": 2.11
+  },
+  {
+   "topic": "Crime and justice",
+   "per_10k": 10.5,
+   "vs_average": 1.12
+  },
+  {
+   "topic": "Food and drink",
+   "per_10k": 10.2,
+   "vs_average": 1.02
   },
   {
    "topic": "Business and money",
-   "per_10k": 7.9,
-   "vs_average": 0.32
+   "per_10k": 9.5,
+   "vs_average": 0.38
   },
   {
    "topic": "Music",
-   "per_10k": 6.9,
-   "vs_average": 0.7
+   "per_10k": 6.8,
+   "vs_average": 0.67
   },
   {
    "topic": "Politics and government",
-   "per_10k": 5.5,
-   "vs_average": 0.43
-  },
-  {
-   "topic": "Health and medicine",
-   "per_10k": 5.4,
-   "vs_average": 0.57
+   "per_10k": 6.3,
+   "vs_average": 0.5
   },
   {
    "topic": "Climate and environment",
-   "per_10k": 5.4,
-   "vs_average": 1.6
+   "per_10k": 6.0,
+   "vs_average": 1.65
+  },
+  {
+   "topic": "Health and medicine",
+   "per_10k": 4.8,
+   "vs_average": 0.52
   },
   {
    "topic": "Technology and AI",
@@ -298,16 +298,29 @@
   },
   {
    "topic": "History",
-   "per_10k": 3.0,
+   "per_10k": 3.2,
    "vs_average": 0.41
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 1.7,
-   "vs_average": 0.14
+   "per_10k": 1.4,
+   "vs_average": 0.12
   }
  ],
  "episodes": [
+  {
+   "id": "bd0b239bbb7c",
+   "title": "Ep. 977: Kill a Wolf, Save a Caribou?",
+   "date": "2026-12-21",
+   "link": "https://omny.fm/shows/the-meateater-podcast-1/ep-977-robert-serrouya",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/63aba8bc-2dc8-4f89-807a-ae280065a7cd/418d2565-a25e-421c-836a-b51a0110ee03/audio.mp3?utm_source=Podcast&in_playlist=3892b9a1-a960-4f9e-bee7-ae280065a7db",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/418d2565-a25e-421c-836a-b51a0110ee03/transcript?format=WebVTT&t=1796748631",
+   "minutes": 111.5,
+   "words": 17345,
+   "wpm": 155.6,
+   "questions_per_100_sentences": 9.1,
+   "variety": 0.4519
+  },
   {
    "id": "eb8ec3a6f125",
    "title": "Ep. 976: Yellowstone Wolves with Mark Kenyon | 12 in '26",
@@ -424,19 +437,6 @@
    "wpm": 148.1,
    "questions_per_100_sentences": 11.0,
    "variety": 0.4695
-  },
-  {
-   "id": "9f05902e4b9f",
-   "title": "Ep. 967: Shooting Bucks, Training Dogs, and Raising Kids with Tony Peterson",
-   "date": "2026-11-30",
-   "link": "https://omny.fm/shows/the-meateater-podcast-1/ep-967",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/63aba8bc-2dc8-4f89-807a-ae280065a7cd/2a0d1eb0-7b31-449a-b218-b50c013b5fb9/audio.mp3?utm_source=Podcast&in_playlist=3892b9a1-a960-4f9e-bee7-ae280065a7db",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/2a0d1eb0-7b31-449a-b218-b50c013b5fb9/transcript?format=WebVTT&t=1795548165",
-   "minutes": 96.7,
-   "words": 17035,
-   "wpm": 176.1,
-   "questions_per_100_sentences": 8.2,
-   "variety": 0.3982
   }
  ]
 }

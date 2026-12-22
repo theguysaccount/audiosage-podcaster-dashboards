@@ -1,8 +1,8 @@
 {
  "slug": "heavyweight",
  "name": "Heavyweight",
- "updated": "2026-12-18",
- "built": "2026-12-18",
+ "updated": "2026-12-22",
+ "built": "2026-12-22",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/afbd76b8-eff2-442a-b938-b28e0126edad/d08826cd-f888-4cd3-b700-b28e0126edbb/podcast.rss",
  "website": "https://www.pushkin.fm/podcasts",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/afbd76b8-eff2-442a-b938-b28e0126edad/image.jpg?t=1753291848&size=Large",
@@ -19,7 +19,7 @@
    "phrase": "i remember",
    "count": 42,
    "episodes": 9,
-   "z": 8.05,
+   "z": 8.21,
    "moments": [
     {
      "episode": "029b15af8534",
@@ -34,28 +34,10 @@
    ]
   },
   {
-   "phrase": "after the break",
-   "count": 19,
-   "episodes": 10,
-   "z": 7.15,
-   "moments": [
-    {
-     "episode": "029b15af8534",
-     "at": 54,
-     "quote": "Today's episode, Mrs. Jones. Right after the break. Sometimes, it's"
-    },
-    {
-     "episode": "23914d387b7c",
-     "at": 91,
-     "quote": "Today's episode, The Fishman. Right after the break. In July,"
-    }
-   ]
-  },
-  {
    "phrase": "you remember",
    "count": 20,
    "episodes": 6,
-   "z": 7.07,
+   "z": 7.61,
    "moments": [
     {
      "episode": "029b15af8534",
@@ -70,10 +52,28 @@
    ]
   },
   {
+   "phrase": "after the break",
+   "count": 19,
+   "episodes": 10,
+   "z": 7.17,
+   "moments": [
+    {
+     "episode": "029b15af8534",
+     "at": 54,
+     "quote": "Today's episode, Mrs. Jones. Right after the break. Sometimes, it's"
+    },
+    {
+     "episode": "23914d387b7c",
+     "at": 91,
+     "quote": "Today's episode, The Fishman. Right after the break. In July,"
+    }
+   ]
+  },
+  {
    "phrase": "tells me",
    "count": 11,
    "episodes": 6,
-   "z": 6.91,
+   "z": 6.89,
    "moments": [
     {
      "episode": "0da7a58be6d0",
@@ -91,7 +91,7 @@
    "phrase": "his parents",
    "count": 9,
    "episodes": 4,
-   "z": 6.25,
+   "z": 6.33,
    "moments": [
     {
      "episode": "029b15af8534",
@@ -109,7 +109,7 @@
    "phrase": "theme song",
    "count": 9,
    "episodes": 9,
-   "z": 6.18,
+   "z": 6.22,
    "moments": [
     {
      "episode": "029b15af8534",
@@ -127,7 +127,7 @@
    "phrase": "years since",
    "count": 8,
    "episodes": 4,
-   "z": 5.95,
+   "z": 5.98,
    "moments": [
     {
      "episode": "029b15af8534",
@@ -145,7 +145,7 @@
    "phrase": "his mom",
    "count": 8,
    "episodes": 5,
-   "z": 5.89,
+   "z": 5.92,
    "moments": [
     {
      "episode": "029b15af8534",
@@ -160,28 +160,10 @@
    ]
   },
   {
-   "phrase": "one day",
-   "count": 17,
-   "episodes": 8,
-   "z": 5.81,
-   "moments": [
-    {
-     "episode": "029b15af8534",
-     "at": 185,
-     "quote": "And then one day she asked, like, you know what,"
-    },
-    {
-     "episode": "23914d387b7c",
-     "at": 480,
-     "quote": "and he was still leaving me messages. And then one day,"
-    }
-   ]
-  },
-  {
    "phrase": "we tried",
    "count": 9,
    "episodes": 8,
-   "z": 5.71,
+   "z": 5.83,
    "moments": [
     {
      "episode": "029b15af8534",
@@ -196,10 +178,28 @@
    ]
   },
   {
+   "phrase": "one day",
+   "count": 17,
+   "episodes": 8,
+   "z": 5.71,
+   "moments": [
+    {
+     "episode": "029b15af8534",
+     "at": 185,
+     "quote": "And then one day she asked, like, you know what,"
+    },
+    {
+     "episode": "23914d387b7c",
+     "at": 480,
+     "quote": "and he was still leaving me messages. And then one day,"
+    }
+   ]
+  },
+  {
    "phrase": "told her",
    "count": 8,
    "episodes": 4,
-   "z": 5.49,
+   "z": 5.61,
    "moments": [
     {
      "episode": "0da7a58be6d0",
@@ -217,7 +217,7 @@
    "phrase": "eight years",
    "count": 8,
    "episodes": 5,
-   "z": 5.32,
+   "z": 5.53,
    "moments": [
     {
      "episode": "05656f525473",
@@ -239,32 +239,32 @@
   {
    "topic": "Family and relationships",
    "per_10k": 76.6,
-   "vs_average": 2.4
+   "vs_average": 2.45
   },
   {
    "topic": "Sports",
    "per_10k": 20.0,
-   "vs_average": 0.79
+   "vs_average": 0.8
   },
   {
    "topic": "Music",
    "per_10k": 18.5,
-   "vs_average": 1.88
+   "vs_average": 1.83
   },
   {
    "topic": "Religion and spirituality",
    "per_10k": 14.7,
-   "vs_average": 1.16
+   "vs_average": 1.26
   },
   {
    "topic": "Health and medicine",
    "per_10k": 11.6,
-   "vs_average": 1.22
+   "vs_average": 1.25
   },
   {
    "topic": "Food and drink",
    "per_10k": 8.3,
-   "vs_average": 0.8
+   "vs_average": 0.82
   },
   {
    "topic": "Business and money",
@@ -279,7 +279,7 @@
   {
    "topic": "Crime and justice",
    "per_10k": 4.4,
-   "vs_average": 0.45
+   "vs_average": 0.47
   },
   {
    "topic": "Politics and government",
@@ -294,17 +294,17 @@
   {
    "topic": "Science",
    "per_10k": 2.6,
-   "vs_average": 0.53
+   "vs_average": 0.51
   },
   {
    "topic": "History",
    "per_10k": 2.6,
-   "vs_average": 0.35
+   "vs_average": 0.33
   },
   {
    "topic": "Climate and environment",
    "per_10k": 0.6,
-   "vs_average": 0.16
+   "vs_average": 0.15
   }
  ],
  "episodes": [

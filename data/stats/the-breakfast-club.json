@@ -1,8 +1,8 @@
 {
  "slug": "the-breakfast-club",
  "name": "The Breakfast Club",
- "updated": "2026-12-18",
- "built": "2026-12-18",
+ "updated": "2026-12-22",
+ "built": "2026-12-22",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/0660e13d-8aa3-45f5-90ef-ae33005f6621/podcast.rss",
  "website": "https://www.iheart.com/podcast/the-breakfast-club-24992238/",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/image.jpg?t=1749760462&size=Large",
@@ -19,7 +19,7 @@
    "phrase": "good morning",
    "count": 306,
    "episodes": 10,
-   "z": 22.4,
+   "z": 22.11,
    "moments": [
     {
      "episode": "95827f43994a",
@@ -37,7 +37,7 @@
    "phrase": "i'm saying",
    "count": 150,
    "episodes": 10,
-   "z": 15.8,
+   "z": 16.33,
    "moments": [
     {
      "episode": "95827f43994a",
@@ -55,7 +55,7 @@
    "phrase": "shout out",
    "count": 89,
    "episodes": 10,
-   "z": 13.26,
+   "z": 13.34,
    "moments": [
     {
      "episode": "95827f43994a",
@@ -73,7 +73,7 @@
    "phrase": "year old",
    "count": 118,
    "episodes": 9,
-   "z": 12.15,
+   "z": 12.32,
    "moments": [
     {
      "episode": "95827f43994a",
@@ -91,7 +91,7 @@
    "phrase": "santa claus",
    "count": 65,
    "episodes": 7,
-   "z": 11.31,
+   "z": 11.42,
    "moments": [
     {
      "episode": "95827f43994a",
@@ -109,7 +109,7 @@
    "phrase": "breakfast club",
    "count": 280,
    "episodes": 10,
-   "z": 10.51,
+   "z": 10.54,
    "moments": [
     {
      "episode": "95827f43994a",
@@ -127,7 +127,7 @@
    "phrase": "we come",
    "count": 49,
    "episodes": 10,
-   "z": 9.84,
+   "z": 9.88,
    "moments": [
     {
      "episode": "95827f43994a",
@@ -145,7 +145,7 @@
    "phrase": "joining us",
    "count": 52,
    "episodes": 10,
-   "z": 9.67,
+   "z": 9.85,
    "moments": [
     {
      "episode": "95827f43994a",
@@ -163,7 +163,7 @@
    "phrase": "want to hear",
    "count": 45,
    "episodes": 10,
-   "z": 9.06,
+   "z": 9.05,
    "moments": [
     {
      "episode": "95827f43994a",
@@ -178,10 +178,28 @@
    ]
   },
   {
+   "phrase": "last night",
+   "count": 55,
+   "episodes": 9,
+   "z": 9.02,
+   "moments": [
+    {
+     "episode": "95827f43994a",
+     "at": 256,
+     "quote": "Now, last night at Thursday Night Football, the 49ers beat"
+    },
+    {
+     "episode": "fff697df4435",
+     "at": 316,
+     "quote": "of New Mexico reacting to the news last night as"
+    }
+   ]
+  },
+  {
    "phrase": "hip hop",
    "count": 44,
    "episodes": 7,
-   "z": 9.06,
+   "z": 9.0,
    "moments": [
     {
      "episode": "95827f43994a",
@@ -199,7 +217,7 @@
    "phrase": "let's take",
    "count": 40,
    "episodes": 10,
-   "z": 8.83,
+   "z": 8.9,
    "moments": [
     {
      "episode": "95827f43994a",
@@ -212,24 +230,6 @@
      "quote": "the cover of his Take Care release. Let's take a"
     }
    ]
-  },
-  {
-   "phrase": "your chest",
-   "count": 72,
-   "episodes": 10,
-   "z": 8.8,
-   "moments": [
-    {
-     "episode": "95827f43994a",
-     "at": 209,
-     "quote": "News is next. And get it off your chest."
-    },
-    {
-     "episode": "fff697df4435",
-     "at": 565,
-     "quote": "All right. And everybody else, get it off your chest."
-    }
-   ]
   }
  ],
  "speakers": [],
@@ -239,17 +239,17 @@
   {
    "topic": "Family and relationships",
    "per_10k": 50.4,
-   "vs_average": 1.58
+   "vs_average": 1.61
   },
   {
    "topic": "Movies, TV and entertainment",
    "per_10k": 27.7,
-   "vs_average": 1.5
+   "vs_average": 1.49
   },
   {
    "topic": "Politics and government",
    "per_10k": 22.1,
-   "vs_average": 1.72
+   "vs_average": 1.74
   },
   {
    "topic": "Business and money",
@@ -259,32 +259,32 @@
   {
    "topic": "Religion and spirituality",
    "per_10k": 19.6,
-   "vs_average": 1.55
+   "vs_average": 1.68
   },
   {
    "topic": "Music",
    "per_10k": 15.2,
-   "vs_average": 1.54
+   "vs_average": 1.51
   },
   {
    "topic": "Crime and justice",
    "per_10k": 13.8,
-   "vs_average": 1.4
+   "vs_average": 1.47
   },
   {
    "topic": "Sports",
    "per_10k": 12.8,
-   "vs_average": 0.5
+   "vs_average": 0.51
   },
   {
    "topic": "Food and drink",
    "per_10k": 7.8,
-   "vs_average": 0.75
+   "vs_average": 0.78
   },
   {
    "topic": "Health and medicine",
    "per_10k": 7.2,
-   "vs_average": 0.76
+   "vs_average": 0.78
   },
   {
    "topic": "Technology and AI",
@@ -294,17 +294,17 @@
   {
    "topic": "History",
    "per_10k": 2.8,
-   "vs_average": 0.38
+   "vs_average": 0.36
   },
   {
    "topic": "Science",
    "per_10k": 1.6,
-   "vs_average": 0.32
+   "vs_average": 0.31
   },
   {
    "topic": "Climate and environment",
    "per_10k": 1.5,
-   "vs_average": 0.45
+   "vs_average": 0.42
   }
  ],
  "episodes": [

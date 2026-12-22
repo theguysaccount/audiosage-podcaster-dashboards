@@ -1,233 +1,233 @@
 {
  "slug": "behind-the-bastards",
  "name": "Behind the Bastards",
- "updated": "2026-12-18",
- "built": "2026-12-18",
+ "updated": "2026-12-22",
+ "built": "2026-12-22",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/e5f91208-cc7e-4726-a312-ae280140ad11/d64f756d-6d5e-4fae-b24f-ae280140ad36/podcast.rss",
  "website": "https://www.iheart.com/podcast/105-behind-the-bastards-29236323/",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e5f91208-cc7e-4726-a312-ae280140ad11/image.jpg?t=1749761552&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-11-17",
- "latest_episode": "2026-12-17",
- "words_analyzed": 193127,
- "pace_wpm": 194.2,
- "minutes_median": 70.0,
- "questions_per_100_sentences": 11.3,
+ "first_episode": "2026-12-01",
+ "latest_episode": "2026-12-22",
+ "words_analyzed": 224747,
+ "pace_wpm": 191.8,
+ "minutes_median": 76.1,
+ "questions_per_100_sentences": 11.2,
  "variety": 0.4783,
  "signature_phrases": [
   {
    "phrase": "people who",
-   "count": 114,
+   "count": 160,
    "episodes": 10,
-   "z": 9.14,
+   "z": 11.9,
    "moments": [
     {
-     "episode": "5bc9ce24de4b",
-     "at": 526,
-     "quote": "There's a lot of people who I guess all misinterpreted"
+     "episode": "1d4ec3262872",
+     "at": 336,
+     "quote": "or if they are complicated, they're still people who like"
     },
     {
-     "episode": "0b0c64dc3828",
-     "at": 28,
-     "quote": "the worst 1% of people who have ever lived, which"
+     "episode": "1c7f6c0372cf",
+     "at": 429,
+     "quote": "All the people who have died, all the people who"
     }
    ]
   },
   {
    "phrase": "jesus christ",
-   "count": 33,
+   "count": 35,
    "episodes": 8,
-   "z": 8.09,
+   "z": 7.88,
    "moments": [
+    {
+     "episode": "1c7f6c0372cf",
+     "at": 2222,
+     "quote": "Jesus Christ."
+    },
     {
      "episode": "0b0c64dc3828",
      "at": 2551,
      "quote": "No! Jesus Christ. This is over a dojo. I mean,"
-    },
-    {
-     "episode": "a023e55231f4",
-     "at": 5321,
-     "quote": "Jesus Christ. Yeah, it's not great."
     }
    ]
   },
   {
    "phrase": "civil war",
-   "count": 32,
-   "episodes": 7,
-   "z": 7.79,
+   "count": 33,
+   "episodes": 8,
+   "z": 7.41,
    "moments": [
+    {
+     "episode": "1c7f6c0372cf",
+     "at": 11030,
+     "quote": "civil war, like mass shooting fandom. It's a very popular"
+    },
     {
      "episode": "0b0c64dc3828",
      "at": 1972,
      "quote": "during the Spanish Civil War. After fleeing, his family would"
-    },
-    {
-     "episode": "a023e55231f4",
-     "at": 4848,
-     "quote": "then he loses the civil war, goes to Taiwan, is"
-    }
-   ]
-  },
-  {
-   "phrase": "he starts",
-   "count": 29,
-   "episodes": 6,
-   "z": 7.56,
-   "moments": [
-    {
-     "episode": "0b0c64dc3828",
-     "at": 1959,
-     "quote": "He starts advertising that he can now certify people as"
-    },
-    {
-     "episode": "26cc2523faa9",
-     "at": 754,
-     "quote": "But whatever the case, by 1856, he starts acting and"
-    }
-   ]
-  },
-  {
-   "phrase": "he gets",
-   "count": 42,
-   "episodes": 8,
-   "z": 7.0,
-   "moments": [
-    {
-     "episode": "0b0c64dc3828",
-     "at": 1633,
-     "quote": "that he gets a psyche valve because he can't stop lying."
-    },
-    {
-     "episode": "a023e55231f4",
-     "at": 3165,
-     "quote": "he gets more votes than the Netanyahu bloc, they can"
-    }
-   ]
-  },
-  {
-   "phrase": "fucked up",
-   "count": 23,
-   "episodes": 9,
-   "z": 6.72,
-   "moments": [
-    {
-     "episode": "5bc9ce24de4b",
-     "at": 1173,
-     "quote": "That's really kind of fucked up, man. So by this"
-    },
-    {
-     "episode": "a023e55231f4",
-     "at": 799,
-     "quote": "fucked up."
-    }
-   ]
-  },
-  {
-   "phrase": "his family",
-   "count": 28,
-   "episodes": 7,
-   "z": 6.63,
-   "moments": [
-    {
-     "episode": "0b0c64dc3828",
-     "at": 775,
-     "quote": "his family could have been impoverished. There were certainly poor"
-    },
-    {
-     "episode": "a023e55231f4",
-     "at": 11828,
-     "quote": "to support his family. He had been working as a"
-    }
-   ]
-  },
-  {
-   "phrase": "we're back",
-   "count": 27,
-   "episodes": 10,
-   "z": 6.6,
-   "moments": [
-    {
-     "episode": "5bc9ce24de4b",
-     "at": 1438,
-     "quote": "podcast you know And we're back. So another person or organization,"
-    },
-    {
-     "episode": "0b0c64dc3828",
-     "at": 1406,
-     "quote": "We're back and, our sponsors were really just shit talking."
-    }
-   ]
-  },
-  {
-   "phrase": "united states",
-   "count": 59,
-   "episodes": 8,
-   "z": 6.59,
-   "moments": [
-    {
-     "episode": "5bc9ce24de4b",
-     "at": 905,
-     "quote": "of the Philippines are trafficked to Costa Rica, the United States,"
-    },
-    {
-     "episode": "0b0c64dc3828",
-     "at": 537,
-     "quote": "to the United States, but Americans who wound up in"
     }
    ]
   },
   {
    "phrase": "right wing",
-   "count": 22,
-   "episodes": 6,
-   "z": 6.56,
+   "count": 30,
+   "episodes": 5,
+   "z": 7.29,
    "moments": [
+    {
+     "episode": "1c7f6c0372cf",
+     "at": 1800,
+     "quote": "relied on the support of a bunch of right-wing non-white people."
+    },
     {
      "episode": "5bc9ce24de4b",
      "at": 2668,
      "quote": "kind of pretty right wing. It's Soldier of Fortune, right?"
-    },
-    {
-     "episode": "0b0c64dc3828",
-     "at": 2259,
-     "quote": "right-wing club dedicated to attacking the left in Japanese politics"
     }
    ]
   },
   {
-   "phrase": "guy who",
-   "count": 34,
+   "phrase": "fucked up",
+   "count": 29,
    "episodes": 9,
-   "z": 6.39,
+   "z": 7.15,
    "moments": [
     {
-     "episode": "5bc9ce24de4b",
-     "at": 677,
-     "quote": "I'm not saying the guy who made the Ninja Turtles"
+     "episode": "1d4ec3262872",
+     "at": 1073,
+     "quote": "So fucked up time to be an asthmatic."
     },
     {
-     "episode": "0b0c64dc3828",
-     "at": 157,
-     "quote": "And Frank Dukes is like a white Californian guy who"
+     "episode": "1c7f6c0372cf",
+     "at": 961,
+     "quote": "they'd done fucked up at that point."
+    }
+   ]
+  },
+  {
+   "phrase": "united states",
+   "count": 69,
+   "episodes": 7,
+   "z": 7.14,
+   "moments": [
+    {
+     "episode": "1c7f6c0372cf",
+     "at": 2093,
+     "quote": "notable member of the United States Special Forces for a"
+    },
+    {
+     "episode": "5bc9ce24de4b",
+     "at": 905,
+     "quote": "of the Philippines are trafficked to Costa Rica, the United States,"
     }
    ]
   },
   {
    "phrase": "could happen",
-   "count": 19,
-   "episodes": 4,
-   "z": 5.96,
+   "count": 28,
+   "episodes": 5,
+   "z": 6.98,
    "moments": [
+    {
+     "episode": "1c7f6c0372cf",
+     "at": 97,
+     "quote": "Welcome to It Could Happen Here, a podcast where for"
+    },
     {
      "episode": "a023e55231f4",
      "at": 28,
      "quote": "Welcome back to It Could Happen Here, a podcast about"
+    }
+   ]
+  },
+  {
+   "phrase": "we're back",
+   "count": 24,
+   "episodes": 9,
+   "z": 5.76,
+   "moments": [
+    {
+     "episode": "1d4ec3262872",
+     "at": 3154,
+     "quote": "And we're back. Yeah, ads are kind of a present, Dan."
     },
     {
-     "episode": "6114325e430a",
-     "at": 1433,
-     "quote": "any mistake. Anything could happen to you here. And then"
+     "episode": "5bc9ce24de4b",
+     "at": 1438,
+     "quote": "podcast you know And we're back. So another person or organization,"
+    }
+   ]
+  },
+  {
+   "phrase": "period of time",
+   "count": 21,
+   "episodes": 5,
+   "z": 5.61,
+   "moments": [
+    {
+     "episode": "1d4ec3262872",
+     "at": 2398,
+     "quote": "for a period of time. But her talent shone through"
+    },
+    {
+     "episode": "0b0c64dc3828",
+     "at": 303,
+     "quote": "empires from fucking with them for a long period of time."
+    }
+   ]
+  },
+  {
+   "phrase": "big part",
+   "count": 17,
+   "episodes": 7,
+   "z": 5.33,
+   "moments": [
+    {
+     "episode": "1d4ec3262872",
+     "at": 2293,
+     "quote": "about later as well, because he's a big part of"
+    },
+    {
+     "episode": "1c7f6c0372cf",
+     "at": 8881,
+     "quote": "a big part of why people have started moving and"
+    }
+   ]
+  },
+  {
+   "phrase": "different like",
+   "count": 16,
+   "episodes": 7,
+   "z": 5.33,
+   "moments": [
+    {
+     "episode": "1d4ec3262872",
+     "at": 3372,
+     "quote": "driving from town to town, doing these different, like, concerts"
+    },
+    {
+     "episode": "1c7f6c0372cf",
+     "at": 1868,
+     "quote": "been talking a lot about different, like, kinds of rural areas."
+    }
+   ]
+  },
+  {
+   "phrase": "guy who",
+   "count": 33,
+   "episodes": 9,
+   "z": 5.14,
+   "moments": [
+    {
+     "episode": "1d4ec3262872",
+     "at": 2584,
+     "quote": "But Robert, I'm a guy who sniffs around conspiracies. And"
+    },
+    {
+     "episode": "1c7f6c0372cf",
+     "at": 2090,
+     "quote": "I remember I saw a guy who is a fairly"
     }
    ]
   }
@@ -237,77 +237,103 @@
  "guests": [],
  "topics": [
   {
-   "topic": "Religion and spirituality",
-   "per_10k": 35.4,
-   "vs_average": 2.8
+   "topic": "Politics and government",
+   "per_10k": 33.7,
+   "vs_average": 2.66
   },
   {
-   "topic": "Politics and government",
-   "per_10k": 33.4,
-   "vs_average": 2.6
+   "topic": "Religion and spirituality",
+   "per_10k": 24.8,
+   "vs_average": 2.13
   },
   {
    "topic": "Family and relationships",
-   "per_10k": 27.8,
-   "vs_average": 0.87
+   "per_10k": 23.1,
+   "vs_average": 0.74
   },
   {
    "topic": "Business and money",
-   "per_10k": 19.3,
-   "vs_average": 0.78
+   "per_10k": 21.8,
+   "vs_average": 0.88
   },
   {
    "topic": "History",
-   "per_10k": 17.5,
-   "vs_average": 2.39
-  },
-  {
-   "topic": "Crime and justice",
-   "per_10k": 15.8,
-   "vs_average": 1.61
-  },
-  {
-   "topic": "Movies, TV and entertainment",
-   "per_10k": 15.3,
-   "vs_average": 0.83
+   "per_10k": 17.8,
+   "vs_average": 2.3
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 14.6,
-   "vs_average": 0.9
+   "per_10k": 15.4,
+   "vs_average": 0.96
+  },
+  {
+   "topic": "Movies, TV and entertainment",
+   "per_10k": 14.9,
+   "vs_average": 0.8
   },
   {
    "topic": "Climate and environment",
-   "per_10k": 11.2,
-   "vs_average": 3.36
+   "per_10k": 14.4,
+   "vs_average": 3.97
+  },
+  {
+   "topic": "Crime and justice",
+   "per_10k": 13.0,
+   "vs_average": 1.39
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 9.7,
-   "vs_average": 1.03
+   "per_10k": 9.8,
+   "vs_average": 1.06
   },
   {
    "topic": "Science",
-   "per_10k": 5.4,
-   "vs_average": 1.12
-  },
-  {
-   "topic": "Food and drink",
-   "per_10k": 4.6,
-   "vs_average": 0.44
+   "per_10k": 4.9,
+   "vs_average": 0.96
   },
   {
    "topic": "Sports",
-   "per_10k": 4.1,
+   "per_10k": 3.9,
    "vs_average": 0.16
   },
   {
    "topic": "Music",
-   "per_10k": 2.2,
-   "vs_average": 0.23
+   "per_10k": 3.2,
+   "vs_average": 0.31
+  },
+  {
+   "topic": "Food and drink",
+   "per_10k": 3.1,
+   "vs_average": 0.31
   }
  ],
  "episodes": [
+  {
+   "id": "1d4ec3262872",
+   "title": "Part One: Christmas Non-Bastard: Dolly Parton, America's Secular Saint",
+   "date": "2026-12-22",
+   "link": "https://omny.fm/shows/behind-the-bastards/part-one-christmas-non-bastard-dolly-parton-americas-secular-saint",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e5f91208-cc7e-4726-a312-ae280140ad11/304e9058-5f55-4e46-b426-b5270179e710/audio.mp3?utm_source=Podcast&in_playlist=d64f756d-6d5e-4fae-b24f-ae280140ad36",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/304e9058-5f55-4e46-b426-b5270179e710/transcript?format=WebVTT&t=1797894111",
+   "minutes": 78.0,
+   "words": 14754,
+   "wpm": 189.1,
+   "questions_per_100_sentences": 8.2,
+   "variety": 0.4633
+  },
+  {
+   "id": "1c7f6c0372cf",
+   "title": "It Could happen Here Weekly 262",
+   "date": "2026-12-19",
+   "link": "https://omny.fm/shows/it-could-happen-here/it-could-happen-here-weekly-262",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/78d30acb-8463-4c40-a5ae-ae2d0145c9ff/aaea484e-0b97-4a97-868b-b52500116f06/audio.mp3?utm_source=Podcast&in_playlist=d64f756d-6d5e-4fae-b24f-ae280140ad36",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/aaea484e-0b97-4a97-868b-b52500116f06/transcript?format=WebVTT&t=1797643575",
+   "minutes": 257.2,
+   "words": 42372,
+   "wpm": 164.8,
+   "questions_per_100_sentences": 6.0,
+   "variety": 0.4822
+  },
   {
    "id": "5bc9ce24de4b",
    "title": "Part Two: Frank Dux: The Fakest Ninja In Fake Ninja History",
@@ -411,32 +437,6 @@
    "wpm": 192.8,
    "questions_per_100_sentences": 14.8,
    "variety": 0.4752
-  },
-  {
-   "id": "f57455cda6f0",
-   "title": "Part Two: Pastor Paul Mackenzie: Kenya's Doomsday Starvation Cult Leader",
-   "date": "2026-11-19",
-   "link": "https://omny.fm/shows/behind-the-bastards/part-two-pastor-paul-mackenzie-kenyas-doomsday-starvation-cult-leader",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e5f91208-cc7e-4726-a312-ae280140ad11/31066548-76ec-4e9f-b5bc-b506017ba156/audio.mp3?utm_source=Podcast&in_playlist=d64f756d-6d5e-4fae-b24f-ae280140ad36",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/31066548-76ec-4e9f-b5bc-b506017ba156/transcript?format=WebVTT&t=1795043552",
-   "minutes": 67.9,
-   "words": 13257,
-   "wpm": 195.2,
-   "questions_per_100_sentences": 10.6,
-   "variety": 0.4938
-  },
-  {
-   "id": "d46805e5b8d4",
-   "title": "Part One: Pastor Paul Mackenzie: Kenya's Doomsday Starvation Cult Leader",
-   "date": "2026-11-17",
-   "link": "https://omny.fm/shows/behind-the-bastards/part-one-pastor-paul-mackenzie-kenyas-doomsday-starvation-cult-leader",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e5f91208-cc7e-4726-a312-ae280140ad11/09478709-4188-4b7f-9984-b50401742f15/audio.mp3?utm_source=Podcast&in_playlist=d64f756d-6d5e-4fae-b24f-ae280140ad36",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/09478709-4188-4b7f-9984-b50401742f15/transcript?format=WebVTT&t=1794869336",
-   "minutes": 62.5,
-   "words": 12249,
-   "wpm": 196.0,
-   "questions_per_100_sentences": 11.1,
-   "variety": 0.4715
   }
  ]
 }

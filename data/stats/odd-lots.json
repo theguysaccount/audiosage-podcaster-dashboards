@@ -1,25 +1,25 @@
 {
  "slug": "odd-lots",
  "name": "Odd Lots",
- "updated": "2026-12-18",
- "built": "2026-12-18",
+ "updated": "2026-12-22",
+ "built": "2026-12-22",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/podcast.rss",
  "website": "https://bloomberg.com/podcasts/odd_lots",
  "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/image.jpg?t=1681322812&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-11-30",
- "latest_episode": "2026-12-18",
- "words_analyzed": 85846,
+ "first_episode": "2026-12-03",
+ "latest_episode": "2026-12-21",
+ "words_analyzed": 83408,
  "pace_wpm": 178.3,
- "minutes_median": 49.9,
+ "minutes_median": 49.4,
  "questions_per_100_sentences": 11.3,
  "variety": 0.4625,
  "signature_phrases": [
   {
    "phrase": "et cetera",
-   "count": 72,
-   "episodes": 10,
-   "z": 15.93,
+   "count": 56,
+   "episodes": 9,
+   "z": 14.46,
    "moments": [
     {
      "episode": "f19a20c17ba7",
@@ -34,56 +34,38 @@
    ]
   },
   {
-   "phrase": "if you look",
-   "count": 29,
-   "episodes": 9,
-   "z": 8.94,
-   "moments": [
-    {
-     "episode": "f19a20c17ba7",
-     "at": 264,
-     "quote": "So I think I'd appreciate it if you look over"
-    },
-    {
-     "episode": "668711c69036",
-     "at": 1029,
-     "quote": "same compute. If you look at neoclouds, they're monetizing roughly"
-    }
-   ]
-  },
-  {
    "phrase": "follow me",
    "count": 21,
    "episodes": 10,
-   "z": 8.72,
+   "z": 8.82,
    "moments": [
+    {
+     "episode": "5c7a2f663794",
+     "at": 2220,
+     "quote": "I'm Tracy Allaway. You can follow me at Tracy Allaway."
+    },
     {
      "episode": "f19a20c17ba7",
      "at": 3267,
      "quote": "I'm Tracy Allaway. You can follow me at Tracy Allaway."
-    },
-    {
-     "episode": "668711c69036",
-     "at": 2945,
-     "quote": "I'm Traci Allaway. You can follow me at Traci Allaway."
     }
    ]
   },
   {
-   "phrase": "you mentioned",
-   "count": 20,
-   "episodes": 8,
-   "z": 7.43,
+   "phrase": "if you look",
+   "count": 25,
+   "episodes": 9,
+   "z": 8.02,
    "moments": [
     {
-     "episode": "f19a20c17ba7",
-     "at": 310,
-     "quote": "So, Jan, you mentioned inflation. And when we spoke this"
+     "episode": "5c7a2f663794",
+     "at": 751,
+     "quote": "global economy. And if you look at those, the thing"
     },
     {
-     "episode": "668711c69036",
-     "at": 510,
-     "quote": "You mentioned the hyperscalers there. And one thing I'm really"
+     "episode": "f19a20c17ba7",
+     "at": 264,
+     "quote": "So I think I'd appreciate it if you look over"
     }
    ]
   },
@@ -91,53 +73,17 @@
    "phrase": "can follow",
    "count": 19,
    "episodes": 10,
-   "z": 7.24,
+   "z": 7.32,
    "moments": [
+    {
+     "episode": "5c7a2f663794",
+     "at": 2220,
+     "quote": "I'm Tracy Allaway. You can follow me at Tracy Allaway."
+    },
     {
      "episode": "f19a20c17ba7",
      "at": 3267,
      "quote": "I'm Tracy Allaway. You can follow me at Tracy Allaway."
-    },
-    {
-     "episode": "668711c69036",
-     "at": 2945,
-     "quote": "I'm Traci Allaway. You can follow me at Traci Allaway."
-    }
-   ]
-  },
-  {
-   "phrase": "stock market",
-   "count": 14,
-   "episodes": 4,
-   "z": 7.12,
-   "moments": [
-    {
-     "episode": "f19a20c17ba7",
-     "at": 28,
-     "quote": "stock market for the year."
-    },
-    {
-     "episode": "95fefde202f9",
-     "at": 2765,
-     "quote": "the stock market is the true arbiter of all value."
-    }
-   ]
-  },
-  {
-   "phrase": "long time",
-   "count": 40,
-   "episodes": 10,
-   "z": 7.06,
-   "moments": [
-    {
-     "episode": "f19a20c17ba7",
-     "at": 873,
-     "quote": "we've been working together a long time, so our brains"
-    },
-    {
-     "episode": "668711c69036",
-     "at": 1282,
-     "quote": "to be around a long time. How do you establish..."
     }
    ]
   },
@@ -145,25 +91,61 @@
    "phrase": "we've seen",
    "count": 21,
    "episodes": 6,
-   "z": 7.06,
+   "z": 7.13,
    "moments": [
+    {
+     "episode": "5c7a2f663794",
+     "at": 2143,
+     "quote": "we've seen the French hackles rising. And that's very, very counterproductive."
+    },
     {
      "episode": "f19a20c17ba7",
      "at": 58,
      "quote": "become the norm. That's what we've seen in recent weeks."
+    }
+   ]
+  },
+  {
+   "phrase": "long time",
+   "count": 36,
+   "episodes": 10,
+   "z": 6.72,
+   "moments": [
+    {
+     "episode": "5c7a2f663794",
+     "at": 367,
+     "quote": "it took me a long time."
+    },
+    {
+     "episode": "f19a20c17ba7",
+     "at": 873,
+     "quote": "we've been working together a long time, so our brains"
+    }
+   ]
+  },
+  {
+   "phrase": "quite a lot",
+   "count": 11,
+   "episodes": 4,
+   "z": 6.41,
+   "moments": [
+    {
+     "episode": "5c7a2f663794",
+     "at": 500,
+     "quote": "is a wise old colleague who had quite a lot"
     },
     {
      "episode": "668711c69036",
-     "at": 742,
-     "quote": "I would say in the last few weeks, we've seen"
+     "at": 748,
+     "quote": "Southeast Asia. We've seen quite a lot of downward pressure"
     }
    ]
   },
   {
    "phrase": "leave it there",
-   "count": 17,
-   "episodes": 9,
-   "z": 6.46,
+   "count": 15,
+   "episodes": 8,
+   "z": 6.29,
    "moments": [
     {
      "episode": "f19a20c17ba7",
@@ -179,19 +161,55 @@
   },
   {
    "phrase": "much for coming",
-   "count": 13,
+   "count": 12,
    "episodes": 9,
-   "z": 6.38,
+   "z": 6.28,
    "moments": [
+    {
+     "episode": "5c7a2f663794",
+     "at": 2195,
+     "quote": "though it's long. Thank you so much for coming to"
+    },
     {
      "episode": "668711c69036",
      "at": 2766,
      "quote": "hand helps. So thank you so much for coming on."
+    }
+   ]
+  },
+  {
+   "phrase": "you mentioned",
+   "count": 16,
+   "episodes": 7,
+   "z": 6.16,
+   "moments": [
+    {
+     "episode": "f19a20c17ba7",
+     "at": 310,
+     "quote": "So, Jan, you mentioned inflation. And when we spoke this"
     },
     {
-     "episode": "841ee3427cb5",
-     "at": 1441,
-     "quote": "Lena Kahn, thank you so much for coming on the podcast."
+     "episode": "668711c69036",
+     "at": 510,
+     "quote": "You mentioned the hyperscalers there. And one thing I'm really"
+    }
+   ]
+  },
+  {
+   "phrase": "hello and welcome",
+   "count": 10,
+   "episodes": 10,
+   "z": 6.1,
+   "moments": [
+    {
+     "episode": "5c7a2f663794",
+     "at": 9,
+     "quote": "Hello and welcome to a special live episode of the"
+    },
+    {
+     "episode": "f19a20c17ba7",
+     "at": 18,
+     "quote": "Hello and welcome to another episode of the Odd Lots podcast."
     }
    ]
   },
@@ -199,35 +217,17 @@
    "phrase": "thanks for joining",
    "count": 11,
    "episodes": 10,
-   "z": 6.19,
+   "z": 6.08,
    "moments": [
+    {
+     "episode": "5c7a2f663794",
+     "at": 2270,
+     "quote": "Thanks for joining. Thank you."
+    },
     {
      "episode": "f19a20c17ba7",
      "at": 3320,
      "quote": "Thanks for joining."
-    },
-    {
-     "episode": "668711c69036",
-     "at": 3000,
-     "quote": "Thanks for joining. do do"
-    }
-   ]
-  },
-  {
-   "phrase": "trump administration",
-   "count": 12,
-   "episodes": 5,
-   "z": 6.14,
-   "moments": [
-    {
-     "episode": "841ee3427cb5",
-     "at": 345,
-     "quote": "of the argument we've seen from the Trump administration is that, well,"
-    },
-    {
-     "episode": "95fefde202f9",
-     "at": 779,
-     "quote": "at the beginning of the current Trump administration. And the"
     }
    ]
   }
@@ -238,38 +238,38 @@
  "topics": [
   {
    "topic": "Business and money",
-   "per_10k": 82.1,
-   "vs_average": 3.3
+   "per_10k": 76.0,
+   "vs_average": 3.06
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 67.4,
-   "vs_average": 4.14
+   "per_10k": 66.9,
+   "vs_average": 4.15
   },
   {
    "topic": "Politics and government",
-   "per_10k": 36.7,
-   "vs_average": 2.85
+   "per_10k": 33.9,
+   "vs_average": 2.68
   },
   {
    "topic": "Sports",
-   "per_10k": 14.7,
-   "vs_average": 0.58
+   "per_10k": 15.2,
+   "vs_average": 0.61
   },
   {
    "topic": "History",
-   "per_10k": 8.7,
-   "vs_average": 1.19
+   "per_10k": 14.5,
+   "vs_average": 1.87
   },
   {
    "topic": "Science",
-   "per_10k": 8.6,
-   "vs_average": 1.79
+   "per_10k": 8.8,
+   "vs_average": 1.72
   },
   {
    "topic": "Family and relationships",
-   "per_10k": 8.4,
-   "vs_average": 0.26
+   "per_10k": 7.8,
+   "vs_average": 0.25
   },
   {
    "topic": "Movies, TV and entertainment",
@@ -277,37 +277,50 @@
    "vs_average": 0.39
   },
   {
-   "topic": "Climate and environment",
-   "per_10k": 7.1,
-   "vs_average": 2.12
+   "topic": "Crime and justice",
+   "per_10k": 6.0,
+   "vs_average": 0.64
   },
   {
-   "topic": "Crime and justice",
-   "per_10k": 5.7,
-   "vs_average": 0.58
+   "topic": "Climate and environment",
+   "per_10k": 5.9,
+   "vs_average": 1.62
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 5.6,
-   "vs_average": 0.59
+   "per_10k": 5.8,
+   "vs_average": 0.62
   },
   {
    "topic": "Music",
-   "per_10k": 1.7,
+   "per_10k": 1.8,
    "vs_average": 0.18
   },
   {
    "topic": "Food and drink",
-   "per_10k": 1.5,
-   "vs_average": 0.15
+   "per_10k": 1.2,
+   "vs_average": 0.12
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 1.3,
-   "vs_average": 0.1
+   "per_10k": 1.0,
+   "vs_average": 0.08
   }
  ],
  "episodes": [
+  {
+   "id": "5c7a2f663794",
+   "title": "Adam Tooze on the 20th Anniversary of Wages of Destruction",
+   "date": "2026-12-21",
+   "link": "https://omny.fm/shows/odd-lots/adam-tooze-on-the-20th-anniversary-of-wages-of-destruction",
+   "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/15fec185-7b02-4d40-8df1-b524013b0c88/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/15fec185-7b02-4d40-8df1-b524013b0c88/transcript?format=WebVTT&t=1797621503",
+   "minutes": 38.2,
+   "words": 7091,
+   "wpm": 185.6,
+   "questions_per_100_sentences": 8.6,
+   "variety": 0.4768
+  },
   {
    "id": "f19a20c17ba7",
    "title": "Goldman's Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
@@ -424,19 +437,6 @@
    "wpm": 184.5,
    "questions_per_100_sentences": 6.4,
    "variety": 0.4531
-  },
-  {
-   "id": "e23860455f99",
-   "title": "Louis-Vincent Gave on the New State of US-China Relations",
-   "date": "2026-11-30",
-   "link": "https://omny.fm/shows/odd-lots/louis-vincent-gave-on-the-new-state-of-us-china-relations",
-   "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/3300c717-256d-40b0-80b8-b50d012d7d86/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/3300c717-256d-40b0-80b8-b50d012d7d86/transcript?format=WebVTT&t=1795630896",
-   "minutes": 52.6,
-   "words": 9529,
-   "wpm": 181.1,
-   "questions_per_100_sentences": 9.2,
-   "variety": 0.4678
   }
  ]
 }

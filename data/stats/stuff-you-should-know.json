@@ -1,43 +1,25 @@
 {
  "slug": "stuff-you-should-know",
  "name": "Stuff You Should Know",
- "updated": "2026-12-18",
- "built": "2026-12-18",
+ "updated": "2026-12-22",
+ "built": "2026-12-22",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/44710ecc-10bb-48d1-93c7-ae270180c33e/podcast.rss",
  "website": "https://www.iheart.com/podcast/105-stuff-you-should-know-26940277/",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/image.jpg?t=1749759419&size=Large",
  "episodes_analyzed": 10,
  "first_episode": "2026-12-18",
- "latest_episode": "2026-12-18",
- "words_analyzed": 92831,
+ "latest_episode": "2026-12-22",
+ "words_analyzed": 93267,
  "pace_wpm": 174.1,
  "minutes_median": 51.9,
- "questions_per_100_sentences": 8.4,
+ "questions_per_100_sentences": 8.2,
  "variety": 0.4429,
  "signature_phrases": [
   {
-   "phrase": "wake up",
-   "count": 28,
-   "episodes": 4,
-   "z": 8.48,
-   "moments": [
-    {
-     "episode": "f78dc6408f8f",
-     "at": 558,
-     "quote": "you wake up and be like, I think I'm going"
-    },
-    {
-     "episode": "258768b1a1ac",
-     "at": 261,
-     "quote": "I don't know. Who knows? I might just wake up"
-    }
-   ]
-  },
-  {
    "phrase": "19th century",
-   "count": 21,
-   "episodes": 7,
-   "z": 7.78,
+   "count": 19,
+   "episodes": 6,
+   "z": 7.79,
    "moments": [
     {
      "episode": "45a0fbb94728",
@@ -53,37 +35,37 @@
   },
   {
    "phrase": "you want",
-   "count": 96,
+   "count": 94,
    "episodes": 10,
    "z": 7.18,
    "moments": [
     {
+     "episode": "9f8af0ebe697",
+     "at": 800,
+     "quote": "inflation calculations. You want to hear it?"
+    },
+    {
      "episode": "45a0fbb94728",
      "at": 1093,
      "quote": "Yeah. Depending on the kind of tea you want, you"
-    },
-    {
-     "episode": "b9b3b74f6dab",
-     "at": 926,
-     "quote": "And that when your fire's not burning, you want to"
     }
    ]
   },
   {
    "phrase": "take a break",
-   "count": 16,
-   "episodes": 8,
-   "z": 6.87,
+   "count": 17,
+   "episodes": 9,
+   "z": 7.02,
    "moments": [
+    {
+     "episode": "9f8af0ebe697",
+     "at": 892,
+     "quote": "Well, we'll take a break and we won't look that"
+    },
     {
      "episode": "b9b3b74f6dab",
      "at": 1035,
      "quote": "All right, well, let's take a break, and we'll talk"
-    },
-    {
-     "episode": "f78dc6408f8f",
-     "at": 1112,
-     "quote": "we take a break. How about that?"
     }
    ]
   },
@@ -91,35 +73,17 @@
    "phrase": "little more",
    "count": 20,
    "episodes": 8,
-   "z": 6.64,
+   "z": 6.82,
    "moments": [
+    {
+     "episode": "9f8af0ebe697",
+     "at": 1512,
+     "quote": "Good enough, but then a little more. You know what"
+    },
     {
      "episode": "b9b3b74f6dab",
      "at": 393,
      "quote": "Here's a little more rope."
-    },
-    {
-     "episode": "f78dc6408f8f",
-     "at": 140,
-     "quote": "little more unstable. Yeah. And then the big gust."
-    }
-   ]
-  },
-  {
-   "phrase": "little while",
-   "count": 12,
-   "episodes": 8,
-   "z": 6.49,
-   "moments": [
-    {
-     "episode": "45a0fbb94728",
-     "at": 575,
-     "quote": "Took a little while, though."
-    },
-    {
-     "episode": "f78dc6408f8f",
-     "at": 44,
-     "quote": "Pretty good. I mean, power was out for a little while."
     }
    ]
   },
@@ -127,17 +91,53 @@
    "phrase": "pretty good",
    "count": 24,
    "episodes": 9,
-   "z": 6.39,
+   "z": 6.71,
    "moments": [
+    {
+     "episode": "9f8af0ebe697",
+     "at": 2893,
+     "quote": "Well, that's it, man. Do you feel pretty good and satisfied?"
+    },
     {
      "episode": "45a0fbb94728",
      "at": 299,
      "quote": "It's a pretty good story, though."
+    }
+   ]
+  },
+  {
+   "phrase": "little while",
+   "count": 12,
+   "episodes": 8,
+   "z": 6.47,
+   "moments": [
+    {
+     "episode": "9f8af0ebe697",
+     "at": 1429,
+     "quote": "See, I can't watch it for a little while now"
     },
     {
-     "episode": "b9b3b74f6dab",
-     "at": 563,
-     "quote": "we pay, like, some pretty good dough to get it"
+     "episode": "45a0fbb94728",
+     "at": 575,
+     "quote": "Took a little while, though."
+    }
+   ]
+  },
+  {
+   "phrase": "i guess",
+   "count": 78,
+   "episodes": 10,
+   "z": 6.31,
+   "moments": [
+    {
+     "episode": "9f8af0ebe697",
+     "at": 81,
+     "quote": "I would have been about seven, I guess, because I"
+    },
+    {
+     "episode": "45a0fbb94728",
+     "at": 108,
+     "quote": "wu long which until I guess today or yesterday, I"
     }
    ]
   },
@@ -145,7 +145,7 @@
    "phrase": "oh interesting",
    "count": 11,
    "episodes": 6,
-   "z": 6.05,
+   "z": 6.02,
    "moments": [
     {
      "episode": "bf74130334f6",
@@ -160,38 +160,20 @@
    ]
   },
   {
-   "phrase": "came up",
-   "count": 18,
+   "phrase": "all time",
+   "count": 16,
    "episodes": 6,
-   "z": 5.86,
+   "z": 5.7,
    "moments": [
+    {
+     "episode": "9f8af0ebe697",
+     "at": 2776,
+     "quote": "best one of all time is the Tauntaun from Empire"
+    },
     {
      "episode": "f78dc6408f8f",
-     "at": 1740,
-     "quote": "really started to make their money. They came up with"
-    },
-    {
-     "episode": "bf74130334f6",
-     "at": 483,
-     "quote": "to take things that other cultures came up with and"
-    }
-   ]
-  },
-  {
-   "phrase": "that's pretty",
-   "count": 15,
-   "episodes": 9,
-   "z": 5.83,
-   "moments": [
-    {
-     "episode": "45a0fbb94728",
-     "at": 434,
-     "quote": "Yeah, that's pretty funny. Because Tang is the opposite of tea, right?"
-    },
-    {
-     "episode": "b9b3b74f6dab",
-     "at": 1482,
-     "quote": "Yeah, that's pretty efficient."
+     "at": 2732,
+     "quote": "what the top 10 colors are of all time."
     }
    ]
   },
@@ -199,7 +181,7 @@
    "phrase": "pretty much",
    "count": 18,
    "episodes": 6,
-   "z": 5.74,
+   "z": 5.7,
    "moments": [
     {
      "episode": "45a0fbb94728",
@@ -214,20 +196,38 @@
    ]
   },
   {
-   "phrase": "i guess",
-   "count": 70,
-   "episodes": 10,
-   "z": 5.71,
+   "phrase": "can use",
+   "count": 11,
+   "episodes": 4,
+   "z": 5.69,
+   "moments": [
+    {
+     "episode": "f78dc6408f8f",
+     "at": 980,
+     "quote": "chalks like you can use still today. Some people create"
+    },
+    {
+     "episode": "bf74130334f6",
+     "at": 1296,
+     "quote": "and butter. People can use shortening, which is good. Margarine"
+    }
+   ]
+  },
+  {
+   "phrase": "that's pretty",
+   "count": 15,
+   "episodes": 9,
+   "z": 5.69,
    "moments": [
     {
      "episode": "45a0fbb94728",
-     "at": 108,
-     "quote": "wu long which until I guess today or yesterday, I"
+     "at": 434,
+     "quote": "Yeah, that's pretty funny. Because Tang is the opposite of tea, right?"
     },
     {
      "episode": "b9b3b74f6dab",
-     "at": 414,
-     "quote": "of Home Builders did a survey, and I guess this"
+     "at": 1482,
+     "quote": "Yeah, that's pretty efficient."
     }
    ]
   }
@@ -238,43 +238,48 @@
  "topics": [
   {
    "topic": "Food and drink",
-   "per_10k": 27.5,
-   "vs_average": 2.65
+   "per_10k": 27.7,
+   "vs_average": 2.75
   },
   {
    "topic": "History",
-   "per_10k": 19.6,
-   "vs_average": 2.68
+   "per_10k": 17.5,
+   "vs_average": 2.26
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 17.5,
-   "vs_average": 1.84
+   "per_10k": 16.4,
+   "vs_average": 1.78
   },
   {
    "topic": "Family and relationships",
-   "per_10k": 14.3,
-   "vs_average": 0.45
+   "per_10k": 14.9,
+   "vs_average": 0.48
   },
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 11.2,
-   "vs_average": 0.61
+   "per_10k": 13.8,
+   "vs_average": 0.75
   },
   {
    "topic": "Business and money",
-   "per_10k": 9.8,
-   "vs_average": 0.39
+   "per_10k": 13.4,
+   "vs_average": 0.54
   },
   {
    "topic": "Science",
-   "per_10k": 7.6,
-   "vs_average": 1.59
+   "per_10k": 6.8,
+   "vs_average": 1.33
   },
   {
    "topic": "Sports",
-   "per_10k": 5.9,
+   "per_10k": 5.8,
    "vs_average": 0.23
+  },
+  {
+   "topic": "Music",
+   "per_10k": 4.0,
+   "vs_average": 0.39
   },
   {
    "topic": "Technology and AI",
@@ -282,32 +287,40 @@
    "vs_average": 0.24
   },
   {
-   "topic": "Religion and spirituality",
-   "per_10k": 3.8,
-   "vs_average": 0.3
-  },
-  {
    "topic": "Crime and justice",
-   "per_10k": 3.6,
-   "vs_average": 0.36
+   "per_10k": 3.8,
+   "vs_average": 0.4
   },
   {
-   "topic": "Music",
-   "per_10k": 3.6,
-   "vs_average": 0.36
+   "topic": "Religion and spirituality",
+   "per_10k": 3.3,
+   "vs_average": 0.29
   },
   {
    "topic": "Politics and government",
-   "per_10k": 3.4,
-   "vs_average": 0.27
+   "per_10k": 3.1,
+   "vs_average": 0.25
   },
   {
    "topic": "Climate and environment",
    "per_10k": 2.9,
-   "vs_average": 0.87
+   "vs_average": 0.8
   }
  ],
  "episodes": [
+  {
+   "id": "9f8af0ebe697",
+   "title": "Star Wars Action Figures",
+   "date": "2026-12-22",
+   "link": "https://omny.fm/shows/stuff-you-should-know-1/star-wars-action-figures",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/661a80f9-f1d8-47fb-b208-b52700e8c366/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/661a80f9-f1d8-47fb-b208-b52700e8c366/transcript?format=WebVTT&t=1797862469",
+   "minutes": 50.0,
+   "words": 8557,
+   "wpm": 171.2,
+   "questions_per_100_sentences": 7.4,
+   "variety": 0.4501
+  },
   {
    "id": "45a0fbb94728",
    "title": "SYSK Warm and Fuzzy Playlist: How Tea Works",
@@ -424,19 +437,6 @@
    "wpm": 171.8,
    "questions_per_100_sentences": 9.8,
    "variety": 0.4383
-  },
-  {
-   "id": "3a6009b5c081",
-   "title": "SYSK Warm and Fuzzy Playlist: Dear Diary…",
-   "date": "2026-12-18",
-   "link": "https://omny.fm/shows/stuff-you-should-know-1/sysk-warm-and-fuzzy-playlist-dear-diary",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/58bb2e87-aa4e-4426-a421-b51a010abe7b/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/58bb2e87-aa4e-4426-a421-b51a010abe7b/transcript?format=WebVTT&t=1796747071",
-   "minutes": 47.9,
-   "words": 8121,
-   "wpm": 169.4,
-   "questions_per_100_sentences": 9.1,
-   "variety": 0.4619
   }
  ]
 }

@@ -1,53 +1,107 @@
 {
  "slug": "the-diary-of-a-ceo",
  "name": "The Diary of a CEO",
- "updated": "2026-12-18",
- "built": "2026-12-18",
+ "updated": "2026-12-22",
+ "built": "2026-12-22",
  "feed": "https://rss2.flightcast.com/xmsftuzjjykcmqwolaqn6mdn",
  "website": "https://steven.com/",
  "image": "https://assets.flightcast.com/workspaces/edpmsc3wdznn1aa2txug5e3p/podcasts/xmsftuzjjykcmqwolaqn6mdn/cs9v0tiwz4lv6yfo3vt6q6dx.png",
  "episodes_analyzed": 10,
- "first_episode": "2026-11-16",
- "latest_episode": "2026-12-17",
- "words_analyzed": 202614,
- "pace_wpm": 185.2,
+ "first_episode": "2026-11-19",
+ "latest_episode": "2026-12-21",
+ "words_analyzed": 205970,
+ "pace_wpm": 189.2,
  "minutes_median": 113.6,
  "questions_per_100_sentences": 11.7,
- "variety": 0.4471,
+ "variety": 0.4408,
  "signature_phrases": [
   {
    "phrase": "my life",
-   "count": 63,
+   "count": 69,
    "episodes": 9,
-   "z": 7.3,
+   "z": 8.85,
    "moments": [
     {
-     "episode": "96d49c4bc4dd",
+     "episode": "8f054d2e13e9",
      "at": 549,
      "quote": "I know this is an important part of my life."
     },
     {
-     "episode": "c8129957c667",
-     "at": 178,
-     "quote": "My obsession in my life is studying whether Jesus really lived and if indeed he lived, his claims and aims…"
+     "episode": "96d49c4bc4dd",
+     "at": 549,
+     "quote": "I know this is an important part of my life."
     }
    ]
   },
   {
-   "phrase": "united states",
-   "count": 58,
-   "episodes": 7,
-   "z": 6.52,
+   "phrase": "talked about",
+   "count": 83,
+   "episodes": 10,
+   "z": 7.47,
    "moments": [
     {
-     "episode": "b98de56cefb3",
-     "at": 3832,
-     "quote": "…Target whenever I drive past them here in the United States as well, because we're now stocked in Target, where…"
+     "episode": "8f054d2e13e9",
+     "at": 577,
+     "quote": "Because when you talked about that's abuse, that's mean, what I heard was this man has great empathy."
     },
     {
-     "episode": "7a2b2b7e885e",
-     "at": 1261,
-     "quote": "And I think the midterm elections in the United States in 2026 are already telling you that we've already hit…"
+     "episode": "96d49c4bc4dd",
+     "at": 577,
+     "quote": "Because when you talked about that's abuse, that's mean, what I heard was this man has great empathy."
+    }
+   ]
+  },
+  {
+   "phrase": "figure out",
+   "count": 56,
+   "episodes": 9,
+   "z": 6.71,
+   "moments": [
+    {
+     "episode": "8f054d2e13e9",
+     "at": 290,
+     "quote": "And how do you do the experiments so you figure out what you enjoy the most?"
+    },
+    {
+     "episode": "96d49c4bc4dd",
+     "at": 290,
+     "quote": "And how do you do the experiments so you figure out what you enjoy the most?"
+    }
+   ]
+  },
+  {
+   "phrase": "i was thinking",
+   "count": 32,
+   "episodes": 7,
+   "z": 6.7,
+   "moments": [
+    {
+     "episode": "8f054d2e13e9",
+     "at": 1777,
+     "quote": "I was thinking about the relationships as I thought about my fiance."
+    },
+    {
+     "episode": "96d49c4bc4dd",
+     "at": 1777,
+     "quote": "I was thinking about the relationships as I thought about my fiance."
+    }
+   ]
+  },
+  {
+   "phrase": "can help",
+   "count": 23,
+   "episodes": 9,
+   "z": 6.66,
+   "moments": [
+    {
+     "episode": "8f054d2e13e9",
+     "at": 5017,
+     "quote": "Because belief can help someone see what's possible, but it's the practical support that can help them take the next…"
+    },
+    {
+     "episode": "96d49c4bc4dd",
+     "at": 5017,
+     "quote": "Because belief can help someone see what's possible, but it's the practical support that can help them take the next…"
     }
    ]
   },
@@ -55,7 +109,7 @@
    "phrase": "ai companies",
    "count": 21,
    "episodes": 5,
-   "z": 6.43,
+   "z": 6.47,
    "moments": [
     {
      "episode": "7a2b2b7e885e",
@@ -70,164 +124,110 @@
    ]
   },
   {
-   "phrase": "can help",
-   "count": 22,
+   "phrase": "thinking about",
+   "count": 59,
    "episodes": 9,
-   "z": 6.15,
+   "z": 6.45,
    "moments": [
+    {
+     "episode": "8f054d2e13e9",
+     "at": 0,
+     "quote": "This time of year, I think everybody's thinking about how on January 1st, I have to become a new person."
+    },
     {
      "episode": "96d49c4bc4dd",
-     "at": 5017,
-     "quote": "Because belief can help someone see what's possible, but it's the practical support that can help them take the next…"
-    },
-    {
-     "episode": "c8129957c667",
-     "at": 6393,
-     "quote": "Because belief can help someone see what's possible, but it's the practical support that can help them take the next…"
-    }
-   ]
-  },
-  {
-   "phrase": "you believe",
-   "count": 22,
-   "episodes": 7,
-   "z": 6.15,
-   "moments": [
-    {
-     "episode": "c8129957c667",
-     "at": 149,
-     "quote": "…I believe, is one of the many reasons that you believe the story of Jesus and his resurrection is real,…"
-    },
-    {
-     "episode": "b98de56cefb3",
-     "at": 908,
-     "quote": "And if you believe, anything is possible in here."
-    }
-   ]
-  },
-  {
-   "phrase": "most important",
-   "count": 23,
-   "episodes": 9,
-   "z": 6.03,
-   "moments": [
-    {
-     "episode": "c8129957c667",
-     "at": 5997,
-     "quote": "I think is the most important because this is what all of the New Testament points to."
-    },
-    {
-     "episode": "b98de56cefb3",
-     "at": 3543,
-     "quote": "The most important thing is to get the people excited, to get the young generation excited about the sport."
+     "at": 0,
+     "quote": "This time of year, I think everybody's thinking about how on January 1st, I have to become a new person."
     }
    ]
   },
   {
    "phrase": "about ai",
-   "count": 19,
+   "count": 21,
    "episodes": 7,
-   "z": 5.86,
+   "z": 6.36,
    "moments": [
     {
-     "episode": "96d49c4bc4dd",
+     "episode": "8f054d2e13e9",
      "at": 6208,
      "quote": "How are you thinking about AI with all this stuff?"
     },
     {
-     "episode": "b98de56cefb3",
-     "at": 3057,
-     "quote": "Everybody is asking the same question about AI."
+     "episode": "96d49c4bc4dd",
+     "at": 6208,
+     "quote": "How are you thinking about AI with all this stuff?"
     }
    ]
   },
   {
-   "phrase": "data centers",
-   "count": 35,
-   "episodes": 4,
-   "z": 5.82,
+   "phrase": "i'll give",
+   "count": 24,
+   "episodes": 7,
+   "z": 6.2,
    "moments": [
+    {
+     "episode": "8f054d2e13e9",
+     "at": 869,
+     "quote": "I'll give you my example."
+    },
+    {
+     "episode": "96d49c4bc4dd",
+     "at": 869,
+     "quote": "I'll give you my example."
+    }
+   ]
+  },
+  {
+   "phrase": "most people",
+   "count": 34,
+   "episodes": 7,
+   "z": 6.07,
+   "moments": [
+    {
+     "episode": "8f054d2e13e9",
+     "at": 257,
+     "quote": "And so most people, when they do a New Year's resolution, they don't do an iterative process."
+    },
+    {
+     "episode": "96d49c4bc4dd",
+     "at": 257,
+     "quote": "And so most people, when they do a New Year's resolution, they don't do an iterative process."
+    }
+   ]
+  },
+  {
+   "phrase": "my fiance",
+   "count": 19,
+   "episodes": 5,
+   "z": 6.04,
+   "moments": [
+    {
+     "episode": "8f054d2e13e9",
+     "at": 1777,
+     "quote": "I was thinking about the relationships as I thought about my fiance."
+    },
+    {
+     "episode": "96d49c4bc4dd",
+     "at": 1777,
+     "quote": "I was thinking about the relationships as I thought about my fiance."
+    }
+   ]
+  },
+  {
+   "phrase": "united states",
+   "count": 56,
+   "episodes": 6,
+   "z": 5.97,
+   "moments": [
+    {
+     "episode": "b98de56cefb3",
+     "at": 3832,
+     "quote": "…Target whenever I drive past them here in the United States as well, because we're now stocked in Target, where…"
+    },
     {
      "episode": "7a2b2b7e885e",
-     "at": 509,
-     "quote": "Neoclouds are companies that buy these GPUs and build data centers."
-    },
-    {
-     "episode": "15b30c3bf61d",
-     "at": 1808,
-     "quote": "data centers, and we're going to fight very hard for the data centers because we're not going to let China,…"
-    }
-   ]
-  },
-  {
-   "phrase": "young people",
-   "count": 19,
-   "episodes": 6,
-   "z": 5.69,
-   "moments": [
-    {
-     "episode": "c8129957c667",
-     "at": 4993,
-     "quote": "Two young people with a passion for Jesus, a heart full of prayer, and a dream of what God might…"
-    },
-    {
-     "episode": "cfc4dd303e49",
-     "at": 4219,
-     "quote": "And I see young people sometimes making decisions and behaving in a way that I think this is going to…"
-    }
-   ]
-  },
-  {
-   "phrase": "what's called",
-   "count": 17,
-   "episodes": 4,
-   "z": 5.67,
-   "moments": [
-    {
-     "episode": "c8129957c667",
-     "at": 517,
-     "quote": "…by the way in your studio today we have what's called a facsimile of the great isaiah scroll only 49…"
-    },
-    {
-     "episode": "db034d0903f9",
-     "at": 1710,
-     "quote": "…we're working on all these companies, especially AI companies, are trying to find what's called Artificial General Intelligence, or AGI."
-    }
-   ]
-  },
-  {
-   "phrase": "figure out",
-   "count": 46,
-   "episodes": 9,
-   "z": 5.47,
-   "moments": [
-    {
-     "episode": "96d49c4bc4dd",
-     "at": 290,
-     "quote": "And how do you do the experiments so you figure out what you enjoy the most?"
-    },
-    {
-     "episode": "c8129957c667",
-     "at": 1591,
-     "quote": "But last week, I would have to go look at my calendar to figure out what happened."
-    }
-   ]
-  },
-  {
-   "phrase": "could take",
-   "count": 18,
-   "episodes": 10,
-   "z": 5.38,
-   "moments": [
-    {
-     "episode": "96d49c4bc4dd",
-     "at": 118,
-     "quote": "And I would be hugely grateful if you could take a minute on the app you're listening to this on…"
-    },
-    {
-     "episode": "c8129957c667",
-     "at": 131,
-     "quote": "And I would be hugely grateful if you could take a minute on the app you're listening to this on…"
+     "at": 1261,
+     "quote": "And I think the midterm elections in the United States in 2026 are already telling you that we've already hit…"
     }
    ]
   }
@@ -238,79 +238,92 @@
  "topics": [
   {
    "topic": "Business and money",
-   "per_10k": 58.2,
-   "vs_average": 2.34
+   "per_10k": 57.2,
+   "vs_average": 2.3
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 49.4,
-   "vs_average": 3.03
+   "per_10k": 48.1,
+   "vs_average": 2.98
   },
   {
    "topic": "Family and relationships",
-   "per_10k": 28.2,
-   "vs_average": 0.89
+   "per_10k": 29.0,
+   "vs_average": 0.93
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 24.2,
-   "vs_average": 1.92
+   "per_10k": 23.7,
+   "vs_average": 2.04
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 15.2,
-   "vs_average": 1.6
-  },
-  {
-   "topic": "Politics and government",
-   "per_10k": 11.2,
-   "vs_average": 0.87
-  },
-  {
-   "topic": "Movies, TV and entertainment",
-   "per_10k": 10.1,
-   "vs_average": 0.54
-  },
-  {
-   "topic": "Crime and justice",
-   "per_10k": 9.8,
-   "vs_average": 0.99
+   "per_10k": 14.6,
+   "vs_average": 1.58
   },
   {
    "topic": "Science",
-   "per_10k": 9.6,
-   "vs_average": 1.98
+   "per_10k": 10.7,
+   "vs_average": 2.11
+  },
+  {
+   "topic": "Movies, TV and entertainment",
+   "per_10k": 10.0,
+   "vs_average": 0.54
+  },
+  {
+   "topic": "Politics and government",
+   "per_10k": 9.8,
+   "vs_average": 0.77
   },
   {
    "topic": "History",
-   "per_10k": 8.1,
-   "vs_average": 1.11
-  },
-  {
-   "topic": "Sports",
-   "per_10k": 6.2,
-   "vs_average": 0.24
-  },
-  {
-   "topic": "Food and drink",
-   "per_10k": 3.6,
-   "vs_average": 0.35
-  },
-  {
-   "topic": "Climate and environment",
-   "per_10k": 3.3,
+   "per_10k": 7.7,
    "vs_average": 0.99
   },
   {
+   "topic": "Crime and justice",
+   "per_10k": 7.1,
+   "vs_average": 0.76
+  },
+  {
+   "topic": "Sports",
+   "per_10k": 5.7,
+   "vs_average": 0.23
+  },
+  {
+   "topic": "Climate and environment",
+   "per_10k": 3.5,
+   "vs_average": 0.96
+  },
+  {
+   "topic": "Food and drink",
+   "per_10k": 3.3,
+   "vs_average": 0.32
+  },
+  {
    "topic": "Music",
-   "per_10k": 0.8,
-   "vs_average": 0.08
+   "per_10k": 1.0,
+   "vs_average": 0.1
   }
  ],
  "episodes": [
   {
+   "id": "8f054d2e13e9",
+   "title": "Are You Wasting Time On The Wrong Business Idea? Here's How To Know",
+   "date": "2026-12-21",
+   "link": null,
+   "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01MA09227WSVH0KMER20RENNHW.mp3",
+   "transcript": "https://rss.flightcast.com/transcripts/01MA09227WSVH0KMER20RENNHW.vtt",
+   "minutes": 123.3,
+   "words": 23752,
+   "wpm": 192.6,
+   "questions_per_100_sentences": 11.7,
+   "variety": 0.4105
+  },
+  {
    "id": "96d49c4bc4dd",
-   "title": "Sam Altman's Coach: How Silicon Valley's Top Minds Actually Transform Themselves | Joe Hudson",
+   "title": "Coach To The World's Best CEOs: Your Brain Makes You Quit Your Goals, Here's The Fix! | Joe Hudson",
    "date": "2026-12-17",
    "link": null,
    "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M7TPJNK8WSX7Z4ZKN9BT99MR.mp3",
@@ -424,19 +437,6 @@
    "wpm": 185.9,
    "questions_per_100_sentences": 15.6,
    "variety": 0.4666
-  },
-  {
-   "id": "e5b86cd7cb00",
-   "title": "How Did Jensen Huang Fall For A Chinese Spy? | Ex-CIA Officer & Former Honeypot",
-   "date": "2026-11-16",
-   "link": null,
-   "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M765ZSNB27M9KYEYV98QHT3M.mp3",
-   "transcript": "https://rss.flightcast.com/transcripts/01M765ZSNB27M9KYEYV98QHT3M.vtt",
-   "minutes": 124.1,
-   "words": 20396,
-   "wpm": 164.4,
-   "questions_per_100_sentences": 15.3,
-   "variety": 0.4477
   }
  ]
 }

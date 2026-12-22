@@ -1,8 +1,8 @@
 {
  "slug": "the-bobby-bones-show",
  "name": "The Bobby Bones Show",
- "updated": "2026-12-18",
- "built": "2026-12-18",
+ "updated": "2026-12-22",
+ "built": "2026-12-22",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a4a372db-132b-4b16-8f9c-ae27017c48cd/473a2576-d031-4145-922c-ae27017c48d6/podcast.rss",
  "website": "https://www.iheart.com/podcast/139-bobby-bones-show-25100459/",
  "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a4a372db-132b-4b16-8f9c-ae27017c48cd/473a2576-d031-4145-922c-ae27017c48d6/image.jpg?t=1744354088&size=Large",
@@ -19,7 +19,7 @@
    "phrase": "merry christmas",
    "count": 91,
    "episodes": 7,
-   "z": 15.86,
+   "z": 16.46,
    "moments": [
     {
      "episode": "2c23b0cb1252",
@@ -37,7 +37,7 @@
    "phrase": "you guys",
    "count": 141,
    "episodes": 10,
-   "z": 12.23,
+   "z": 13.04,
    "moments": [
     {
      "episode": "2c23b0cb1252",
@@ -55,7 +55,7 @@
    "phrase": "my gosh",
    "count": 34,
    "episodes": 9,
-   "z": 9.49,
+   "z": 9.36,
    "moments": [
     {
      "episode": "2c23b0cb1252",
@@ -73,7 +73,7 @@
    "phrase": "that's cool",
    "count": 28,
    "episodes": 9,
-   "z": 9.24,
+   "z": 9.3,
    "moments": [
     {
      "episode": "2c23b0cb1252",
@@ -88,28 +88,10 @@
    ]
   },
   {
-   "phrase": "so cool",
-   "count": 23,
-   "episodes": 9,
-   "z": 8.14,
-   "moments": [
-    {
-     "episode": "2c23b0cb1252",
-     "at": 301,
-     "quote": "so cool. It was like a dream for me to"
-    },
-    {
-     "episode": "47c0af8306d9",
-     "at": 1404,
-     "quote": "That's so cool. That's what it's all about."
-    }
-   ]
-  },
-  {
    "phrase": "go ahead",
    "count": 39,
    "episodes": 10,
-   "z": 8.11,
+   "z": 8.25,
    "moments": [
     {
      "episode": "2c23b0cb1252",
@@ -120,6 +102,24 @@
      "episode": "47c0af8306d9",
      "at": 2591,
      "quote": "Go ahead."
+    }
+   ]
+  },
+  {
+   "phrase": "so cool",
+   "count": 23,
+   "episodes": 9,
+   "z": 8.15,
+   "moments": [
+    {
+     "episode": "2c23b0cb1252",
+     "at": 301,
+     "quote": "so cool. It was like a dream for me to"
+    },
+    {
+     "episode": "47c0af8306d9",
+     "at": 1404,
+     "quote": "That's so cool. That's what it's all about."
     }
    ]
   },
@@ -163,7 +163,7 @@
    "phrase": "good one",
    "count": 27,
    "episodes": 8,
-   "z": 7.42,
+   "z": 7.49,
    "moments": [
     {
      "episode": "2c23b0cb1252",
@@ -178,28 +178,10 @@
    ]
   },
   {
-   "phrase": "i thought",
-   "count": 83,
-   "episodes": 10,
-   "z": 7.36,
-   "moments": [
-    {
-     "episode": "2c23b0cb1252",
-     "at": 557,
-     "quote": "The Beaches, yeah. I thought one of them was a dude. No, no, no."
-    },
-    {
-     "episode": "47c0af8306d9",
-     "at": 343,
-     "quote": "I thought I was just forgetting. I wouldn't have known anyway."
-    }
-   ]
-  },
-  {
    "phrase": "my wife",
    "count": 31,
    "episodes": 9,
-   "z": 7.24,
+   "z": 7.37,
    "moments": [
     {
      "episode": "2c23b0cb1252",
@@ -217,7 +199,7 @@
    "phrase": "more time",
    "count": 19,
    "episodes": 5,
-   "z": 7.04,
+   "z": 7.17,
    "moments": [
     {
      "episode": "2251e0c53d1a",
@@ -230,6 +212,24 @@
      "quote": "I don't want to spend any more time getting to"
     }
    ]
+  },
+  {
+   "phrase": "i thought",
+   "count": 83,
+   "episodes": 10,
+   "z": 7.06,
+   "moments": [
+    {
+     "episode": "2c23b0cb1252",
+     "at": 557,
+     "quote": "The Beaches, yeah. I thought one of them was a dude. No, no, no."
+    },
+    {
+     "episode": "47c0af8306d9",
+     "at": 343,
+     "quote": "I thought I was just forgetting. I wouldn't have known anyway."
+    }
+   ]
   }
  ],
  "speakers": [],
@@ -239,17 +239,17 @@
   {
    "topic": "Family and relationships",
    "per_10k": 36.8,
-   "vs_average": 1.16
+   "vs_average": 1.18
   },
   {
    "topic": "Music",
    "per_10k": 25.7,
-   "vs_average": 2.6
+   "vs_average": 2.54
   },
   {
    "topic": "Movies, TV and entertainment",
    "per_10k": 24.1,
-   "vs_average": 1.31
+   "vs_average": 1.3
   },
   {
    "topic": "Business and money",
@@ -259,27 +259,27 @@
   {
    "topic": "Sports",
    "per_10k": 10.3,
-   "vs_average": 0.4
+   "vs_average": 0.41
   },
   {
    "topic": "Food and drink",
    "per_10k": 10.1,
-   "vs_average": 0.97
+   "vs_average": 1.0
   },
   {
    "topic": "Religion and spirituality",
    "per_10k": 8.5,
-   "vs_average": 0.68
+   "vs_average": 0.73
   },
   {
    "topic": "Health and medicine",
    "per_10k": 6.3,
-   "vs_average": 0.66
+   "vs_average": 0.68
   },
   {
    "topic": "Technology and AI",
    "per_10k": 5.8,
-   "vs_average": 0.35
+   "vs_average": 0.36
   },
   {
    "topic": "Politics and government",
@@ -289,22 +289,22 @@
   {
    "topic": "Crime and justice",
    "per_10k": 5.3,
-   "vs_average": 0.53
+   "vs_average": 0.56
   },
   {
    "topic": "History",
    "per_10k": 2.7,
-   "vs_average": 0.37
+   "vs_average": 0.35
   },
   {
    "topic": "Science",
    "per_10k": 1.6,
-   "vs_average": 0.32
+   "vs_average": 0.31
   },
   {
    "topic": "Climate and environment",
    "per_10k": 1.6,
-   "vs_average": 0.46
+   "vs_average": 0.43
   }
  ],
  "episodes": [

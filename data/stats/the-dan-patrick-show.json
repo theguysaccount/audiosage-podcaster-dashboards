@@ -1,233 +1,233 @@
 {
  "slug": "the-dan-patrick-show",
  "name": "The Dan Patrick Show",
- "updated": "2026-12-18",
- "built": "2026-12-18",
+ "updated": "2026-12-22",
+ "built": "2026-12-22",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/4818243e-950b-4fc4-8a22-ae320005bb09/podcast.rss",
  "website": "https://www.iheart.com/podcast/1119-the-dan-patrick-show-60330018/",
  "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/4818243e-950b-4fc4-8a22-ae320005bb09/image.jpg?t=1758907311&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-12-15",
- "latest_episode": "2026-12-18",
- "words_analyzed": 70607,
- "pace_wpm": 167.7,
- "minutes_median": 41.9,
+ "first_episode": "2026-12-16",
+ "latest_episode": "2026-12-21",
+ "words_analyzed": 70182,
+ "pace_wpm": 169.9,
+ "minutes_median": 41.6,
  "questions_per_100_sentences": 9.7,
- "variety": 0.4728,
+ "variety": 0.4713,
  "signature_phrases": [
   {
-   "phrase": "college football",
-   "count": 45,
-   "episodes": 9,
-   "z": 11.16,
-   "moments": [
-    {
-     "episode": "9c87b5d431fa",
-     "at": 731,
-     "quote": "So college football this weekend. And I'm not going to"
-    },
-    {
-     "episode": "d391088ade1b",
-     "at": 1033,
-     "quote": "out or is it a college football player? Does that"
-    }
-   ]
-  },
-  {
    "phrase": "coming up",
-   "count": 38,
+   "count": 44,
    "episodes": 10,
-   "z": 11.01,
+   "z": 12.31,
    "moments": [
     {
-     "episode": "4b95771c368e",
-     "at": 61,
-     "quote": "coming up tonight, Indiana at BYU. Now, there's a lot"
+     "episode": "b8b32b67a393",
+     "at": 98,
+     "quote": "It's you. And I'll have that for you coming up"
     },
     {
-     "episode": "9c87b5d431fa",
-     "at": 693,
-     "quote": "Indiana, BYU coming up tonight, and the point spread has"
+     "episode": "f28b109ba679",
+     "at": 100,
+     "quote": "I'll give that to you coming up in about 40,"
     }
    ]
   },
   {
-   "phrase": "texas tech",
-   "count": 46,
+   "phrase": "college football",
+   "count": 53,
    "episodes": 9,
-   "z": 10.26,
+   "z": 11.76,
    "moments": [
     {
-     "episode": "4b95771c368e",
-     "at": 429,
-     "quote": "and if Texas Tech wins the next game, the TRO"
+     "episode": "b8b32b67a393",
+     "at": 288,
+     "quote": "After round one of the college football playoff, taking Georgia"
     },
     {
-     "episode": "9c87b5d431fa",
-     "at": 709,
-     "quote": "Texas Tech, with their quarterback back, at least for now,"
+     "episode": "f28b109ba679",
+     "at": 360,
+     "quote": "go with hour two? We'll talk some college football with"
     }
    ]
   },
   {
    "phrase": "feels like",
-   "count": 42,
+   "count": 46,
    "episodes": 10,
-   "z": 9.95,
+   "z": 11.12,
    "moments": [
     {
-     "episode": "4b95771c368e",
-     "at": 296,
-     "quote": "what it feels like. And Mike Evans, when you see"
+     "episode": "b8b32b67a393",
+     "at": 67,
+     "quote": "So I walk in, and it feels like he's still here,"
     },
     {
-     "episode": "9c87b5d431fa",
-     "at": 363,
-     "quote": "Feels like it."
-    }
-   ]
-  },
-  {
-   "phrase": "phone calls",
-   "count": 24,
-   "episodes": 10,
-   "z": 9.77,
-   "moments": [
-    {
-     "episode": "4b95771c368e",
-     "at": 1928,
-     "quote": "Take a break. Phone calls coming up."
-    },
-    {
-     "episode": "9c87b5d431fa",
-     "at": 985,
-     "quote": "take a break. More phone calls coming up. We're back"
-    }
-   ]
-  },
-  {
-   "phrase": "it feels",
-   "count": 37,
-   "episodes": 10,
-   "z": 9.48,
-   "moments": [
-    {
-     "episode": "4b95771c368e",
-     "at": 296,
-     "quote": "what it feels like. And Mike Evans, when you see"
-    },
-    {
-     "episode": "9c87b5d431fa",
-     "at": 1532,
-     "quote": "I guess I didn't specify. It feels like cheating."
+     "episode": "f28b109ba679",
+     "at": 514,
+     "quote": "It still feels like people have questions, but he's played"
     }
    ]
   },
   {
    "phrase": "super bowl",
+   "count": 29,
+   "episodes": 9,
+   "z": 10.49,
+   "moments": [
+    {
+     "episode": "b8b32b67a393",
+     "at": 1805,
+     "quote": "Happy Monday, boys. Every day's a Super Bowl fritzy. Man,"
+    },
+    {
+     "episode": "f28b109ba679",
+     "at": 1064,
+     "quote": "the Super Bowl. Next time bring better weed."
+    }
+   ]
+  },
+  {
+   "phrase": "phone calls",
    "count": 25,
-   "episodes": 7,
-   "z": 9.42,
-   "moments": [
-    {
-     "episode": "4b95771c368e",
-     "at": 239,
-     "quote": "about this. The Niners are favored to win the Super Bowl."
-    },
-    {
-     "episode": "9c87b5d431fa",
-     "at": 252,
-     "quote": "Super Bowl odds, the Niners are the big favorites, followed"
-    }
-   ]
-  },
-  {
-   "phrase": "most valuable",
-   "count": 21,
-   "episodes": 7,
-   "z": 9.17,
-   "moments": [
-    {
-     "episode": "d391088ade1b",
-     "at": 4,
-     "quote": "Dylan, who would be your most valuable Danette?"
-    },
-    {
-     "episode": "11df0f3d8f21",
-     "at": 1549,
-     "quote": "most valuable Danette. Guaranteed at least one."
-    }
-   ]
-  },
-  {
-   "phrase": "me today",
-   "count": 20,
    "episodes": 10,
-   "z": 8.94,
+   "z": 10.09,
    "moments": [
     {
-     "episode": "4b95771c368e",
-     "at": 2086,
-     "quote": "What do you have for me today?"
+     "episode": "b8b32b67a393",
+     "at": 187,
+     "quote": "Tyler is sitting by. He'll take your phone calls. Best"
     },
     {
-     "episode": "9c87b5d431fa",
-     "at": 776,
-     "quote": "What do you have for me today?"
+     "episode": "f28b109ba679",
+     "at": 894,
+     "quote": "They won the game. All righty. Phone calls. We'll get"
+    }
+   ]
+  },
+  {
+   "phrase": "texas tech",
+   "count": 40,
+   "episodes": 9,
+   "z": 9.94,
+   "moments": [
+    {
+     "episode": "b8b32b67a393",
+     "at": 256,
+     "quote": "The old Texas Tech quarterback."
+    },
+    {
+     "episode": "f28b109ba679",
+     "at": 1234,
+     "quote": "Some college football. Texas Tech lost two games this season."
+    }
+   ]
+  },
+  {
+   "phrase": "christmas party",
+   "count": 22,
+   "episodes": 7,
+   "z": 9.36,
+   "moments": [
+    {
+     "episode": "b8b32b67a393",
+     "at": 4,
+     "quote": "Still coming out of the cobwebs of the Christmas party."
+    },
+    {
+     "episode": "f28b109ba679",
+     "at": 7,
+     "quote": "Fired up after the Christmas party. Todd in the back row."
     }
    ]
   },
   {
    "phrase": "take a break",
+   "count": 21,
+   "episodes": 10,
+   "z": 9.07,
+   "moments": [
+    {
+     "episode": "b8b32b67a393",
+     "at": 2024,
+     "quote": "take a break. More phone calls coming up. Up next, though,"
+    },
+    {
+     "episode": "f28b109ba679",
+     "at": 1151,
+     "quote": "Okay, let me take a break. Let me take a break."
+    }
+   ]
+  },
+  {
+   "phrase": "most valuable",
+   "count": 20,
+   "episodes": 8,
+   "z": 9.01,
+   "moments": [
+    {
+     "episode": "b8b32b67a393",
+     "at": 168,
+     "quote": "by the way, voting is open starting this morning. Most valuable,"
+    },
+    {
+     "episode": "f28b109ba679",
+     "at": 1217,
+     "quote": "You can vote. Most valuable, least valuable, Danette. Voting is"
+    }
+   ]
+  },
+  {
+   "phrase": "it feels",
+   "count": 34,
+   "episodes": 9,
+   "z": 8.92,
+   "moments": [
+    {
+     "episode": "b8b32b67a393",
+     "at": 67,
+     "quote": "So I walk in, and it feels like he's still here,"
+    },
+    {
+     "episode": "f28b109ba679",
+     "at": 581,
+     "quote": "It feels like they've kind of further cemented the MVP"
+    }
+   ]
+  },
+  {
+   "phrase": "he goes",
+   "count": 30,
+   "episodes": 9,
+   "z": 8.66,
+   "moments": [
+    {
+     "episode": "b8b32b67a393",
+     "at": 60,
+     "quote": "He goes, Lil Wayne didn't know where to put the"
+    },
+    {
+     "episode": "f28b109ba679",
+     "at": 29,
+     "quote": "who is he goes, Lil Wayne is his security. You know,"
+    }
+   ]
+  },
+  {
+   "phrase": "me today",
    "count": 18,
    "episodes": 9,
-   "z": 8.22,
+   "z": 8.52,
    "moments": [
     {
-     "episode": "4b95771c368e",
-     "at": 1031,
-     "quote": "Let me take a break. You know, that's on me."
+     "episode": "b8b32b67a393",
+     "at": 1297,
+     "quote": "Hi, Cody. What do you have for me today?"
     },
     {
-     "episode": "9c87b5d431fa",
-     "at": 985,
-     "quote": "take a break. More phone calls coming up. We're back"
-    }
-   ]
-  },
-  {
-   "phrase": "big day",
-   "count": 22,
-   "episodes": 7,
-   "z": 7.17,
-   "moments": [
-    {
-     "episode": "4b95771c368e",
-     "at": 2308,
-     "quote": "And then big day Ray, who produces the gambling podcast"
-    },
-    {
-     "episode": "d391088ade1b",
-     "at": 30,
-     "quote": "All right. Big Day Ray."
-    }
-   ]
-  },
-  {
-   "phrase": "trading cards",
-   "count": 13,
-   "episodes": 8,
-   "z": 7.07,
-   "moments": [
-    {
-     "episode": "4b95771c368e",
-     "at": 30,
-     "quote": "official trading cards of the program. First Hour brought to"
-    },
-    {
-     "episode": "9c87b5d431fa",
-     "at": 1244,
-     "quote": "the official trading cards of the program. We'll have the"
+     "episode": "74eeda237bb3",
+     "at": 755,
+     "quote": "have for me today? Hey, how are you doing today?"
     }
    ]
   }
@@ -238,76 +238,115 @@
  "topics": [
   {
    "topic": "Sports",
-   "per_10k": 173.1,
-   "vs_average": 6.81
+   "per_10k": 165.4,
+   "vs_average": 6.65
   },
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 27.9,
-   "vs_average": 1.51
+   "per_10k": 26.8,
+   "vs_average": 1.44
   },
   {
    "topic": "Business and money",
-   "per_10k": 20.1,
-   "vs_average": 0.81
-  },
-  {
-   "topic": "Technology and AI",
-   "per_10k": 16.3,
-   "vs_average": 1.0
+   "per_10k": 19.9,
+   "vs_average": 0.8
   },
   {
    "topic": "Family and relationships",
-   "per_10k": 15.3,
-   "vs_average": 0.48
+   "per_10k": 16.4,
+   "vs_average": 0.52
+  },
+  {
+   "topic": "Technology and AI",
+   "per_10k": 15.0,
+   "vs_average": 0.93
   },
   {
    "topic": "Music",
-   "per_10k": 11.9,
-   "vs_average": 1.2
+   "per_10k": 13.8,
+   "vs_average": 1.36
   },
   {
    "topic": "Food and drink",
-   "per_10k": 7.5,
-   "vs_average": 0.72
+   "per_10k": 6.8,
+   "vs_average": 0.68
   },
   {
    "topic": "Politics and government",
-   "per_10k": 5.4,
-   "vs_average": 0.42
-  },
-  {
-   "topic": "Health and medicine",
-   "per_10k": 4.0,
-   "vs_average": 0.42
+   "per_10k": 6.0,
+   "vs_average": 0.47
   },
   {
    "topic": "History",
-   "per_10k": 3.5,
-   "vs_average": 0.48
+   "per_10k": 3.6,
+   "vs_average": 0.46
   },
   {
-   "topic": "Crime and justice",
-   "per_10k": 2.8,
-   "vs_average": 0.29
+   "topic": "Health and medicine",
+   "per_10k": 3.1,
+   "vs_average": 0.34
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 1.4,
-   "vs_average": 0.11
+   "per_10k": 3.1,
+   "vs_average": 0.27
+  },
+  {
+   "topic": "Crime and justice",
+   "per_10k": 2.3,
+   "vs_average": 0.24
   },
   {
    "topic": "Climate and environment",
    "per_10k": 1.0,
-   "vs_average": 0.3
+   "vs_average": 0.27
   },
   {
    "topic": "Science",
-   "per_10k": 0.7,
-   "vs_average": 0.15
+   "per_10k": 0.6,
+   "vs_average": 0.11
   }
  ],
  "episodes": [
+  {
+   "id": "b8b32b67a393",
+   "title": "Hour 1 – Christmas Party Recap, NFL Sunday Reaction",
+   "date": "2026-12-21",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-1-christmas-party-recap-nfl-sunday-reaction",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/2392ede1-7497-4fbf-a71a-b52701178209/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/2392ede1-7497-4fbf-a71a-b52701178209/transcript?format=WebVTT&t=1797872787",
+   "minutes": 41.5,
+   "words": 7087,
+   "wpm": 170.9,
+   "questions_per_100_sentences": 5.9,
+   "variety": 0.4686
+  },
+  {
+   "id": "f28b109ba679",
+   "title": "Hour 2 – Aaron Rodgers Said the Quiet Part Out Loud, Rick Neuheisel",
+   "date": "2026-12-21",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-2-aaron-rodgers-said-the-quiet-part-out-loud-rick-neuheisel",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/35ac72b6-406a-4e03-8ec0-b52701195c3a/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/35ac72b6-406a-4e03-8ec0-b52701195c3a/transcript?format=WebVTT&t=1797872867",
+   "minutes": 40.9,
+   "words": 6955,
+   "wpm": 169.9,
+   "questions_per_100_sentences": 8.3,
+   "variety": 0.4714
+  },
+  {
+   "id": "74eeda237bb3",
+   "title": "Hour 3 – Going to the Game, Steve Young",
+   "date": "2026-12-21",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-3-going-to-the-game-steve-young",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/1f3ac013-8de1-4279-afda-b527011b7a18/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/1f3ac013-8de1-4279-afda-b527011b7a18/transcript?format=WebVTT&t=1797873387",
+   "minutes": 41.4,
+   "words": 7200,
+   "wpm": 174.0,
+   "questions_per_100_sentences": 10.5,
+   "variety": 0.4572
+  },
   {
    "id": "4b95771c368e",
    "title": "Hour 1 – Thomas Castellanos Can Play, Joe Thomas",
@@ -398,45 +437,6 @@
    "wpm": 166.0,
    "questions_per_100_sentences": 8.6,
    "variety": 0.4821
-  },
-  {
-   "id": "b2db9c67d31b",
-   "title": "Hour 2 – T-Ball Rules, Dan Orlovsky",
-   "date": "2026-12-16",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-2-t-ball-rules-dan-orlovsky",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/58c800cd-2be3-4803-9b92-b522011c886a/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/58c800cd-2be3-4803-9b92-b522011c886a/transcript?format=WebVTT&t=1797441645",
-   "minutes": 41.8,
-   "words": 7079,
-   "wpm": 169.3,
-   "questions_per_100_sentences": 8.0,
-   "variety": 0.4663
-  },
-  {
-   "id": "a221aae5d543",
-   "title": "Hour 3 – Red Raiders Forfeit?, Albert Breer",
-   "date": "2026-12-16",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-3-red-raiders-forfeit-albert-breer",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/e698dfcf-d679-4171-8f55-b522011d69a8/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/e698dfcf-d679-4171-8f55-b522011d69a8/transcript?format=WebVTT&t=1797441780",
-   "minutes": 42.1,
-   "words": 7647,
-   "wpm": 181.7,
-   "questions_per_100_sentences": 11.3,
-   "variety": 0.476
-  },
-  {
-   "id": "7730c2a0b1e5",
-   "title": "Hour 1 – LeBron Could Use Anthony Davis, DK Metcalf Needs to Be Better",
-   "date": "2026-12-15",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-1-lebron-could-use-anthony-davis-dk-metcalf-needs-to-be-better",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/f5608d88-abe8-4eaf-91a4-b52101186413/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/f5608d88-abe8-4eaf-91a4-b52101186413/transcript?format=WebVTT&t=1797354330",
-   "minutes": 42.3,
-   "words": 6941,
-   "wpm": 164.3,
-   "questions_per_100_sentences": 9.3,
-   "variety": 0.4694
   }
  ]
 }

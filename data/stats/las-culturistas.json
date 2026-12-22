@@ -1,71 +1,53 @@
 {
  "slug": "las-culturistas",
  "name": "Las Culturistas",
- "updated": "2026-12-18",
- "built": "2026-12-18",
+ "updated": "2026-12-22",
+ "built": "2026-12-22",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/935c500f-8bb0-436b-ba7f-ae2700391b49/podcast.rss",
  "website": "https://twitter.com/LasCulturistas",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/image.jpg?t=1794944259&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-10-28",
- "latest_episode": "2026-12-16",
- "words_analyzed": 158210,
- "pace_wpm": 187.4,
- "minutes_median": 84.6,
+ "first_episode": "2026-11-04",
+ "latest_episode": "2026-12-18",
+ "words_analyzed": 150029,
+ "pace_wpm": 180.2,
+ "minutes_median": 83.3,
  "questions_per_100_sentences": 9.1,
- "variety": 0.4185,
+ "variety": 0.4194,
  "signature_phrases": [
   {
    "phrase": "oh my god",
-   "count": 120,
+   "count": 115,
    "episodes": 10,
-   "z": 13.42,
+   "z": 13.62,
    "moments": [
+    {
+     "episode": "9cc321586bcd",
+     "at": 269,
+     "quote": "Oh my god I love him and how different it"
+    },
     {
      "episode": "dbc2f3f61a75",
      "at": 178,
      "quote": "Oh, my God. Patti Wood."
-    },
-    {
-     "episode": "a880922fe96d",
-     "at": 471,
-     "quote": "Oh, my god."
     }
    ]
   },
   {
    "phrase": "feel like",
-   "count": 155,
+   "count": 144,
    "episodes": 10,
-   "z": 12.18,
+   "z": 11.78,
    "moments": [
+    {
+     "episode": "9cc321586bcd",
+     "at": 136,
+     "quote": "And I feel like she, she can have chemistry with"
+    },
     {
      "episode": "dbc2f3f61a75",
      "at": 449,
      "quote": "And I feel like you dated Arnold for six years."
-    },
-    {
-     "episode": "a880922fe96d",
-     "at": 319,
-     "quote": "I feel like is like we can actually kind of"
-    }
-   ]
-  },
-  {
-   "phrase": "you guys",
-   "count": 162,
-   "episodes": 10,
-   "z": 11.9,
-   "moments": [
-    {
-     "episode": "dbc2f3f61a75",
-     "at": 439,
-     "quote": "Can I ask you guys a question? Have you noticed"
-    },
-    {
-     "episode": "a880922fe96d",
-     "at": 5055,
-     "quote": "Hannah, Julian, go to bed. I love you guys. Good night."
     }
    ]
   },
@@ -73,61 +55,97 @@
    "phrase": "so funny",
    "count": 39,
    "episodes": 10,
-   "z": 8.96,
+   "z": 9.34,
    "moments": [
+    {
+     "episode": "9cc321586bcd",
+     "at": 1852,
+     "quote": "so funny."
+    },
     {
      "episode": "dbc2f3f61a75",
      "at": 4684,
      "quote": "Yeah, I've seen it. She's so funny. She handles it"
+    }
+   ]
+  },
+  {
+   "phrase": "you guys",
+   "count": 125,
+   "episodes": 10,
+   "z": 8.94,
+   "moments": [
+    {
+     "episode": "9cc321586bcd",
+     "at": 1014,
+     "quote": "Trevor, come on, you guys."
     },
     {
-     "episode": "a880922fe96d",
-     "at": 272,
-     "quote": "to the Golden Globes. It's so funny."
+     "episode": "dbc2f3f61a75",
+     "at": 439,
+     "quote": "Can I ask you guys a question? Have you noticed"
     }
    ]
   },
   {
    "phrase": "i loved",
-   "count": 32,
+   "count": 30,
    "episodes": 8,
-   "z": 8.59,
+   "z": 8.43,
    "moments": [
+    {
+     "episode": "9cc321586bcd",
+     "at": 1058,
+     "quote": "It's Gaga. Yeah. And screaming. And I loved the universality"
+    },
     {
      "episode": "a880922fe96d",
      "at": 1230,
      "quote": "I loved it."
-    },
-    {
-     "episode": "57468bc8e80a",
-     "at": 220,
-     "quote": "Anton going. I loved Easy A."
     }
    ]
   },
   {
    "phrase": "time it's",
-   "count": 30,
+   "count": 28,
    "episodes": 9,
-   "z": 8.54,
+   "z": 8.43,
    "moments": [
     {
-     "episode": "dbc2f3f61a75",
+     "episode": "9cc321586bcd",
      "at": 3,
      "quote": "my tour for a last time. This time it's really"
     },
     {
-     "episode": "a880922fe96d",
-     "at": 7,
-     "quote": "my tour. This time, it's really Christmas. I am hitting"
+     "episode": "dbc2f3f61a75",
+     "at": 3,
+     "quote": "my tour for a last time. This time it's really"
+    }
+   ]
+  },
+  {
+   "phrase": "i will say",
+   "count": 29,
+   "episodes": 8,
+   "z": 7.2,
+   "moments": [
+    {
+     "episode": "9cc321586bcd",
+     "at": 1047,
+     "quote": "Oh, well, I will say I watched about 500 Instagram"
+    },
+    {
+     "episode": "dbc2f3f61a75",
+     "at": 2210,
+     "quote": "You know, I will say, as someone who tries to"
     }
    ]
   },
   {
    "phrase": "one minute",
-   "count": 23,
-   "episodes": 9,
-   "z": 7.67,
+   "count": 19,
+   "episodes": 8,
+   "z": 7.15,
    "moments": [
     {
      "episode": "dbc2f3f61a75",
@@ -142,28 +160,10 @@
    ]
   },
   {
-   "phrase": "so honey",
-   "count": 118,
-   "episodes": 9,
-   "z": 7.23,
-   "moments": [
-    {
-     "episode": "dbc2f3f61a75",
-     "at": 2236,
-     "quote": "don't think so, honey, but I don't want my, I"
-    },
-    {
-     "episode": "57468bc8e80a",
-     "at": 2444,
-     "quote": "He said something he did. I don't think so. Honey"
-    }
-   ]
-  },
-  {
    "phrase": "you heard",
-   "count": 27,
-   "episodes": 9,
-   "z": 7.22,
+   "count": 24,
+   "episodes": 8,
+   "z": 7.09,
    "moments": [
     {
      "episode": "a880922fe96d",
@@ -178,28 +178,46 @@
    ]
   },
   {
-   "phrase": "so good",
-   "count": 34,
-   "episodes": 9,
-   "z": 6.91,
+   "phrase": "so honey",
+   "count": 107,
+   "episodes": 8,
+   "z": 6.95,
    "moments": [
     {
      "episode": "dbc2f3f61a75",
-     "at": 5103,
-     "quote": "Well, it's so good."
+     "at": 2236,
+     "quote": "don't think so, honey, but I don't want my, I"
     },
     {
-     "episode": "a880922fe96d",
-     "at": 2368,
-     "quote": "so good to me, and they have really navigated the"
+     "episode": "57468bc8e80a",
+     "at": 2444,
+     "quote": "He said something he did. I don't think so. Honey"
+    }
+   ]
+  },
+  {
+   "phrase": "thank god",
+   "count": 20,
+   "episodes": 9,
+   "z": 6.62,
+   "moments": [
+    {
+     "episode": "9cc321586bcd",
+     "at": 333,
+     "quote": "Oh, thank God."
+    },
+    {
+     "episode": "dbc2f3f61a75",
+     "at": 969,
+     "quote": "Thank God, finally. Hashtag culture mentioned."
     }
    ]
   },
   {
    "phrase": "world tour",
-   "count": 19,
-   "episodes": 8,
-   "z": 6.67,
+   "count": 17,
+   "episodes": 7,
+   "z": 6.53,
    "moments": [
     {
      "episode": "a880922fe96d",
@@ -212,24 +230,6 @@
      "quote": "It's a world tour. Say it with me. Harry Styles,"
     }
    ]
-  },
-  {
-   "phrase": "i will say",
-   "count": 27,
-   "episodes": 8,
-   "z": 6.46,
-   "moments": [
-    {
-     "episode": "dbc2f3f61a75",
-     "at": 2210,
-     "quote": "You know, I will say, as someone who tries to"
-    },
-    {
-     "episode": "a880922fe96d",
-     "at": 49,
-     "quote": "specific to you. I will say I will go Countdown."
-    }
-   ]
   }
  ],
  "speakers": [],
@@ -238,76 +238,89 @@
  "topics": [
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 36.7,
-   "vs_average": 1.98
+   "per_10k": 37.0,
+   "vs_average": 1.99
   },
   {
    "topic": "Family and relationships",
-   "per_10k": 21.8,
+   "per_10k": 21.1,
    "vs_average": 0.68
   },
   {
    "topic": "Music",
-   "per_10k": 17.6,
-   "vs_average": 1.78
+   "per_10k": 16.9,
+   "vs_average": 1.67
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 13.8,
-   "vs_average": 1.1
-  },
-  {
-   "topic": "Health and medicine",
-   "per_10k": 9.2,
-   "vs_average": 0.97
+   "per_10k": 13.7,
+   "vs_average": 1.17
   },
   {
    "topic": "Sports",
-   "per_10k": 8.9,
-   "vs_average": 0.35
+   "per_10k": 11.3,
+   "vs_average": 0.46
+  },
+  {
+   "topic": "Health and medicine",
+   "per_10k": 9.4,
+   "vs_average": 1.02
   },
   {
    "topic": "Politics and government",
-   "per_10k": 8.5,
-   "vs_average": 0.66
+   "per_10k": 9.4,
+   "vs_average": 0.74
   },
   {
    "topic": "Food and drink",
-   "per_10k": 8.3,
-   "vs_average": 0.81
-  },
-  {
-   "topic": "Business and money",
-   "per_10k": 5.9,
-   "vs_average": 0.24
+   "per_10k": 7.1,
+   "vs_average": 0.71
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 5.8,
-   "vs_average": 0.36
+   "per_10k": 6.3,
+   "vs_average": 0.39
+  },
+  {
+   "topic": "Business and money",
+   "per_10k": 5.3,
+   "vs_average": 0.21
   },
   {
    "topic": "History",
-   "per_10k": 3.0,
-   "vs_average": 0.41
+   "per_10k": 4.0,
+   "vs_average": 0.52
   },
   {
    "topic": "Crime and justice",
-   "per_10k": 2.7,
-   "vs_average": 0.27
+   "per_10k": 2.6,
+   "vs_average": 0.28
   },
   {
    "topic": "Climate and environment",
-   "per_10k": 1.9,
-   "vs_average": 0.57
+   "per_10k": 2.3,
+   "vs_average": 0.62
   },
   {
    "topic": "Science",
-   "per_10k": 1.5,
-   "vs_average": 0.3
+   "per_10k": 2.1,
+   "vs_average": 0.41
   }
  ],
  "episodes": [
+  {
+   "id": "9cc321586bcd",
+   "title": "\"GYARADOS ERA\" (w/ Matt + Bowen)",
+   "date": "2026-12-18",
+   "link": "https://omny.fm/shows/las-culturistas-with-matt-rogers-and-bowen-yang/gyarados-era-w-matt-bowen",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/3def1fc6-a173-43c5-b342-b522011627d0/audio.mp3?utm_source=Podcast&in_playlist=935c500f-8bb0-436b-ba7f-ae2700391b49",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/3def1fc6-a173-43c5-b342-b522011627d0/transcript?format=WebVTT&t=1797539016",
+   "minutes": 74.5,
+   "words": 13329,
+   "wpm": 179.0,
+   "questions_per_100_sentences": 6.3,
+   "variety": 0.4302
+  },
   {
    "id": "dbc2f3f61a75",
    "title": "\"The Christmas Episode\" (w/ Patti Harrison)",
@@ -424,19 +437,6 @@
    "wpm": 206.1,
    "questions_per_100_sentences": 10.8,
    "variety": 0.4005
-  },
-  {
-   "id": "3d12973b8c30",
-   "title": "\"Them With a Heart of Who\" (w/ Bobby Finger + Lindsey Weber)",
-   "date": "2026-10-28",
-   "link": "https://omny.fm/shows/las-culturistas-with-matt-rogers-and-bowen-yang/them-with-a-heart-of-who-w-bobby-finger-lindsey-weber",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/6118e568-9268-48b8-b756-b4e9016c206b/audio.mp3?utm_source=Podcast&in_playlist=935c500f-8bb0-436b-ba7f-ae2700391b49",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/6118e568-9268-48b8-b756-b4e9016c206b/transcript?format=WebVTT&t=1793134411",
-   "minutes": 107.4,
-   "words": 21510,
-   "wpm": 200.3,
-   "questions_per_100_sentences": 8.4,
-   "variety": 0.4169
   }
  ]
 }

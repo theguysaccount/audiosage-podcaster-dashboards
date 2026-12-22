@@ -1,8 +1,8 @@
 {
  "slug": "my-favorite-murder",
  "name": "My Favorite Murder",
- "updated": "2026-12-18",
- "built": "2026-12-18",
+ "updated": "2026-12-22",
+ "built": "2026-12-22",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/f450d41f-16bc-4ecd-8f6c-b24c004796e2/podcast.rss",
  "website": "https://www.myfavoritemurder.com/",
  "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/f450d41f-16bc-4ecd-8f6c-b24c004796e2/image.jpg?t=1738339997&size=Large",
@@ -19,7 +19,7 @@
    "phrase": "my favorite",
    "count": 57,
    "episodes": 10,
-   "z": 12.74,
+   "z": 12.91,
    "moments": [
     {
      "episode": "6854f0449914",
@@ -34,28 +34,10 @@
    ]
   },
   {
-   "phrase": "end quote",
-   "count": 19,
-   "episodes": 5,
-   "z": 8.47,
-   "moments": [
-    {
-     "episode": "6854f0449914",
-     "at": 499,
-     "quote": "I was seized with shaking excitement. End quote. This is"
-    },
-    {
-     "episode": "a98eb4198508",
-     "at": 1102,
-     "quote": "is a holdup, end quote, and orders everyone to lie"
-    }
-   ]
-  },
-  {
    "phrase": "exactly right",
    "count": 19,
    "episodes": 10,
-   "z": 8.42,
+   "z": 8.39,
    "moments": [
     {
      "episode": "6854f0449914",
@@ -73,7 +55,7 @@
    "phrase": "holy shit",
    "count": 18,
    "episodes": 9,
-   "z": 8.26,
+   "z": 8.31,
    "moments": [
     {
      "episode": "6854f0449914",
@@ -88,10 +70,28 @@
    ]
   },
   {
+   "phrase": "end quote",
+   "count": 19,
+   "episodes": 5,
+   "z": 8.18,
+   "moments": [
+    {
+     "episode": "6854f0449914",
+     "at": 499,
+     "quote": "I was seized with shaking excitement. End quote. This is"
+    },
+    {
+     "episode": "a98eb4198508",
+     "at": 1102,
+     "quote": "is a holdup, end quote, and orders everyone to lie"
+    }
+   ]
+  },
+  {
    "phrase": "my sister",
    "count": 16,
    "episodes": 6,
-   "z": 6.84,
+   "z": 7.09,
    "moments": [
     {
      "episode": "fd57cfadfbea",
@@ -109,7 +109,7 @@
    "phrase": "my grandma",
    "count": 12,
    "episodes": 5,
-   "z": 6.66,
+   "z": 6.7,
    "moments": [
     {
      "episode": "a98eb4198508",
@@ -124,28 +124,10 @@
    ]
   },
   {
-   "phrase": "subject line",
-   "count": 15,
-   "episodes": 5,
-   "z": 6.32,
-   "moments": [
-    {
-     "episode": "fd57cfadfbea",
-     "at": 28,
-     "quote": "The subject line of this email is, holiday hometowns, the Tonys."
-    },
-    {
-     "episode": "dc67b7f38a52",
-     "at": 28,
-     "quote": "The subject line of this, first job, worst job."
-    }
-   ]
-  },
-  {
    "phrase": "oh my god",
    "count": 49,
    "episodes": 10,
-   "z": 6.31,
+   "z": 6.61,
    "moments": [
     {
      "episode": "6854f0449914",
@@ -163,7 +145,7 @@
    "phrase": "do you want",
    "count": 23,
    "episodes": 10,
-   "z": 6.28,
+   "z": 6.4,
    "moments": [
     {
      "episode": "6854f0449914",
@@ -178,10 +160,28 @@
    ]
   },
   {
+   "phrase": "subject line",
+   "count": 15,
+   "episodes": 5,
+   "z": 6.35,
+   "moments": [
+    {
+     "episode": "fd57cfadfbea",
+     "at": 28,
+     "quote": "The subject line of this email is, holiday hometowns, the Tonys."
+    },
+    {
+     "episode": "dc67b7f38a52",
+     "at": 28,
+     "quote": "The subject line of this, first job, worst job."
+    }
+   ]
+  },
+  {
    "phrase": "your list",
    "count": 11,
    "episodes": 10,
-   "z": 6.12,
+   "z": 6.15,
    "moments": [
     {
      "episode": "6854f0449914",
@@ -196,28 +196,10 @@
    ]
   },
   {
-   "phrase": "says quote",
-   "count": 12,
-   "episodes": 6,
-   "z": 5.91,
-   "moments": [
-    {
-     "episode": "6854f0449914",
-     "at": 1775,
-     "quote": "though there's still a lot of public clamor, Ian says, quote,"
-    },
-    {
-     "episode": "a98eb4198508",
-     "at": 1099,
-     "quote": "wearing stockings over their faces. The Santa says, quote, this"
-    }
-   ]
-  },
-  {
    "phrase": "thumbs up",
    "count": 10,
    "episodes": 10,
-   "z": 5.91,
+   "z": 5.93,
    "moments": [
     {
      "episode": "6854f0449914",
@@ -230,6 +212,24 @@
      "quote": "the double thumbs up button. Goodbye."
     }
    ]
+  },
+  {
+   "phrase": "says quote",
+   "count": 12,
+   "episodes": 6,
+   "z": 5.93,
+   "moments": [
+    {
+     "episode": "6854f0449914",
+     "at": 1775,
+     "quote": "though there's still a lot of public clamor, Ian says, quote,"
+    },
+    {
+     "episode": "a98eb4198508",
+     "at": 1099,
+     "quote": "wearing stockings over their faces. The Santa says, quote, this"
+    }
+   ]
   }
  ],
  "speakers": [],
@@ -239,17 +239,17 @@
   {
    "topic": "Family and relationships",
    "per_10k": 51.5,
-   "vs_average": 1.62
+   "vs_average": 1.65
   },
   {
    "topic": "Crime and justice",
    "per_10k": 34.5,
-   "vs_average": 3.5
+   "vs_average": 3.68
   },
   {
    "topic": "Food and drink",
    "per_10k": 25.1,
-   "vs_average": 2.43
+   "vs_average": 2.5
   },
   {
    "topic": "Movies, TV and entertainment",
@@ -264,37 +264,37 @@
   {
    "topic": "Religion and spirituality",
    "per_10k": 14.3,
-   "vs_average": 1.13
+   "vs_average": 1.23
   },
   {
    "topic": "Health and medicine",
    "per_10k": 12.6,
-   "vs_average": 1.33
+   "vs_average": 1.36
   },
   {
    "topic": "History",
    "per_10k": 9.0,
-   "vs_average": 1.22
+   "vs_average": 1.16
   },
   {
    "topic": "Politics and government",
    "per_10k": 6.7,
-   "vs_average": 0.52
+   "vs_average": 0.53
   },
   {
    "topic": "Sports",
    "per_10k": 5.9,
-   "vs_average": 0.23
+   "vs_average": 0.24
   },
   {
    "topic": "Science",
    "per_10k": 5.7,
-   "vs_average": 1.19
+   "vs_average": 1.13
   },
   {
    "topic": "Music",
    "per_10k": 4.4,
-   "vs_average": 0.45
+   "vs_average": 0.44
   },
   {
    "topic": "Technology and AI",
@@ -304,7 +304,7 @@
   {
    "topic": "Climate and environment",
    "per_10k": 0.4,
-   "vs_average": 0.12
+   "vs_average": 0.11
   }
  ],
  "episodes": [
