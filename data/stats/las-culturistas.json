@@ -1,8 +1,8 @@
 {
  "slug": "las-culturistas",
  "name": "Las Culturistas",
- "updated": "2026-12-22",
- "built": "2026-12-22",
+ "updated": "2026-12-25",
+ "built": "2026-12-25",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/935c500f-8bb0-436b-ba7f-ae2700391b49/podcast.rss",
  "website": "https://twitter.com/LasCulturistas",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/f6816727-c503-47ac-a7ac-ae2700391b1e/image.jpg?t=1794944259&size=Large",
@@ -19,7 +19,7 @@
    "phrase": "oh my god",
    "count": 115,
    "episodes": 10,
-   "z": 13.62,
+   "z": 13.89,
    "moments": [
     {
      "episode": "9cc321586bcd",
@@ -37,7 +37,7 @@
    "phrase": "feel like",
    "count": 144,
    "episodes": 10,
-   "z": 11.78,
+   "z": 11.36,
    "moments": [
     {
      "episode": "9cc321586bcd",
@@ -55,7 +55,7 @@
    "phrase": "so funny",
    "count": 39,
    "episodes": 10,
-   "z": 9.34,
+   "z": 9.26,
    "moments": [
     {
      "episode": "9cc321586bcd",
@@ -70,10 +70,28 @@
    ]
   },
   {
+   "phrase": "time it's",
+   "count": 28,
+   "episodes": 9,
+   "z": 8.74,
+   "moments": [
+    {
+     "episode": "9cc321586bcd",
+     "at": 3,
+     "quote": "my tour for a last time. This time it's really"
+    },
+    {
+     "episode": "dbc2f3f61a75",
+     "at": 3,
+     "quote": "my tour for a last time. This time it's really"
+    }
+   ]
+  },
+  {
    "phrase": "you guys",
    "count": 125,
    "episodes": 10,
-   "z": 8.94,
+   "z": 8.39,
    "moments": [
     {
      "episode": "9cc321586bcd",
@@ -91,7 +109,7 @@
    "phrase": "i loved",
    "count": 30,
    "episodes": 8,
-   "z": 8.43,
+   "z": 8.33,
    "moments": [
     {
      "episode": "9cc321586bcd",
@@ -106,46 +124,10 @@
    ]
   },
   {
-   "phrase": "time it's",
-   "count": 28,
-   "episodes": 9,
-   "z": 8.43,
-   "moments": [
-    {
-     "episode": "9cc321586bcd",
-     "at": 3,
-     "quote": "my tour for a last time. This time it's really"
-    },
-    {
-     "episode": "dbc2f3f61a75",
-     "at": 3,
-     "quote": "my tour for a last time. This time it's really"
-    }
-   ]
-  },
-  {
-   "phrase": "i will say",
-   "count": 29,
-   "episodes": 8,
-   "z": 7.2,
-   "moments": [
-    {
-     "episode": "9cc321586bcd",
-     "at": 1047,
-     "quote": "Oh, well, I will say I watched about 500 Instagram"
-    },
-    {
-     "episode": "dbc2f3f61a75",
-     "at": 2210,
-     "quote": "You know, I will say, as someone who tries to"
-    }
-   ]
-  },
-  {
    "phrase": "one minute",
    "count": 19,
    "episodes": 8,
-   "z": 7.15,
+   "z": 7.17,
    "moments": [
     {
      "episode": "dbc2f3f61a75",
@@ -160,10 +142,28 @@
    ]
   },
   {
-   "phrase": "you heard",
-   "count": 24,
+   "phrase": "i will say",
+   "count": 29,
    "episodes": 8,
-   "z": 7.09,
+   "z": 7.04,
+   "moments": [
+    {
+     "episode": "9cc321586bcd",
+     "at": 1047,
+     "quote": "Oh, well, I will say I watched about 500 Instagram"
+    },
+    {
+     "episode": "dbc2f3f61a75",
+     "at": 2210,
+     "quote": "You know, I will say, as someone who tries to"
+    }
+   ]
+  },
+  {
+   "phrase": "have you heard",
+   "count": 18,
+   "episodes": 8,
+   "z": 7.01,
    "moments": [
     {
      "episode": "a880922fe96d",
@@ -181,7 +181,7 @@
    "phrase": "so honey",
    "count": 107,
    "episodes": 8,
-   "z": 6.95,
+   "z": 6.96,
    "moments": [
     {
      "episode": "dbc2f3f61a75",
@@ -199,7 +199,7 @@
    "phrase": "thank god",
    "count": 20,
    "episodes": 9,
-   "z": 6.62,
+   "z": 6.71,
    "moments": [
     {
      "episode": "9cc321586bcd",
@@ -214,20 +214,20 @@
    ]
   },
   {
-   "phrase": "world tour",
-   "count": 17,
+   "phrase": "she goes",
+   "count": 20,
    "episodes": 7,
-   "z": 6.53,
+   "z": 6.56,
    "moments": [
     {
-     "episode": "a880922fe96d",
-     "at": 34,
-     "quote": "a world tour. Say it with me. Harry Styles, you're"
+     "episode": "9cc321586bcd",
+     "at": 982,
+     "quote": "She goes, I'm going to send you a book. She goes,"
     },
     {
-     "episode": "57468bc8e80a",
-     "at": 34,
-     "quote": "It's a world tour. Say it with me. Harry Styles,"
+     "episode": "dbc2f3f61a75",
+     "at": 3051,
+     "quote": "Savior She goes even higher. Oh, fuck. Okay, well, anyway."
     }
    ]
   }
@@ -239,47 +239,47 @@
   {
    "topic": "Movies, TV and entertainment",
    "per_10k": 37.0,
-   "vs_average": 1.99
+   "vs_average": 1.93
   },
   {
    "topic": "Family and relationships",
    "per_10k": 21.1,
-   "vs_average": 0.68
+   "vs_average": 0.64
   },
   {
    "topic": "Music",
    "per_10k": 16.9,
-   "vs_average": 1.67
+   "vs_average": 1.75
   },
   {
    "topic": "Religion and spirituality",
    "per_10k": 13.7,
-   "vs_average": 1.17
+   "vs_average": 1.23
   },
   {
    "topic": "Sports",
    "per_10k": 11.3,
-   "vs_average": 0.46
+   "vs_average": 0.55
   },
   {
    "topic": "Health and medicine",
    "per_10k": 9.4,
-   "vs_average": 1.02
+   "vs_average": 1.03
   },
   {
    "topic": "Politics and government",
    "per_10k": 9.4,
-   "vs_average": 0.74
+   "vs_average": 0.78
   },
   {
    "topic": "Food and drink",
    "per_10k": 7.1,
-   "vs_average": 0.71
+   "vs_average": 0.68
   },
   {
    "topic": "Technology and AI",
    "per_10k": 6.3,
-   "vs_average": 0.39
+   "vs_average": 0.46
   },
   {
    "topic": "Business and money",
@@ -289,7 +289,7 @@
   {
    "topic": "History",
    "per_10k": 4.0,
-   "vs_average": 0.52
+   "vs_average": 0.58
   },
   {
    "topic": "Crime and justice",
@@ -299,12 +299,12 @@
   {
    "topic": "Climate and environment",
    "per_10k": 2.3,
-   "vs_average": 0.62
+   "vs_average": 0.66
   },
   {
    "topic": "Science",
    "per_10k": 2.1,
-   "vs_average": 0.41
+   "vs_average": 0.43
   }
  ],
  "episodes": [

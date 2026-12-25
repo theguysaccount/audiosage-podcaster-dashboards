@@ -1,233 +1,233 @@
 {
  "slug": "the-meateater-podcast",
  "name": "The MeatEater Podcast",
- "updated": "2026-12-22",
- "built": "2026-12-22",
+ "updated": "2026-12-25",
+ "built": "2026-12-25",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/63aba8bc-2dc8-4f89-807a-ae280065a7cd/3892b9a1-a960-4f9e-bee7-ae280065a7db/podcast.rss",
  "website": "https://themeateater.com/listen/meateater",
  "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/63aba8bc-2dc8-4f89-807a-ae280065a7cd/3892b9a1-a960-4f9e-bee7-ae280065a7db/image.jpg?t=1788302418&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-12-02",
- "latest_episode": "2026-12-21",
- "words_analyzed": 128874,
+ "first_episode": "2026-12-07",
+ "latest_episode": "2026-12-24",
+ "words_analyzed": 131697,
  "pace_wpm": 164.1,
- "minutes_median": 84.6,
+ "minutes_median": 91.5,
  "questions_per_100_sentences": 8.6,
- "variety": 0.4496,
+ "variety": 0.4463,
  "signature_phrases": [
   {
    "phrase": "we're looking",
    "count": 23,
    "episodes": 6,
-   "z": 7.98,
+   "z": 7.94,
    "moments": [
+    {
+     "episode": "be467ebc0d1f",
+     "at": 1915,
+     "quote": "And we're looking at a map here of the rutting"
+    },
     {
      "episode": "7895ce011c37",
      "at": 748,
      "quote": "Number six, tree. We're looking for three, seven."
+    }
+   ]
+  },
+  {
+   "phrase": "number two",
+   "count": 21,
+   "episodes": 4,
+   "z": 5.72,
+   "moments": [
+    {
+     "episode": "e13c1bb35f4c",
+     "at": 1184,
+     "quote": "here for story number two. New Jersey just extended its"
     },
     {
-     "episode": "23cfbf76f455",
-     "at": 1278,
-     "quote": "Yeah. And so we're looking at, you know, we're only able,"
+     "episode": "be467ebc0d1f",
+     "at": 2219,
+     "quote": "Number two is Chris Pratt. Number three, sprig. Number four,"
     }
    ]
   },
   {
    "phrase": "that's a good",
-   "count": 25,
-   "episodes": 7,
-   "z": 5.62,
+   "count": 26,
+   "episodes": 8,
+   "z": 5.6,
    "moments": [
     {
-     "episode": "bd0b239bbb7c",
-     "at": 192,
-     "quote": "Could be. Well, that's a good point, right? Because caribou"
+     "episode": "e13c1bb35f4c",
+     "at": 421,
+     "quote": "That's a good joke. That's how I like my cappuccino, too."
     },
     {
-     "episode": "fd21e0fca1f7",
-     "at": 68,
-     "quote": "Maybe that's a good way. If there was a better one,"
+     "episode": "be467ebc0d1f",
+     "at": 519,
+     "quote": "That's a good take."
+    }
+   ]
+  },
+  {
+   "phrase": "well done",
+   "count": 11,
+   "episodes": 4,
+   "z": 5.55,
+   "moments": [
+    {
+     "episode": "e13c1bb35f4c",
+     "at": 1740,
+     "quote": "So wisdom, again, tip of the cap. Well done."
+    },
+    {
+     "episode": "be467ebc0d1f",
+     "at": 2328,
+     "quote": "the price of $ 45. Yep. for regular membership. Well done, Sarah."
     }
    ]
   },
   {
    "phrase": "big old",
-   "count": 10,
-   "episodes": 6,
-   "z": 5.15,
+   "count": 11,
+   "episodes": 5,
+   "z": 5.5,
    "moments": [
+    {
+     "episode": "e13c1bb35f4c",
+     "at": 4932,
+     "quote": "Under a big old set of spotlights. Well, you don't"
+    },
     {
      "episode": "bd0b239bbb7c",
      "at": 4731,
      "quote": "Oh, so big old chunks of ground."
-    },
-    {
-     "episode": "23cfbf76f455",
-     "at": 2257,
-     "quote": "And meanwhile, some big old dude might get like 12 cracks."
-    }
-   ]
-  },
-  {
-   "phrase": "great question",
-   "count": 13,
-   "episodes": 4,
-   "z": 4.87,
-   "moments": [
-    {
-     "episode": "23cfbf76f455",
-     "at": 1917,
-     "quote": "That's a great question. It's something that's really hard to"
-    },
-    {
-     "episode": "d9646e47acb8",
-     "at": 344,
-     "quote": "choice and this first great question is via one of"
-    }
-   ]
-  },
-  {
-   "phrase": "endangered species",
-   "count": 13,
-   "episodes": 4,
-   "z": 4.76,
-   "moments": [
-    {
-     "episode": "bd0b239bbb7c",
-     "at": 3696,
-     "quote": "But we have the endangered species law in Canada and"
-    },
-    {
-     "episode": "c17c294b4256",
-     "at": 1187,
-     "quote": "the Convention on International Trade in Endangered Species. I got"
-    }
-   ]
-  },
-  {
-   "phrase": "number one",
-   "count": 32,
-   "episodes": 5,
-   "z": 4.71,
-   "moments": [
-    {
-     "episode": "bd0b239bbb7c",
-     "at": 249,
-     "quote": "is a total BS-er here. This will be test number one."
-    },
-    {
-     "episode": "7895ce011c37",
-     "at": 182,
-     "quote": "Number one answer."
     }
    ]
   },
   {
    "phrase": "go ahead",
-   "count": 28,
-   "episodes": 6,
-   "z": 4.69,
+   "count": 30,
+   "episodes": 7,
+   "z": 5.21,
    "moments": [
     {
-     "episode": "fd21e0fca1f7",
-     "at": 2458,
-     "quote": "No, no, go ahead."
+     "episode": "e13c1bb35f4c",
+     "at": 305,
+     "quote": "the Ten Commandments, you go ahead and break it. Right?"
     },
     {
-     "episode": "7895ce011c37",
-     "at": 1480,
-     "quote": "Yeah, you can discuss it. Go ahead. But Laura gets"
+     "episode": "be467ebc0d1f",
+     "at": 366,
+     "quote": "Is everybody ready? Go ahead and reveal your answers. We"
     }
    ]
   },
   {
-   "phrase": "big game",
-   "count": 7,
-   "episodes": 4,
-   "z": 4.45,
-   "moments": [
-    {
-     "episode": "eb8ec3a6f125",
-     "at": 719,
-     "quote": "in that region of the state for big game hunting,"
-    },
-    {
-     "episode": "fd21e0fca1f7",
-     "at": 2630,
-     "quote": "a home, possessing big game without a tag, waste of"
-    }
-   ]
-  },
-  {
-   "phrase": "national park",
-   "count": 10,
-   "episodes": 4,
-   "z": 4.41,
-   "moments": [
-    {
-     "episode": "bd0b239bbb7c",
-     "at": 3245,
-     "quote": "Oh yeah. They've just been reintroduced to Banff national park."
-    },
-    {
-     "episode": "eb8ec3a6f125",
-     "at": 2239,
-     "quote": "visiting Yellowstone National Park and watching them from afar and thinking, oh,"
-    }
-   ]
-  },
-  {
-   "phrase": "we might",
+   "phrase": "i can't remember",
    "count": 13,
-   "episodes": 4,
-   "z": 4.37,
+   "episodes": 6,
+   "z": 5.01,
    "moments": [
     {
-     "episode": "bd0b239bbb7c",
-     "at": 1162,
-     "quote": "Let's do that for a minute. And then we might"
+     "episode": "e13c1bb35f4c",
+     "at": 330,
+     "quote": "on him. Maybe in Florida. I can't remember where. He"
     },
     {
-     "episode": "eb8ec3a6f125",
-     "at": 1132,
-     "quote": "We might see wolves here, but they could move 10"
+     "episode": "be467ebc0d1f",
+     "at": 1259,
+     "quote": "I can't remember. Corey, you got Christmas music playing at"
     }
    ]
   },
   {
-   "phrase": "about two",
-   "count": 8,
+   "phrase": "number one",
+   "count": 35,
    "episodes": 5,
-   "z": 4.33,
+   "z": 4.94,
    "moments": [
     {
-     "episode": "bd0b239bbb7c",
-     "at": 6121,
-     "quote": "which blew me away. And I read that about two"
+     "episode": "e13c1bb35f4c",
+     "at": 1058,
+     "quote": "We're calling this the six-shooter here. All right, story number one."
     },
     {
-     "episode": "eb8ec3a6f125",
-     "at": 3432,
-     "quote": "got to go right now, about two in the morning,"
+     "episode": "be467ebc0d1f",
+     "at": 2215,
+     "quote": "Give it to TU. Number one was 18 tail feathers."
     }
    ]
   },
   {
    "phrase": "like dude",
-   "count": 8,
+   "count": 9,
    "episodes": 5,
-   "z": 4.33,
+   "z": 4.58,
    "moments": [
+    {
+     "episode": "e13c1bb35f4c",
+     "at": 747,
+     "quote": "but my friends would be like, dude, I used to"
+    },
     {
      "episode": "bd0b239bbb7c",
      "at": 1101,
      "quote": "They got to. He's like, dude, I'm dropping off with"
+    }
+   ]
+  },
+  {
+   "phrase": "it takes",
+   "count": 19,
+   "episodes": 6,
+   "z": 4.45,
+   "moments": [
+    {
+     "episode": "e13c1bb35f4c",
+     "at": 1605,
+     "quote": "I think it takes a certain type. It takes a"
     },
     {
-     "episode": "fd21e0fca1f7",
-     "at": 223,
-     "quote": "but anyhow, let's say you're sitting there and you're like, dude,"
+     "episode": "bd0b239bbb7c",
+     "at": 2936,
+     "quote": "crashes because it takes decades for those lichen mats to regenerate."
+    }
+   ]
+  },
+  {
+   "phrase": "great question",
+   "count": 12,
+   "episodes": 4,
+   "z": 4.32,
+   "moments": [
+    {
+     "episode": "be467ebc0d1f",
+     "at": 283,
+     "quote": "and this first great question is via Rob McCarter. According"
+    },
+    {
+     "episode": "23cfbf76f455",
+     "at": 1917,
+     "quote": "That's a great question. It's something that's really hard to"
+    }
+   ]
+  },
+  {
+   "phrase": "miles away",
+   "count": 7,
+   "episodes": 6,
+   "z": 4.25,
+   "moments": [
+    {
+     "episode": "e13c1bb35f4c",
+     "at": 360,
+     "quote": "near me, boom, 0.2 miles away."
+    },
+    {
+     "episode": "eb8ec3a6f125",
+     "at": 1592,
+     "quote": "They're three bridges, the other direction, 13 miles away. So"
     }
    ]
   }
@@ -238,76 +238,102 @@
  "topics": [
   {
    "topic": "Sports",
-   "per_10k": 17.2,
-   "vs_average": 0.69
+   "per_10k": 16.6,
+   "vs_average": 0.8
   },
   {
    "topic": "Family and relationships",
-   "per_10k": 16.6,
-   "vs_average": 0.53
+   "per_10k": 15.4,
+   "vs_average": 0.47
   },
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 15.1,
-   "vs_average": 0.82
-  },
-  {
-   "topic": "Science",
-   "per_10k": 10.7,
-   "vs_average": 2.11
-  },
-  {
-   "topic": "Crime and justice",
-   "per_10k": 10.5,
-   "vs_average": 1.12
+   "per_10k": 15.3,
+   "vs_average": 0.8
   },
   {
    "topic": "Food and drink",
-   "per_10k": 10.2,
-   "vs_average": 1.02
+   "per_10k": 10.8,
+   "vs_average": 1.03
   },
   {
-   "topic": "Business and money",
+   "topic": "Crime and justice",
+   "per_10k": 10.2,
+   "vs_average": 1.09
+  },
+  {
+   "topic": "Science",
    "per_10k": 9.5,
-   "vs_average": 0.38
+   "vs_average": 1.97
   },
   {
    "topic": "Music",
-   "per_10k": 6.8,
-   "vs_average": 0.67
+   "per_10k": 8.7,
+   "vs_average": 0.9
   },
   {
-   "topic": "Politics and government",
-   "per_10k": 6.3,
-   "vs_average": 0.5
-  },
-  {
-   "topic": "Climate and environment",
-   "per_10k": 6.0,
-   "vs_average": 1.65
+   "topic": "Business and money",
+   "per_10k": 8.3,
+   "vs_average": 0.33
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 4.8,
-   "vs_average": 0.52
+   "per_10k": 6.6,
+   "vs_average": 0.72
   },
   {
-   "topic": "Technology and AI",
-   "per_10k": 3.3,
-   "vs_average": 0.2
+   "topic": "Politics and government",
+   "per_10k": 5.9,
+   "vs_average": 0.49
+  },
+  {
+   "topic": "Climate and environment",
+   "per_10k": 5.1,
+   "vs_average": 1.49
   },
   {
    "topic": "History",
+   "per_10k": 4.0,
+   "vs_average": 0.58
+  },
+  {
+   "topic": "Technology and AI",
    "per_10k": 3.2,
-   "vs_average": 0.41
+   "vs_average": 0.23
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 1.4,
-   "vs_average": 0.12
+   "per_10k": 1.7,
+   "vs_average": 0.16
   }
  ],
  "episodes": [
+  {
+   "id": "e13c1bb35f4c",
+   "title": "Ep. 979: Roosevelt Gets Shot in the Chest at Starbucks",
+   "date": "2026-12-24",
+   "link": "https://omny.fm/shows/the-meateater-podcast-1/ep-979",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/63aba8bc-2dc8-4f89-807a-ae280065a7cd/2b4dba28-f3bd-41ac-a450-b528014a8d14/audio.mp3?utm_source=Podcast&in_playlist=3892b9a1-a960-4f9e-bee7-ae280065a7db",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/2b4dba28-f3bd-41ac-a450-b528014a8d14/transcript?format=WebVTT&t=1797976245",
+   "minutes": 94.0,
+   "words": 15952,
+   "wpm": 169.8,
+   "questions_per_100_sentences": 6.9,
+   "variety": 0.4325
+  },
+  {
+   "id": "be467ebc0d1f",
+   "title": "Ep. 978: Game On, Suckers! MeatEater Trivia CCXLVIII",
+   "date": "2026-12-23",
+   "link": "https://omny.fm/shows/the-meateater-podcast-1/ep-978-game-on-suckers-meateater-trivia-ccxlviii",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/63aba8bc-2dc8-4f89-807a-ae280065a7cd/10ac62dd-c050-4387-9f1c-b521001ea376/audio.mp3?utm_source=Podcast&in_playlist=3892b9a1-a960-4f9e-bee7-ae280065a7db",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/10ac62dd-c050-4387-9f1c-b521001ea376/transcript?format=WebVTT&t=1797300322",
+   "minutes": 39.6,
+   "words": 6155,
+   "wpm": 155.4,
+   "questions_per_100_sentences": 10.2,
+   "variety": 0.4616
+  },
   {
    "id": "bd0b239bbb7c",
    "title": "Ep. 977: Kill a Wolf, Save a Caribou?",
@@ -411,32 +437,6 @@
    "wpm": 151.8,
    "questions_per_100_sentences": 7.3,
    "variety": 0.4406
-  },
-  {
-   "id": "49f2829bbc11",
-   "title": "Ep. 969: How Did an Idaho Wildlife Commissioner Get Off so Easy on Poaching Charges?",
-   "date": "2026-12-03",
-   "link": "https://omny.fm/shows/the-meateater-podcast-1/ep-969-how-did-an-idaho-wildlife-commissioner-get-off-so-easy-on-poaching-charges",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/63aba8bc-2dc8-4f89-807a-ae280065a7cd/eb40b96d-05f2-4164-b151-b514017bb379/audio.mp3?utm_source=Podcast&in_playlist=3892b9a1-a960-4f9e-bee7-ae280065a7db",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/eb40b96d-05f2-4164-b151-b514017bb379/transcript?format=WebVTT&t=1796253402",
-   "minutes": 80.1,
-   "words": 13651,
-   "wpm": 170.5,
-   "questions_per_100_sentences": 6.8,
-   "variety": 0.4474
-  },
-  {
-   "id": "4ae3b41942c3",
-   "title": "Ep. 968: Game On, Suckers! MeatEater Trivia CCXLV",
-   "date": "2026-12-02",
-   "link": "https://omny.fm/shows/the-meateater-podcast-1/ep-968-game-on-suckers-meateater-trivia-ccxlv",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/63aba8bc-2dc8-4f89-807a-ae280065a7cd/abc70334-dff1-491b-bcf7-b512015919fb/audio.mp3?utm_source=Podcast&in_playlist=3892b9a1-a960-4f9e-bee7-ae280065a7db",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/abc70334-dff1-491b-bcf7-b512015919fb/transcript?format=WebVTT&t=1796072720",
-   "minutes": 38.0,
-   "words": 5633,
-   "wpm": 148.1,
-   "questions_per_100_sentences": 11.0,
-   "variety": 0.4695
   }
  ]
 }

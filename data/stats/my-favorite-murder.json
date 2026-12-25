@@ -1,8 +1,8 @@
 {
  "slug": "my-favorite-murder",
  "name": "My Favorite Murder",
- "updated": "2026-12-22",
- "built": "2026-12-22",
+ "updated": "2026-12-25",
+ "built": "2026-12-25",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/f450d41f-16bc-4ecd-8f6c-b24c004796e2/podcast.rss",
  "website": "https://www.myfavoritemurder.com/",
  "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/bdde8bb3-169d-43b1-91d3-b24c0047969c/f450d41f-16bc-4ecd-8f6c-b24c004796e2/image.jpg?t=1738339997&size=Large",
@@ -19,7 +19,7 @@
    "phrase": "my favorite",
    "count": 57,
    "episodes": 10,
-   "z": 12.91,
+   "z": 12.97,
    "moments": [
     {
      "episode": "6854f0449914",
@@ -37,7 +37,7 @@
    "phrase": "exactly right",
    "count": 19,
    "episodes": 10,
-   "z": 8.39,
+   "z": 8.44,
    "moments": [
     {
      "episode": "6854f0449914",
@@ -55,7 +55,7 @@
    "phrase": "holy shit",
    "count": 18,
    "episodes": 9,
-   "z": 8.31,
+   "z": 8.32,
    "moments": [
     {
      "episode": "6854f0449914",
@@ -73,7 +73,7 @@
    "phrase": "end quote",
    "count": 19,
    "episodes": 5,
-   "z": 8.18,
+   "z": 8.19,
    "moments": [
     {
      "episode": "6854f0449914",
@@ -88,82 +88,10 @@
    ]
   },
   {
-   "phrase": "my sister",
-   "count": 16,
-   "episodes": 6,
-   "z": 7.09,
-   "moments": [
-    {
-     "episode": "fd57cfadfbea",
-     "at": 723,
-     "quote": "At one point, my sister and I thought it would"
-    },
-    {
-     "episode": "a98eb4198508",
-     "at": 326,
-     "quote": "Oh, my sister's... Oh. What? I thought my sister texted me."
-    }
-   ]
-  },
-  {
-   "phrase": "my grandma",
-   "count": 12,
-   "episodes": 5,
-   "z": 6.7,
-   "moments": [
-    {
-     "episode": "a98eb4198508",
-     "at": 205,
-     "quote": "Center since I was... My grandma, my mom grew up"
-    },
-    {
-     "episode": "521fbe5eed6b",
-     "at": 1357,
-     "quote": "My grandma Grace, this was her great like. This was"
-    }
-   ]
-  },
-  {
-   "phrase": "oh my god",
-   "count": 49,
-   "episodes": 10,
-   "z": 6.61,
-   "moments": [
-    {
-     "episode": "6854f0449914",
-     "at": 1612,
-     "quote": "Oh, my God."
-    },
-    {
-     "episode": "fd57cfadfbea",
-     "at": 109,
-     "quote": "Oh, my God. That's cute."
-    }
-   ]
-  },
-  {
-   "phrase": "do you want",
-   "count": 23,
-   "episodes": 10,
-   "z": 6.4,
-   "moments": [
-    {
-     "episode": "6854f0449914",
-     "at": 2098,
-     "quote": "Elvis, do you want a cookie?"
-    },
-    {
-     "episode": "fd57cfadfbea",
-     "at": 1222,
-     "quote": "Elvis, do you want a cookie?"
-    }
-   ]
-  },
-  {
    "phrase": "subject line",
    "count": 15,
    "episodes": 5,
-   "z": 6.35,
+   "z": 6.86,
    "moments": [
     {
      "episode": "fd57cfadfbea",
@@ -178,10 +106,100 @@
    ]
   },
   {
+   "phrase": "my sister",
+   "count": 16,
+   "episodes": 6,
+   "z": 6.84,
+   "moments": [
+    {
+     "episode": "fd57cfadfbea",
+     "at": 723,
+     "quote": "At one point, my sister and I thought it would"
+    },
+    {
+     "episode": "a98eb4198508",
+     "at": 326,
+     "quote": "Oh, my sister's... Oh. What? I thought my sister texted me."
+    }
+   ]
+  },
+  {
+   "phrase": "oh my god",
+   "count": 49,
+   "episodes": 10,
+   "z": 6.8,
+   "moments": [
+    {
+     "episode": "6854f0449914",
+     "at": 1612,
+     "quote": "Oh, my God."
+    },
+    {
+     "episode": "fd57cfadfbea",
+     "at": 109,
+     "quote": "Oh, my God. That's cute."
+    }
+   ]
+  },
+  {
+   "phrase": "my grandma",
+   "count": 12,
+   "episodes": 5,
+   "z": 6.76,
+   "moments": [
+    {
+     "episode": "a98eb4198508",
+     "at": 205,
+     "quote": "Center since I was... My grandma, my mom grew up"
+    },
+    {
+     "episode": "521fbe5eed6b",
+     "at": 1357,
+     "quote": "My grandma Grace, this was her great like. This was"
+    }
+   ]
+  },
+  {
+   "phrase": "do you want",
+   "count": 23,
+   "episodes": 10,
+   "z": 6.08,
+   "moments": [
+    {
+     "episode": "6854f0449914",
+     "at": 2098,
+     "quote": "Elvis, do you want a cookie?"
+    },
+    {
+     "episode": "fd57cfadfbea",
+     "at": 1222,
+     "quote": "Elvis, do you want a cookie?"
+    }
+   ]
+  },
+  {
+   "phrase": "says quote",
+   "count": 12,
+   "episodes": 6,
+   "z": 5.94,
+   "moments": [
+    {
+     "episode": "6854f0449914",
+     "at": 1775,
+     "quote": "though there's still a lot of public clamor, Ian says, quote,"
+    },
+    {
+     "episode": "a98eb4198508",
+     "at": 1099,
+     "quote": "wearing stockings over their faces. The Santa says, quote, this"
+    }
+   ]
+  },
+  {
    "phrase": "your list",
    "count": 11,
    "episodes": 10,
-   "z": 6.15,
+   "z": 5.78,
    "moments": [
     {
      "episode": "6854f0449914",
@@ -196,38 +214,20 @@
    ]
   },
   {
-   "phrase": "thumbs up",
-   "count": 10,
-   "episodes": 10,
-   "z": 5.93,
+   "phrase": "oh shit",
+   "count": 9,
+   "episodes": 7,
+   "z": 5.71,
    "moments": [
-    {
-     "episode": "6854f0449914",
-     "at": 2141,
-     "quote": "the double thumbs up button."
-    },
     {
      "episode": "fd57cfadfbea",
-     "at": 1263,
-     "quote": "the double thumbs up button. Goodbye."
-    }
-   ]
-  },
-  {
-   "phrase": "says quote",
-   "count": 12,
-   "episodes": 6,
-   "z": 5.93,
-   "moments": [
-    {
-     "episode": "6854f0449914",
-     "at": 1775,
-     "quote": "though there's still a lot of public clamor, Ian says, quote,"
+     "at": 77,
+     "quote": "who rarely drank alcohol, was completely hammered. Oh, shit. She"
     },
     {
      "episode": "a98eb4198508",
-     "at": 1099,
-     "quote": "wearing stockings over their faces. The Santa says, quote, this"
+     "at": 991,
+     "quote": "oh shit, Laura. And she's like, you have your phone, right?"
     }
    ]
   }
@@ -239,72 +239,72 @@
   {
    "topic": "Family and relationships",
    "per_10k": 51.5,
-   "vs_average": 1.65
+   "vs_average": 1.56
   },
   {
    "topic": "Crime and justice",
    "per_10k": 34.5,
-   "vs_average": 3.68
+   "vs_average": 3.69
   },
   {
    "topic": "Food and drink",
    "per_10k": 25.1,
-   "vs_average": 2.5
+   "vs_average": 2.41
   },
   {
    "topic": "Movies, TV and entertainment",
    "per_10k": 22.6,
-   "vs_average": 1.22
+   "vs_average": 1.18
   },
   {
    "topic": "Business and money",
    "per_10k": 21.5,
-   "vs_average": 0.87
+   "vs_average": 0.86
   },
   {
    "topic": "Religion and spirituality",
    "per_10k": 14.3,
-   "vs_average": 1.23
+   "vs_average": 1.29
   },
   {
    "topic": "Health and medicine",
    "per_10k": 12.6,
-   "vs_average": 1.36
+   "vs_average": 1.38
   },
   {
    "topic": "History",
    "per_10k": 9.0,
-   "vs_average": 1.16
+   "vs_average": 1.3
   },
   {
    "topic": "Politics and government",
    "per_10k": 6.7,
-   "vs_average": 0.53
+   "vs_average": 0.55
   },
   {
    "topic": "Sports",
    "per_10k": 5.9,
-   "vs_average": 0.24
+   "vs_average": 0.28
   },
   {
    "topic": "Science",
    "per_10k": 5.7,
-   "vs_average": 1.13
+   "vs_average": 1.19
   },
   {
    "topic": "Music",
    "per_10k": 4.4,
-   "vs_average": 0.44
+   "vs_average": 0.46
   },
   {
    "topic": "Technology and AI",
    "per_10k": 3.3,
-   "vs_average": 0.21
+   "vs_average": 0.24
   },
   {
    "topic": "Climate and environment",
    "per_10k": 0.4,
-   "vs_average": 0.11
+   "vs_average": 0.12
   }
  ],
  "episodes": [

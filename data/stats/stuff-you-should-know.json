@@ -1,25 +1,97 @@
 {
  "slug": "stuff-you-should-know",
  "name": "Stuff You Should Know",
- "updated": "2026-12-22",
- "built": "2026-12-22",
+ "updated": "2026-12-25",
+ "built": "2026-12-25",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/44710ecc-10bb-48d1-93c7-ae270180c33e/podcast.rss",
  "website": "https://www.iheart.com/podcast/105-stuff-you-should-know-26940277/",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/image.jpg?t=1749759419&size=Large",
  "episodes_analyzed": 10,
  "first_episode": "2026-12-18",
- "latest_episode": "2026-12-22",
- "words_analyzed": 93267,
- "pace_wpm": 174.1,
- "minutes_median": 51.9,
- "questions_per_100_sentences": 8.2,
- "variety": 0.4429,
+ "latest_episode": "2026-12-24",
+ "words_analyzed": 85846,
+ "pace_wpm": 173.8,
+ "minutes_median": 51.7,
+ "questions_per_100_sentences": 7.8,
+ "variety": 0.4476,
  "signature_phrases": [
   {
-   "phrase": "19th century",
-   "count": 19,
+   "phrase": "you want",
+   "count": 110,
+   "episodes": 9,
+   "z": 9.91,
+   "moments": [
+    {
+     "episode": "625de268dbd6",
+     "at": 652,
+     "quote": "Yes. Where do you want to go to next?"
+    },
+    {
+     "episode": "9f8af0ebe697",
+     "at": 800,
+     "quote": "inflation calculations. You want to hear it?"
+    }
+   ]
+  },
+  {
+   "phrase": "your house",
+   "count": 22,
+   "episodes": 4,
+   "z": 8.24,
+   "moments": [
+    {
+     "episode": "625de268dbd6",
+     "at": 930,
+     "quote": "your house and kill your family if you show this"
+    },
+    {
+     "episode": "45a0fbb94728",
+     "at": 1462,
+     "quote": "doing it in your house."
+    }
+   ]
+  },
+  {
+   "phrase": "take a break",
+   "count": 14,
+   "episodes": 8,
+   "z": 6.4,
+   "moments": [
+    {
+     "episode": "faef60c1ab63",
+     "at": 256,
+     "quote": "Should we take a break?"
+    },
+    {
+     "episode": "9f8af0ebe697",
+     "at": 892,
+     "quote": "Well, we'll take a break and we won't look that"
+    }
+   ]
+  },
+  {
+   "phrase": "big time",
+   "count": 11,
    "episodes": 6,
-   "z": 7.79,
+   "z": 6.38,
+   "moments": [
+    {
+     "episode": "625de268dbd6",
+     "at": 637,
+     "quote": "and also we want to give a big time shout"
+    },
+    {
+     "episode": "9f8af0ebe697",
+     "at": 205,
+     "quote": "maybe even read in like big time publications."
+    }
+   ]
+  },
+  {
+   "phrase": "19th century",
+   "count": 10,
+   "episodes": 4,
+   "z": 6.08,
    "moments": [
     {
      "episode": "45a0fbb94728",
@@ -34,46 +106,64 @@
    ]
   },
   {
-   "phrase": "you want",
-   "count": 94,
-   "episodes": 10,
-   "z": 7.18,
+   "phrase": "little while",
+   "count": 10,
+   "episodes": 7,
+   "z": 5.96,
    "moments": [
     {
-     "episode": "9f8af0ebe697",
-     "at": 800,
-     "quote": "inflation calculations. You want to hear it?"
+     "episode": "625de268dbd6",
+     "at": 1125,
+     "quote": "little while, I think a few decades. And then it"
     },
     {
-     "episode": "45a0fbb94728",
-     "at": 1093,
-     "quote": "Yeah. Depending on the kind of tea you want, you"
+     "episode": "9f8af0ebe697",
+     "at": 1429,
+     "quote": "See, I can't watch it for a little while now"
     }
    ]
   },
   {
-   "phrase": "take a break",
-   "count": 17,
-   "episodes": 9,
-   "z": 7.02,
+   "phrase": "pretty much",
+   "count": 18,
+   "episodes": 7,
+   "z": 5.74,
    "moments": [
     {
-     "episode": "9f8af0ebe697",
-     "at": 892,
-     "quote": "Well, we'll take a break and we won't look that"
+     "episode": "625de268dbd6",
+     "at": 1293,
+     "quote": "And they're considered pretty much the finest ghost stories England's"
     },
     {
-     "episode": "b9b3b74f6dab",
-     "at": 1035,
-     "quote": "All right, well, let's take a break, and we'll talk"
+     "episode": "faef60c1ab63",
+     "at": 461,
+     "quote": "Pretty much."
+    }
+   ]
+  },
+  {
+   "phrase": "you can make",
+   "count": 10,
+   "episodes": 4,
+   "z": 5.39,
+   "moments": [
+    {
+     "episode": "625de268dbd6",
+     "at": 2334,
+     "quote": "a Christmas cocktail that you can make with or without booze."
+    },
+    {
+     "episode": "9f8af0ebe697",
+     "at": 717,
+     "quote": "you can make some toys off of this."
     }
    ]
   },
   {
    "phrase": "little more",
-   "count": 20,
-   "episodes": 8,
-   "z": 6.82,
+   "count": 15,
+   "episodes": 6,
+   "z": 5.29,
    "moments": [
     {
      "episode": "9f8af0ebe697",
@@ -88,146 +178,56 @@
    ]
   },
   {
-   "phrase": "pretty good",
-   "count": 24,
-   "episodes": 9,
-   "z": 6.71,
-   "moments": [
-    {
-     "episode": "9f8af0ebe697",
-     "at": 2893,
-     "quote": "Well, that's it, man. Do you feel pretty good and satisfied?"
-    },
-    {
-     "episode": "45a0fbb94728",
-     "at": 299,
-     "quote": "It's a pretty good story, though."
-    }
-   ]
-  },
-  {
-   "phrase": "little while",
-   "count": 12,
-   "episodes": 8,
-   "z": 6.47,
-   "moments": [
-    {
-     "episode": "9f8af0ebe697",
-     "at": 1429,
-     "quote": "See, I can't watch it for a little while now"
-    },
-    {
-     "episode": "45a0fbb94728",
-     "at": 575,
-     "quote": "Took a little while, though."
-    }
-   ]
-  },
-  {
    "phrase": "i guess",
-   "count": 78,
+   "count": 66,
    "episodes": 10,
-   "z": 6.31,
+   "z": 5.29,
    "moments": [
+    {
+     "episode": "625de268dbd6",
+     "at": 353,
+     "quote": "then you I guess they charge money because the money,"
+    },
+    {
+     "episode": "faef60c1ab63",
+     "at": 770,
+     "quote": "I guess the thing just, she just ran her course"
+    }
+   ]
+  },
+  {
+   "phrase": "get in touch",
+   "count": 7,
+   "episodes": 5,
+   "z": 5.09,
+   "moments": [
+    {
+     "episode": "625de268dbd6",
+     "at": 2828,
+     "quote": "If you want to get in touch with us to"
+    },
     {
      "episode": "9f8af0ebe697",
-     "at": 81,
-     "quote": "I would have been about seven, I guess, because I"
-    },
-    {
-     "episode": "45a0fbb94728",
-     "at": 108,
-     "quote": "wu long which until I guess today or yesterday, I"
+     "at": 2976,
+     "quote": "to get in touch with us to say Happy Life Day,"
     }
    ]
   },
   {
-   "phrase": "oh interesting",
-   "count": 11,
-   "episodes": 6,
-   "z": 6.02,
-   "moments": [
-    {
-     "episode": "bf74130334f6",
-     "at": 2998,
-     "quote": "Oh, interesting. Yeah. All right. I'll buy that."
-    },
-    {
-     "episode": "05d6cf5ad729",
-     "at": 1259,
-     "quote": "Oh, interesting. I've never really, I guess it depends on"
-    }
-   ]
-  },
-  {
-   "phrase": "all time",
-   "count": 16,
-   "episodes": 6,
-   "z": 5.7,
-   "moments": [
-    {
-     "episode": "9f8af0ebe697",
-     "at": 2776,
-     "quote": "best one of all time is the Tauntaun from Empire"
-    },
-    {
-     "episode": "f78dc6408f8f",
-     "at": 2732,
-     "quote": "what the top 10 colors are of all time."
-    }
-   ]
-  },
-  {
-   "phrase": "pretty much",
-   "count": 18,
-   "episodes": 6,
-   "z": 5.7,
-   "moments": [
-    {
-     "episode": "45a0fbb94728",
-     "at": 619,
-     "quote": "Yeah, they pretty much horned in on their trading routes"
-    },
-    {
-     "episode": "b9b3b74f6dab",
-     "at": 679,
-     "quote": "it was pretty much the firebox and the flue that"
-    }
-   ]
-  },
-  {
-   "phrase": "can use",
-   "count": 11,
+   "phrase": "i've ever had",
+   "count": 7,
    "episodes": 4,
-   "z": 5.69,
+   "z": 5.09,
    "moments": [
     {
-     "episode": "f78dc6408f8f",
-     "at": 980,
-     "quote": "chalks like you can use still today. Some people create"
+     "episode": "625de268dbd6",
+     "at": 2425,
+     "quote": "Christmas drinks I've ever had in my life."
     },
-    {
-     "episode": "bf74130334f6",
-     "at": 1296,
-     "quote": "and butter. People can use shortening, which is good. Margarine"
-    }
-   ]
-  },
-  {
-   "phrase": "that's pretty",
-   "count": 15,
-   "episodes": 9,
-   "z": 5.69,
-   "moments": [
     {
      "episode": "45a0fbb94728",
-     "at": 434,
-     "quote": "Yeah, that's pretty funny. Because Tang is the opposite of tea, right?"
-    },
-    {
-     "episode": "b9b3b74f6dab",
-     "at": 1482,
-     "quote": "Yeah, that's pretty efficient."
+     "at": 1670,
+     "quote": "I don't think I've ever had it at all. Yeah."
     }
    ]
   }
@@ -238,76 +238,102 @@
  "topics": [
   {
    "topic": "Food and drink",
-   "per_10k": 27.7,
-   "vs_average": 2.75
-  },
-  {
-   "topic": "History",
-   "per_10k": 17.5,
-   "vs_average": 2.26
+   "per_10k": 25.3,
+   "vs_average": 2.43
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 16.4,
-   "vs_average": 1.78
-  },
-  {
-   "topic": "Family and relationships",
-   "per_10k": 14.9,
-   "vs_average": 0.48
+   "per_10k": 17.0,
+   "vs_average": 1.86
   },
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 13.8,
-   "vs_average": 0.75
+   "per_10k": 16.5,
+   "vs_average": 0.86
+  },
+  {
+   "topic": "Family and relationships",
+   "per_10k": 15.6,
+   "vs_average": 0.47
   },
   {
    "topic": "Business and money",
-   "per_10k": 13.4,
-   "vs_average": 0.54
+   "per_10k": 15.0,
+   "vs_average": 0.6
+  },
+  {
+   "topic": "History",
+   "per_10k": 10.7,
+   "vs_average": 1.55
   },
   {
    "topic": "Science",
-   "per_10k": 6.8,
+   "per_10k": 6.4,
    "vs_average": 1.33
   },
   {
-   "topic": "Sports",
-   "per_10k": 5.8,
-   "vs_average": 0.23
-  },
-  {
-   "topic": "Music",
-   "per_10k": 4.0,
-   "vs_average": 0.39
+   "topic": "Climate and environment",
+   "per_10k": 4.7,
+   "vs_average": 1.36
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 3.9,
-   "vs_average": 0.24
+   "per_10k": 4.5,
+   "vs_average": 0.33
   },
   {
    "topic": "Crime and justice",
+   "per_10k": 4.3,
+   "vs_average": 0.46
+  },
+  {
+   "topic": "Sports",
    "per_10k": 3.8,
-   "vs_average": 0.4
+   "vs_average": 0.19
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 3.3,
-   "vs_average": 0.29
+   "per_10k": 3.6,
+   "vs_average": 0.32
+  },
+  {
+   "topic": "Music",
+   "per_10k": 3.1,
+   "vs_average": 0.33
   },
   {
    "topic": "Politics and government",
-   "per_10k": 3.1,
-   "vs_average": 0.25
-  },
-  {
-   "topic": "Climate and environment",
-   "per_10k": 2.9,
-   "vs_average": 0.8
+   "per_10k": 2.8,
+   "vs_average": 0.23
   }
  ],
  "episodes": [
+  {
+   "id": "625de268dbd6",
+   "title": "SYSK’s 2026 Holiday and Christmas Cheerfest Extravaganza!",
+   "date": "2026-12-24",
+   "link": "https://omny.fm/shows/stuff-you-should-know-1/sysk-s-2026-holiday-and-christmas-cheerfest-extravaganza",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/26df8c48-ac0e-495e-9ff9-b52a00360a47/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/26df8c48-ac0e-495e-9ff9-b52a00360a47/transcript?format=WebVTT&t=1798082422",
+   "minutes": 47.6,
+   "words": 7881,
+   "wpm": 165.5,
+   "questions_per_100_sentences": 6.3,
+   "variety": 0.4569
+  },
+  {
+   "id": "faef60c1ab63",
+   "title": "Short Stuff: Ode to Strawberry Shortcake",
+   "date": "2026-12-23",
+   "link": "https://omny.fm/shows/stuff-you-should-know-1/short-stuff-ode-to-strawberry-shortcake",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/d5d42189-f403-42f1-b3e6-b51301400b98/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/d5d42189-f403-42f1-b3e6-b51301400b98/transcript?format=WebVTT&t=1796153543",
+   "minutes": 14.0,
+   "words": 2231,
+   "wpm": 159.0,
+   "questions_per_100_sentences": 6.8,
+   "variety": 0.4726
+  },
   {
    "id": "9f8af0ebe697",
    "title": "Star Wars Action Figures",
@@ -411,32 +437,6 @@
    "wpm": 174.1,
    "questions_per_100_sentences": 7.3,
    "variety": 0.441
-  },
-  {
-   "id": "5edcc0f96528",
-   "title": "SYSK Warm and Fuzzy Playlist: That’s Amaro!",
-   "date": "2026-12-18",
-   "link": "https://omny.fm/shows/stuff-you-should-know-1/sysk-warm-and-fuzzy-playlist-that-s-amaro",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/2ce02fe1-deb2-4b80-870c-b51a010abe67/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/2ce02fe1-deb2-4b80-870c-b51a010abe67/transcript?format=WebVTT&t=1796747116",
-   "minutes": 53.4,
-   "words": 9440,
-   "wpm": 176.7,
-   "questions_per_100_sentences": 7.2,
-   "variety": 0.4448
-  },
-  {
-   "id": "621199292ccd",
-   "title": "SYSK Warm and Fuzzy Playlist: Playing Cards? You Got That Right!",
-   "date": "2026-12-18",
-   "link": "https://omny.fm/shows/stuff-you-should-know-1/sysk-warm-and-fuzzy-playlist-playing-cards-you-got-that-right",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/57ea5b1d-d741-4505-951f-b51a010abe68/audio.mp3?utm_source=Podcast&in_playlist=44710ecc-10bb-48d1-93c7-ae270180c33e",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/57ea5b1d-d741-4505-951f-b51a010abe68/transcript?format=WebVTT&t=1796747057",
-   "minutes": 47.1,
-   "words": 8093,
-   "wpm": 171.8,
-   "questions_per_100_sentences": 9.8,
-   "variety": 0.4383
   }
  ]
 }

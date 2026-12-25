@@ -1,89 +1,107 @@
 {
  "slug": "the-diary-of-a-ceo",
  "name": "The Diary of a CEO",
- "updated": "2026-12-22",
- "built": "2026-12-22",
+ "updated": "2026-12-25",
+ "built": "2026-12-25",
  "feed": "https://rss2.flightcast.com/xmsftuzjjykcmqwolaqn6mdn",
  "website": "https://steven.com/",
  "image": "https://assets.flightcast.com/workspaces/edpmsc3wdznn1aa2txug5e3p/podcasts/xmsftuzjjykcmqwolaqn6mdn/cs9v0tiwz4lv6yfo3vt6q6dx.png",
  "episodes_analyzed": 10,
- "first_episode": "2026-11-19",
- "latest_episode": "2026-12-21",
- "words_analyzed": 205970,
- "pace_wpm": 189.2,
- "minutes_median": 113.6,
- "questions_per_100_sentences": 11.7,
- "variety": 0.4408,
+ "first_episode": "2026-11-23",
+ "latest_episode": "2026-12-24",
+ "words_analyzed": 214164,
+ "pace_wpm": 192.6,
+ "minutes_median": 120.6,
+ "questions_per_100_sentences": 11.5,
+ "variety": 0.4345,
  "signature_phrases": [
   {
    "phrase": "my life",
-   "count": 69,
+   "count": 67,
    "episodes": 9,
-   "z": 8.85,
+   "z": 8.43,
    "moments": [
+    {
+     "episode": "6bd701a66e67",
+     "at": 3678,
+     "quote": "And, you know, and I think about a friend in my life now who I can just, like,"
+    },
     {
      "episode": "8f054d2e13e9",
      "at": 549,
      "quote": "I know this is an important part of my life."
-    },
-    {
-     "episode": "96d49c4bc4dd",
-     "at": 549,
-     "quote": "I know this is an important part of my life."
-    }
-   ]
-  },
-  {
-   "phrase": "talked about",
-   "count": 83,
-   "episodes": 10,
-   "z": 7.47,
-   "moments": [
-    {
-     "episode": "8f054d2e13e9",
-     "at": 577,
-     "quote": "Because when you talked about that's abuse, that's mean, what I heard was this man has great empathy."
-    },
-    {
-     "episode": "96d49c4bc4dd",
-     "at": 577,
-     "quote": "Because when you talked about that's abuse, that's mean, what I heard was this man has great empathy."
-    }
-   ]
-  },
-  {
-   "phrase": "figure out",
-   "count": 56,
-   "episodes": 9,
-   "z": 6.71,
-   "moments": [
-    {
-     "episode": "8f054d2e13e9",
-     "at": 290,
-     "quote": "And how do you do the experiments so you figure out what you enjoy the most?"
-    },
-    {
-     "episode": "96d49c4bc4dd",
-     "at": 290,
-     "quote": "And how do you do the experiments so you figure out what you enjoy the most?"
     }
    ]
   },
   {
    "phrase": "i was thinking",
-   "count": 32,
+   "count": 37,
    "episodes": 7,
-   "z": 6.7,
+   "z": 7.33,
    "moments": [
+    {
+     "episode": "6bd701a66e67",
+     "at": 1172,
+     "quote": "As you were saying that, I was thinking about my own parents."
+    },
     {
      "episode": "8f054d2e13e9",
      "at": 1777,
      "quote": "I was thinking about the relationships as I thought about my fiance."
+    }
+   ]
+  },
+  {
+   "phrase": "figure out",
+   "count": 58,
+   "episodes": 9,
+   "z": 6.89,
+   "moments": [
+    {
+     "episode": "6bd701a66e67",
+     "at": 1012,
+     "quote": "…that's going to be a better answer than just trying to figure out why it's happening in the first place."
     },
     {
-     "episode": "96d49c4bc4dd",
-     "at": 1777,
-     "quote": "I was thinking about the relationships as I thought about my fiance."
+     "episode": "8f054d2e13e9",
+     "at": 290,
+     "quote": "And how do you do the experiments so you figure out what you enjoy the most?"
+    }
+   ]
+  },
+  {
+   "phrase": "thinking about",
+   "count": 64,
+   "episodes": 9,
+   "z": 6.84,
+   "moments": [
+    {
+     "episode": "6bd701a66e67",
+     "at": 151,
+     "quote": "I think that has a lot to do with thinking about building skills in kids."
+    },
+    {
+     "episode": "8f054d2e13e9",
+     "at": 0,
+     "quote": "This time of year, I think everybody's thinking about how on January 1st, I have to become a new person."
+    }
+   ]
+  },
+  {
+   "phrase": "it might",
+   "count": 43,
+   "episodes": 8,
+   "z": 6.65,
+   "moments": [
+    {
+     "episode": "6bd701a66e67",
+     "at": 319,
+     "quote": "It might seem unrelated, but I'll connect it."
+    },
+    {
+     "episode": "8f054d2e13e9",
+     "at": 2429,
+     "quote": "He said this publicly again on this podcast because he's scared it might essentially change him."
     }
    ]
   },
@@ -91,7 +109,7 @@
    "phrase": "can help",
    "count": 23,
    "episodes": 9,
-   "z": 6.66,
+   "z": 6.55,
    "moments": [
     {
      "episode": "8f054d2e13e9",
@@ -106,10 +124,64 @@
    ]
   },
   {
+   "phrase": "talked about",
+   "count": 78,
+   "episodes": 10,
+   "z": 6.5,
+   "moments": [
+    {
+     "episode": "6bd701a66e67",
+     "at": 4236,
+     "quote": "It's not permissive to try to understand something versus, hey, look, we've now talked about this a few times."
+    },
+    {
+     "episode": "8f054d2e13e9",
+     "at": 577,
+     "quote": "Because when you talked about that's abuse, that's mean, what I heard was this man has great empathy."
+    }
+   ]
+  },
+  {
+   "phrase": "my body",
+   "count": 23,
+   "episodes": 6,
+   "z": 6.49,
+   "moments": [
+    {
+     "episode": "6bd701a66e67",
+     "at": 795,
+     "quote": "So in my body..."
+    },
+    {
+     "episode": "8f054d2e13e9",
+     "at": 1241,
+     "quote": "Okay, what is it like actually in my body to feel insecure?"
+    }
+   ]
+  },
+  {
+   "phrase": "about ai",
+   "count": 19,
+   "episodes": 6,
+   "z": 6.09,
+   "moments": [
+    {
+     "episode": "8f054d2e13e9",
+     "at": 6208,
+     "quote": "How are you thinking about AI with all this stuff?"
+    },
+    {
+     "episode": "96d49c4bc4dd",
+     "at": 6208,
+     "quote": "How are you thinking about AI with all this stuff?"
+    }
+   ]
+  },
+  {
    "phrase": "ai companies",
-   "count": 21,
-   "episodes": 5,
-   "z": 6.47,
+   "count": 19,
+   "episodes": 4,
+   "z": 6.05,
    "moments": [
     {
      "episode": "7a2b2b7e885e",
@@ -124,110 +196,38 @@
    ]
   },
   {
-   "phrase": "thinking about",
-   "count": 59,
-   "episodes": 9,
-   "z": 6.45,
-   "moments": [
-    {
-     "episode": "8f054d2e13e9",
-     "at": 0,
-     "quote": "This time of year, I think everybody's thinking about how on January 1st, I have to become a new person."
-    },
-    {
-     "episode": "96d49c4bc4dd",
-     "at": 0,
-     "quote": "This time of year, I think everybody's thinking about how on January 1st, I have to become a new person."
-    }
-   ]
-  },
-  {
-   "phrase": "about ai",
-   "count": 21,
-   "episodes": 7,
-   "z": 6.36,
-   "moments": [
-    {
-     "episode": "8f054d2e13e9",
-     "at": 6208,
-     "quote": "How are you thinking about AI with all this stuff?"
-    },
-    {
-     "episode": "96d49c4bc4dd",
-     "at": 6208,
-     "quote": "How are you thinking about AI with all this stuff?"
-    }
-   ]
-  },
-  {
-   "phrase": "i'll give",
-   "count": 24,
-   "episodes": 7,
-   "z": 6.2,
-   "moments": [
-    {
-     "episode": "8f054d2e13e9",
-     "at": 869,
-     "quote": "I'll give you my example."
-    },
-    {
-     "episode": "96d49c4bc4dd",
-     "at": 869,
-     "quote": "I'll give you my example."
-    }
-   ]
-  },
-  {
-   "phrase": "most people",
-   "count": 34,
-   "episodes": 7,
-   "z": 6.07,
-   "moments": [
-    {
-     "episode": "8f054d2e13e9",
-     "at": 257,
-     "quote": "And so most people, when they do a New Year's resolution, they don't do an iterative process."
-    },
-    {
-     "episode": "96d49c4bc4dd",
-     "at": 257,
-     "quote": "And so most people, when they do a New Year's resolution, they don't do an iterative process."
-    }
-   ]
-  },
-  {
    "phrase": "my fiance",
-   "count": 19,
-   "episodes": 5,
-   "z": 6.04,
+   "count": 20,
+   "episodes": 6,
+   "z": 5.88,
    "moments": [
     {
-     "episode": "8f054d2e13e9",
-     "at": 1777,
-     "quote": "I was thinking about the relationships as I thought about my fiance."
+     "episode": "6bd701a66e67",
+     "at": 3736,
+     "quote": "My fiance talks to me about it a lot."
     },
     {
-     "episode": "96d49c4bc4dd",
+     "episode": "8f054d2e13e9",
      "at": 1777,
      "quote": "I was thinking about the relationships as I thought about my fiance."
     }
    ]
   },
   {
-   "phrase": "united states",
-   "count": 56,
-   "episodes": 6,
-   "z": 5.97,
+   "phrase": "could take",
+   "count": 19,
+   "episodes": 10,
+   "z": 5.78,
    "moments": [
     {
-     "episode": "b98de56cefb3",
-     "at": 3832,
-     "quote": "…Target whenever I drive past them here in the United States as well, because we're now stocked in Target, where…"
+     "episode": "6bd701a66e67",
+     "at": 121,
+     "quote": "And I would be hugely grateful if you could take a minute on the app you're listening to this one…"
     },
     {
-     "episode": "7a2b2b7e885e",
-     "at": 1261,
-     "quote": "And I think the midterm elections in the United States in 2026 are already telling you that we've already hit…"
+     "episode": "8f054d2e13e9",
+     "at": 118,
+     "quote": "And I would be hugely grateful if you could take a minute on the app you're listening to this on…"
     }
    ]
   }
@@ -238,79 +238,92 @@
  "topics": [
   {
    "topic": "Business and money",
-   "per_10k": 57.2,
-   "vs_average": 2.3
+   "per_10k": 50.0,
+   "vs_average": 1.99
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 48.1,
-   "vs_average": 2.98
+   "per_10k": 44.4,
+   "vs_average": 3.21
   },
   {
    "topic": "Family and relationships",
-   "per_10k": 29.0,
-   "vs_average": 0.93
+   "per_10k": 40.3,
+   "vs_average": 1.22
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 23.7,
-   "vs_average": 2.04
+   "per_10k": 22.4,
+   "vs_average": 2.01
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 14.6,
-   "vs_average": 1.58
+   "per_10k": 14.3,
+   "vs_average": 1.57
   },
   {
    "topic": "Science",
-   "per_10k": 10.7,
-   "vs_average": 2.11
+   "per_10k": 10.4,
+   "vs_average": 2.16
   },
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 10.0,
-   "vs_average": 0.54
-  },
-  {
-   "topic": "Politics and government",
    "per_10k": 9.8,
-   "vs_average": 0.77
-  },
-  {
-   "topic": "History",
-   "per_10k": 7.7,
-   "vs_average": 0.99
-  },
-  {
-   "topic": "Crime and justice",
-   "per_10k": 7.1,
-   "vs_average": 0.76
+   "vs_average": 0.51
   },
   {
    "topic": "Sports",
-   "per_10k": 5.7,
-   "vs_average": 0.23
+   "per_10k": 7.1,
+   "vs_average": 0.34
+  },
+  {
+   "topic": "Crime and justice",
+   "per_10k": 6.7,
+   "vs_average": 0.71
+  },
+  {
+   "topic": "History",
+   "per_10k": 6.0,
+   "vs_average": 0.87
+  },
+  {
+   "topic": "Politics and government",
+   "per_10k": 4.2,
+   "vs_average": 0.35
   },
   {
    "topic": "Climate and environment",
-   "per_10k": 3.5,
+   "per_10k": 3.3,
    "vs_average": 0.96
   },
   {
    "topic": "Food and drink",
-   "per_10k": 3.3,
-   "vs_average": 0.32
+   "per_10k": 2.9,
+   "vs_average": 0.28
   },
   {
    "topic": "Music",
    "per_10k": 1.0,
-   "vs_average": 0.1
+   "vs_average": 0.11
   }
  ],
  "episodes": [
   {
+   "id": "6bd701a66e67",
+   "title": "Child Psychologist: Are You Raising Kids Who Will Be Too Fragile For Adulthood?",
+   "date": "2026-12-24",
+   "link": null,
+   "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01MA30AGM3HB4YPP6H7N46AS7D.mp3",
+   "transcript": "https://rss.flightcast.com/transcripts/01MA30AGM3HB4YPP6H7N46AS7D.vtt",
+   "minutes": 124.3,
+   "words": 24816,
+   "wpm": 199.6,
+   "questions_per_100_sentences": 11.3,
+   "variety": 0.4281
+  },
+  {
    "id": "8f054d2e13e9",
-   "title": "Are You Wasting Time On The Wrong Business Idea? Here's How To Know",
+   "title": "Passive Income Experts: They're Making $1M With Zero Employees! | Daniel Priestley & Chris Koerner",
    "date": "2026-12-21",
    "link": null,
    "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01MA09227WSVH0KMER20RENNHW.mp3",
@@ -336,7 +349,7 @@
   },
   {
    "id": "c8129957c667",
-   "title": "Shroud of Turin: New Testament Scholar Jeremiah Johnston on the Evidence",
+   "title": "Was Jesus Real? New Testament Scholar Jeremiah Johnston on the Evidence",
    "date": "2026-12-14",
    "link": null,
    "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M9GMS9TZ6928C9C3XN7QC1S4.mp3",
@@ -424,19 +437,6 @@
    "wpm": 172.4,
    "questions_per_100_sentences": 10.1,
    "variety": 0.4486
-  },
-  {
-   "id": "71551ca49051",
-   "title": "Senator Bernie Sanders: Iran Wasn't Trump's Idea. Someone Else Pushed Him Into It!",
-   "date": "2026-11-19",
-   "link": null,
-   "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M719PD9WR55Y9X87NSQTFMXH.mp3",
-   "transcript": "https://rss.flightcast.com/transcripts/01M719PD9WR55Y9X87NSQTFMXH.vtt",
-   "minutes": 89.4,
-   "words": 16622,
-   "wpm": 185.9,
-   "questions_per_100_sentences": 15.6,
-   "variety": 0.4666
   }
  ]
 }

@@ -1,43 +1,61 @@
 {
  "slug": "behind-the-bastards",
  "name": "Behind the Bastards",
- "updated": "2026-12-22",
- "built": "2026-12-22",
+ "updated": "2026-12-25",
+ "built": "2026-12-25",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/e5f91208-cc7e-4726-a312-ae280140ad11/d64f756d-6d5e-4fae-b24f-ae280140ad36/podcast.rss",
  "website": "https://www.iheart.com/podcast/105-behind-the-bastards-29236323/",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/e5f91208-cc7e-4726-a312-ae280140ad11/image.jpg?t=1749761552&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-12-01",
- "latest_episode": "2026-12-22",
- "words_analyzed": 224747,
- "pace_wpm": 191.8,
- "minutes_median": 76.1,
- "questions_per_100_sentences": 11.2,
+ "first_episode": "2026-12-03",
+ "latest_episode": "2026-12-24",
+ "words_analyzed": 227231,
+ "pace_wpm": 189.9,
+ "minutes_median": 76.3,
+ "questions_per_100_sentences": 9.5,
  "variety": 0.4783,
  "signature_phrases": [
   {
    "phrase": "people who",
-   "count": 160,
+   "count": 157,
    "episodes": 10,
-   "z": 11.9,
+   "z": 12.04,
    "moments": [
+    {
+     "episode": "8988800736eb",
+     "at": 3241,
+     "quote": "people who are full of shit behave similarly."
+    },
     {
      "episode": "1d4ec3262872",
      "at": 336,
      "quote": "or if they are complicated, they're still people who like"
+    }
+   ]
+  },
+  {
+   "phrase": "united states",
+   "count": 71,
+   "episodes": 7,
+   "z": 8.11,
+   "moments": [
+    {
+     "episode": "8988800736eb",
+     "at": 334,
+     "quote": "history in the United States. By the time Dolly met"
     },
     {
      "episode": "1c7f6c0372cf",
-     "at": 429,
-     "quote": "All the people who have died, all the people who"
+     "at": 2093,
+     "quote": "notable member of the United States Special Forces for a"
     }
    ]
   },
   {
    "phrase": "jesus christ",
-   "count": 35,
-   "episodes": 8,
-   "z": 7.88,
+   "count": 31,
+   "episodes": 7,
+   "z": 7.38,
    "moments": [
     {
      "episode": "1c7f6c0372cf",
@@ -52,38 +70,20 @@
    ]
   },
   {
-   "phrase": "civil war",
-   "count": 33,
-   "episodes": 8,
-   "z": 7.41,
-   "moments": [
-    {
-     "episode": "1c7f6c0372cf",
-     "at": 11030,
-     "quote": "civil war, like mass shooting fandom. It's a very popular"
-    },
-    {
-     "episode": "0b0c64dc3828",
-     "at": 1972,
-     "quote": "during the Spanish Civil War. After fleeing, his family would"
-    }
-   ]
-  },
-  {
    "phrase": "right wing",
-   "count": 30,
-   "episodes": 5,
-   "z": 7.29,
+   "count": 31,
+   "episodes": 6,
+   "z": 7.37,
    "moments": [
+    {
+     "episode": "8988800736eb",
+     "at": 4087,
+     "quote": "attacks on the gay community by right-wing Christian groups. Quote,"
+    },
     {
      "episode": "1c7f6c0372cf",
      "at": 1800,
      "quote": "relied on the support of a bunch of right-wing non-white people."
-    },
-    {
-     "episode": "5bc9ce24de4b",
-     "at": 2668,
-     "quote": "kind of pretty right wing. It's Soldier of Fortune, right?"
     }
    ]
   },
@@ -91,43 +91,61 @@
    "phrase": "fucked up",
    "count": 29,
    "episodes": 9,
-   "z": 7.15,
+   "z": 7.14,
    "moments": [
+    {
+     "episode": "8988800736eb",
+     "at": 683,
+     "quote": "And Porter says a lot of fucked up shit about Dolly."
+    },
     {
      "episode": "1d4ec3262872",
      "at": 1073,
      "quote": "So fucked up time to be an asthmatic."
-    },
-    {
-     "episode": "1c7f6c0372cf",
-     "at": 961,
-     "quote": "they'd done fucked up at that point."
     }
    ]
   },
   {
-   "phrase": "united states",
-   "count": 69,
-   "episodes": 7,
-   "z": 7.14,
+   "phrase": "quote unquote",
+   "count": 28,
+   "episodes": 4,
+   "z": 7.03,
    "moments": [
     {
-     "episode": "1c7f6c0372cf",
-     "at": 2093,
-     "quote": "notable member of the United States Special Forces for a"
+     "episode": "8988800736eb",
+     "at": 2295,
+     "quote": "quote unquote trashy or being this, but it still fucking"
     },
     {
-     "episode": "5bc9ce24de4b",
-     "at": 905,
-     "quote": "of the Philippines are trafficked to Costa Rica, the United States,"
+     "episode": "1c7f6c0372cf",
+     "at": 13819,
+     "quote": "with quote-unquote third-party delivery service partners acting as shell companies"
+    }
+   ]
+  },
+  {
+   "phrase": "civil war",
+   "count": 27,
+   "episodes": 8,
+   "z": 6.82,
+   "moments": [
+    {
+     "episode": "8988800736eb",
+     "at": 4518,
+     "quote": "Sort of a civil war version of like medieval times."
+    },
+    {
+     "episode": "1c7f6c0372cf",
+     "at": 11030,
+     "quote": "civil war, like mass shooting fandom. It's a very popular"
     }
    ]
   },
   {
    "phrase": "could happen",
-   "count": 28,
-   "episodes": 5,
-   "z": 6.98,
+   "count": 26,
+   "episodes": 4,
+   "z": 6.76,
    "moments": [
     {
      "episode": "1c7f6c0372cf",
@@ -145,71 +163,35 @@
    "phrase": "we're back",
    "count": 24,
    "episodes": 9,
-   "z": 5.76,
+   "z": 5.75,
    "moments": [
+    {
+     "episode": "8988800736eb",
+     "at": 1805,
+     "quote": "And we're back."
+    },
     {
      "episode": "1d4ec3262872",
      "at": 3154,
      "quote": "And we're back. Yeah, ads are kind of a present, Dan."
-    },
-    {
-     "episode": "5bc9ce24de4b",
-     "at": 1438,
-     "quote": "podcast you know And we're back. So another person or organization,"
-    }
-   ]
-  },
-  {
-   "phrase": "period of time",
-   "count": 21,
-   "episodes": 5,
-   "z": 5.61,
-   "moments": [
-    {
-     "episode": "1d4ec3262872",
-     "at": 2398,
-     "quote": "for a period of time. But her talent shone through"
-    },
-    {
-     "episode": "0b0c64dc3828",
-     "at": 303,
-     "quote": "empires from fucking with them for a long period of time."
-    }
-   ]
-  },
-  {
-   "phrase": "big part",
-   "count": 17,
-   "episodes": 7,
-   "z": 5.33,
-   "moments": [
-    {
-     "episode": "1d4ec3262872",
-     "at": 2293,
-     "quote": "about later as well, because he's a big part of"
-    },
-    {
-     "episode": "1c7f6c0372cf",
-     "at": 8881,
-     "quote": "a big part of why people have started moving and"
     }
    ]
   },
   {
    "phrase": "different like",
-   "count": 16,
-   "episodes": 7,
-   "z": 5.33,
+   "count": 18,
+   "episodes": 8,
+   "z": 5.62,
    "moments": [
+    {
+     "episode": "8988800736eb",
+     "at": 3992,
+     "quote": "centralized thing. It's a network of like different, like regional,"
+    },
     {
      "episode": "1d4ec3262872",
      "at": 3372,
      "quote": "driving from town to town, doing these different, like, concerts"
-    },
-    {
-     "episode": "1c7f6c0372cf",
-     "at": 1868,
-     "quote": "been talking a lot about different, like, kinds of rural areas."
     }
    ]
   },
@@ -217,7 +199,7 @@
    "phrase": "guy who",
    "count": 33,
    "episodes": 9,
-   "z": 5.14,
+   "z": 5.54,
    "moments": [
     {
      "episode": "1d4ec3262872",
@@ -230,6 +212,24 @@
      "quote": "I remember I saw a guy who is a fairly"
     }
    ]
+  },
+  {
+   "phrase": "not great",
+   "count": 16,
+   "episodes": 4,
+   "z": 5.26,
+   "moments": [
+    {
+     "episode": "8988800736eb",
+     "at": 3547,
+     "quote": "of a corporation. It's... something it's not great it's not"
+    },
+    {
+     "episode": "a023e55231f4",
+     "at": 5321,
+     "quote": "Jesus Christ. Yeah, it's not great."
+    }
+   ]
   }
  ],
  "speakers": [],
@@ -239,75 +239,88 @@
   {
    "topic": "Politics and government",
    "per_10k": 33.7,
-   "vs_average": 2.66
-  },
-  {
-   "topic": "Religion and spirituality",
-   "per_10k": 24.8,
-   "vs_average": 2.13
-  },
-  {
-   "topic": "Family and relationships",
-   "per_10k": 23.1,
-   "vs_average": 0.74
+   "vs_average": 2.78
   },
   {
    "topic": "Business and money",
+   "per_10k": 24.5,
+   "vs_average": 0.98
+  },
+  {
+   "topic": "Family and relationships",
    "per_10k": 21.8,
-   "vs_average": 0.88
+   "vs_average": 0.66
   },
   {
-   "topic": "History",
-   "per_10k": 17.8,
-   "vs_average": 2.3
-  },
-  {
-   "topic": "Technology and AI",
-   "per_10k": 15.4,
-   "vs_average": 0.96
+   "topic": "Religion and spirituality",
+   "per_10k": 20.9,
+   "vs_average": 1.88
   },
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 14.9,
-   "vs_average": 0.8
+   "per_10k": 16.2,
+   "vs_average": 0.85
+  },
+  {
+   "topic": "History",
+   "per_10k": 15.8,
+   "vs_average": 2.29
+  },
+  {
+   "topic": "Technology and AI",
+   "per_10k": 15.1,
+   "vs_average": 1.09
   },
   {
    "topic": "Climate and environment",
-   "per_10k": 14.4,
-   "vs_average": 3.97
+   "per_10k": 14.2,
+   "vs_average": 4.16
   },
   {
    "topic": "Crime and justice",
-   "per_10k": 13.0,
-   "vs_average": 1.39
+   "per_10k": 13.1,
+   "vs_average": 1.4
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 9.8,
-   "vs_average": 1.06
-  },
-  {
-   "topic": "Science",
-   "per_10k": 4.9,
-   "vs_average": 0.96
-  },
-  {
-   "topic": "Sports",
-   "per_10k": 3.9,
-   "vs_average": 0.16
+   "per_10k": 10.4,
+   "vs_average": 1.14
   },
   {
    "topic": "Music",
-   "per_10k": 3.2,
-   "vs_average": 0.31
+   "per_10k": 6.3,
+   "vs_average": 0.65
+  },
+  {
+   "topic": "Science",
+   "per_10k": 4.5,
+   "vs_average": 0.93
+  },
+  {
+   "topic": "Sports",
+   "per_10k": 4.2,
+   "vs_average": 0.2
   },
   {
    "topic": "Food and drink",
-   "per_10k": 3.1,
-   "vs_average": 0.31
+   "per_10k": 2.8,
+   "vs_average": 0.27
   }
  ],
  "episodes": [
+  {
+   "id": "8988800736eb",
+   "title": "Part Two: Christmas Non-Bastard: Dolly Parton, America's Secular Saint",
+   "date": "2026-12-24",
+   "link": "https://omny.fm/shows/behind-the-bastards/part-two-christmas-non-bastard-dolly-parton-americas-secular-saint",
+   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e5f91208-cc7e-4726-a312-ae280140ad11/9b1e6cc1-f478-421a-a64b-b529015b7545/audio.mp3?utm_source=Podcast&in_playlist=d64f756d-6d5e-4fae-b24f-ae280140ad36",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/9b1e6cc1-f478-421a-a64b-b529015b7545/transcript?format=WebVTT&t=1798064128",
+   "minutes": 95.0,
+   "words": 17397,
+   "wpm": 183.2,
+   "questions_per_100_sentences": 8.0,
+   "variety": 0.4605
+  },
   {
    "id": "1d4ec3262872",
    "title": "Part One: Christmas Non-Bastard: Dolly Parton, America's Secular Saint",
@@ -424,19 +437,6 @@
    "wpm": 194.2,
    "questions_per_100_sentences": 11.6,
    "variety": 0.4931
-  },
-  {
-   "id": "63d04a0b8dca",
-   "title": "Part One: How Jesus Christ's Chinese Brother Killed 20 Million(+) People",
-   "date": "2026-12-01",
-   "link": "https://omny.fm/shows/behind-the-bastards/part-one-how-jesus-christs-chinese-brother-killed-20-million-people",
-   "audio": "https://podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e5f91208-cc7e-4726-a312-ae280140ad11/4896edf6-e38f-4986-a20e-b511016cbfa0/audio.mp3?utm_source=Podcast&in_playlist=d64f756d-6d5e-4fae-b24f-ae280140ad36",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/4896edf6-e38f-4986-a20e-b511016cbfa0/transcript?format=WebVTT&t=1795990526",
-   "minutes": 77.4,
-   "words": 14913,
-   "wpm": 192.8,
-   "questions_per_100_sentences": 14.8,
-   "variety": 0.4752
   }
  ]
 }

@@ -1,233 +1,233 @@
 {
  "slug": "the-dan-patrick-show",
  "name": "The Dan Patrick Show",
- "updated": "2026-12-22",
- "built": "2026-12-22",
+ "updated": "2026-12-25",
+ "built": "2026-12-25",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/4818243e-950b-4fc4-8a22-ae320005bb09/podcast.rss",
  "website": "https://www.iheart.com/podcast/1119-the-dan-patrick-show-60330018/",
  "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/4818243e-950b-4fc4-8a22-ae320005bb09/image.jpg?t=1758907311&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-12-16",
- "latest_episode": "2026-12-21",
- "words_analyzed": 70182,
- "pace_wpm": 169.9,
- "minutes_median": 41.6,
- "questions_per_100_sentences": 9.7,
- "variety": 0.4713,
+ "first_episode": "2026-12-21",
+ "latest_episode": "2026-12-24",
+ "words_analyzed": 74442,
+ "pace_wpm": 176.2,
+ "minutes_median": 41.5,
+ "questions_per_100_sentences": 10.1,
+ "variety": 0.4693,
  "signature_phrases": [
   {
-   "phrase": "coming up",
-   "count": 44,
-   "episodes": 10,
-   "z": 12.31,
+   "phrase": "most valuable",
+   "count": 66,
+   "episodes": 7,
+   "z": 13.43,
    "moments": [
     {
-     "episode": "b8b32b67a393",
-     "at": 98,
-     "quote": "It's you. And I'll have that for you coming up"
+     "episode": "e50c87d3e7a2",
+     "at": 92,
+     "quote": "vote for most valuable and least valuable Danette."
     },
     {
-     "episode": "f28b109ba679",
-     "at": 100,
-     "quote": "I'll give that to you coming up in about 40,"
-    }
-   ]
-  },
-  {
-   "phrase": "college football",
-   "count": 53,
-   "episodes": 9,
-   "z": 11.76,
-   "moments": [
-    {
-     "episode": "b8b32b67a393",
-     "at": 288,
-     "quote": "After round one of the college football playoff, taking Georgia"
-    },
-    {
-     "episode": "f28b109ba679",
-     "at": 360,
-     "quote": "go with hour two? We'll talk some college football with"
-    }
-   ]
-  },
-  {
-   "phrase": "feels like",
-   "count": 46,
-   "episodes": 10,
-   "z": 11.12,
-   "moments": [
-    {
-     "episode": "b8b32b67a393",
-     "at": 67,
-     "quote": "So I walk in, and it feels like he's still here,"
-    },
-    {
-     "episode": "f28b109ba679",
-     "at": 514,
-     "quote": "It still feels like people have questions, but he's played"
+     "episode": "eb5ae6b05b86",
+     "at": 8,
+     "quote": "Least valuable, most valuable Danette."
     }
    ]
   },
   {
    "phrase": "super bowl",
-   "count": 29,
-   "episodes": 9,
-   "z": 10.49,
+   "count": 33,
+   "episodes": 7,
+   "z": 10.99,
    "moments": [
     {
-     "episode": "b8b32b67a393",
-     "at": 1805,
-     "quote": "Happy Monday, boys. Every day's a Super Bowl fritzy. Man,"
+     "episode": "82232fd2f09f",
+     "at": 2488,
+     "quote": "They hold the path to the Super Bowl."
     },
     {
-     "episode": "f28b109ba679",
-     "at": 1064,
-     "quote": "the Super Bowl. Next time bring better weed."
+     "episode": "e50c87d3e7a2",
+     "at": 1547,
+     "quote": "Super Bowl week, and I was serving as Eric Weeks'"
+    }
+   ]
+  },
+  {
+   "phrase": "coming up",
+   "count": 37,
+   "episodes": 10,
+   "z": 10.45,
+   "moments": [
+    {
+     "episode": "52eeaad5cb16",
+     "at": 1281,
+     "quote": "Well, coming up, we are going to talk about quarterback gifts."
+    },
+    {
+     "episode": "82232fd2f09f",
+     "at": 2531,
+     "quote": "So we'll do all that coming up. In for the"
+    }
+   ]
+  },
+  {
+   "phrase": "christmas eve",
+   "count": 27,
+   "episodes": 5,
+   "z": 10.06,
+   "moments": [
+    {
+     "episode": "52eeaad5cb16",
+     "at": 22,
+     "quote": "Christmas Eve. I'm Christmas Steve. Steve Covino and Rich Davis"
+    },
+    {
+     "episode": "82232fd2f09f",
+     "at": 14,
+     "quote": "Merry Christmas Eve. It's Merry Christmas Steve Kavino and Rich Davis."
+    }
+   ]
+  },
+  {
+   "phrase": "merry christmas",
+   "count": 45,
+   "episodes": 8,
+   "z": 10.03,
+   "moments": [
+    {
+     "episode": "52eeaad5cb16",
+     "at": 517,
+     "quote": "Merry Christmas."
+    },
+    {
+     "episode": "82232fd2f09f",
+     "at": 14,
+     "quote": "Merry Christmas Eve. It's Merry Christmas Steve Kavino and Rich Davis."
     }
    ]
   },
   {
    "phrase": "phone calls",
-   "count": 25,
+   "count": 24,
    "episodes": 10,
-   "z": 10.09,
+   "z": 9.62,
    "moments": [
     {
-     "episode": "b8b32b67a393",
-     "at": 187,
-     "quote": "Tyler is sitting by. He'll take your phone calls. Best"
+     "episode": "52eeaad5cb16",
+     "at": 1278,
+     "quote": "phone calls and some other stuff next."
     },
     {
-     "episode": "f28b109ba679",
-     "at": 894,
-     "quote": "They won the game. All righty. Phone calls. We'll get"
+     "episode": "82232fd2f09f",
+     "at": 1332,
+     "quote": "we got phone calls."
     }
    ]
   },
   {
-   "phrase": "texas tech",
-   "count": 40,
-   "episodes": 9,
-   "z": 9.94,
+   "phrase": "college football",
+   "count": 25,
+   "episodes": 5,
+   "z": 9.14,
    "moments": [
     {
-     "episode": "b8b32b67a393",
-     "at": 256,
-     "quote": "The old Texas Tech quarterback."
+     "episode": "e50c87d3e7a2",
+     "at": 211,
+     "quote": "Yeah. NFL and college football is very topical stuff going"
     },
     {
-     "episode": "f28b109ba679",
-     "at": 1234,
-     "quote": "Some college football. Texas Tech lost two games this season."
+     "episode": "0b870015474d",
+     "at": 122,
+     "quote": "some college football as the bowl games are rolling along."
     }
    ]
   },
   {
-   "phrase": "christmas party",
-   "count": 22,
-   "episodes": 7,
-   "z": 9.36,
+   "phrase": "want your",
+   "count": 21,
+   "episodes": 10,
+   "z": 8.94,
    "moments": [
     {
-     "episode": "b8b32b67a393",
-     "at": 4,
-     "quote": "Still coming out of the cobwebs of the Christmas party."
+     "episode": "52eeaad5cb16",
+     "at": 1327,
+     "quote": "We have a fantasy football podcast called I Want Your Flex."
     },
     {
-     "episode": "f28b109ba679",
-     "at": 7,
-     "quote": "Fired up after the Christmas party. Todd in the back row."
+     "episode": "82232fd2f09f",
+     "at": 1352,
+     "quote": "We have a fantasy football podcast called I Want Your Flex."
+    }
+   ]
+  },
+  {
+   "phrase": "old school",
+   "count": 21,
+   "episodes": 4,
+   "z": 8.9,
+   "moments": [
+    {
+     "episode": "52eeaad5cb16",
+     "at": 433,
+     "quote": "Yeah, he's an old school Italian."
+    },
+    {
+     "episode": "82232fd2f09f",
+     "at": 1455,
+     "quote": "Traeger is old school."
+    }
+   ]
+  },
+  {
+   "phrase": "kansas city",
+   "count": 26,
+   "episodes": 5,
+   "z": 8.63,
+   "moments": [
+    {
+     "episode": "29aacc63b548",
+     "at": 880,
+     "quote": "the parlay, I'll do Niners minus three in Kansas City."
+    },
+    {
+     "episode": "bc229cc76cfe",
+     "at": 23,
+     "quote": "us coming up next hour as Kansas City gets shocked"
     }
    ]
   },
   {
    "phrase": "take a break",
-   "count": 21,
-   "episodes": 10,
-   "z": 9.07,
+   "count": 19,
+   "episodes": 7,
+   "z": 8.43,
    "moments": [
     {
-     "episode": "b8b32b67a393",
-     "at": 2024,
-     "quote": "take a break. More phone calls coming up. Up next, though,"
+     "episode": "e50c87d3e7a2",
+     "at": 1077,
+     "quote": "How about we take a break? Just getting started here. Todd,"
     },
     {
-     "episode": "f28b109ba679",
-     "at": 1151,
-     "quote": "Okay, let me take a break. Let me take a break."
+     "episode": "eb5ae6b05b86",
+     "at": 975,
+     "quote": "Mike in Sarasota, then we'll take a break. Ross Tucker,"
     }
    ]
   },
   {
-   "phrase": "most valuable",
-   "count": 20,
-   "episodes": 8,
-   "z": 9.01,
-   "moments": [
-    {
-     "episode": "b8b32b67a393",
-     "at": 168,
-     "quote": "by the way, voting is open starting this morning. Most valuable,"
-    },
-    {
-     "episode": "f28b109ba679",
-     "at": 1217,
-     "quote": "You can vote. Most valuable, least valuable, Danette. Voting is"
-    }
-   ]
-  },
-  {
-   "phrase": "it feels",
-   "count": 34,
-   "episodes": 9,
-   "z": 8.92,
-   "moments": [
-    {
-     "episode": "b8b32b67a393",
-     "at": 67,
-     "quote": "So I walk in, and it feels like he's still here,"
-    },
-    {
-     "episode": "f28b109ba679",
-     "at": 581,
-     "quote": "It feels like they've kind of further cemented the MVP"
-    }
-   ]
-  },
-  {
-   "phrase": "he goes",
+   "phrase": "last night",
    "count": 30,
-   "episodes": 9,
-   "z": 8.66,
+   "episodes": 7,
+   "z": 7.79,
    "moments": [
     {
-     "episode": "b8b32b67a393",
-     "at": 60,
-     "quote": "He goes, Lil Wayne didn't know where to put the"
+     "episode": "52eeaad5cb16",
+     "at": 95,
+     "quote": "last night again, I'm here in Idaho. and my girlfriend"
     },
     {
-     "episode": "f28b109ba679",
-     "at": 29,
-     "quote": "who is he goes, Lil Wayne is his security. You know,"
-    }
-   ]
-  },
-  {
-   "phrase": "me today",
-   "count": 18,
-   "episodes": 9,
-   "z": 8.52,
-   "moments": [
-    {
-     "episode": "b8b32b67a393",
-     "at": 1297,
-     "quote": "Hi, Cody. What do you have for me today?"
-    },
-    {
-     "episode": "74eeda237bb3",
-     "at": 755,
-     "quote": "have for me today? Hey, how are you doing today?"
+     "episode": "82232fd2f09f",
+     "at": 131,
+     "quote": "I went last night."
     }
    ]
   }
@@ -238,76 +238,193 @@
  "topics": [
   {
    "topic": "Sports",
-   "per_10k": 165.4,
-   "vs_average": 6.65
+   "per_10k": 127.9,
+   "vs_average": 6.16
   },
   {
    "topic": "Movies, TV and entertainment",
-   "per_10k": 26.8,
-   "vs_average": 1.44
-  },
-  {
-   "topic": "Business and money",
-   "per_10k": 19.9,
-   "vs_average": 0.8
+   "per_10k": 29.7,
+   "vs_average": 1.55
   },
   {
    "topic": "Family and relationships",
-   "per_10k": 16.4,
-   "vs_average": 0.52
+   "per_10k": 27.7,
+   "vs_average": 0.84
+  },
+  {
+   "topic": "Business and money",
+   "per_10k": 12.2,
+   "vs_average": 0.49
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 15.0,
-   "vs_average": 0.93
-  },
-  {
-   "topic": "Music",
-   "per_10k": 13.8,
-   "vs_average": 1.36
-  },
-  {
-   "topic": "Food and drink",
-   "per_10k": 6.8,
-   "vs_average": 0.68
+   "per_10k": 8.7,
+   "vs_average": 0.63
   },
   {
    "topic": "Politics and government",
-   "per_10k": 6.0,
+   "per_10k": 5.4,
+   "vs_average": 0.44
+  },
+  {
+   "topic": "Music",
+   "per_10k": 4.6,
    "vs_average": 0.47
   },
   {
+   "topic": "Food and drink",
+   "per_10k": 3.4,
+   "vs_average": 0.32
+  },
+  {
    "topic": "History",
-   "per_10k": 3.6,
-   "vs_average": 0.46
+   "per_10k": 2.8,
+   "vs_average": 0.41
   },
   {
    "topic": "Health and medicine",
-   "per_10k": 3.1,
-   "vs_average": 0.34
+   "per_10k": 2.4,
+   "vs_average": 0.27
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 3.1,
-   "vs_average": 0.27
+   "per_10k": 2.4,
+   "vs_average": 0.22
   },
   {
    "topic": "Crime and justice",
-   "per_10k": 2.3,
-   "vs_average": 0.24
-  },
-  {
-   "topic": "Climate and environment",
-   "per_10k": 1.0,
-   "vs_average": 0.27
+   "per_10k": 1.6,
+   "vs_average": 0.17
   },
   {
    "topic": "Science",
-   "per_10k": 0.6,
-   "vs_average": 0.11
+   "per_10k": 1.2,
+   "vs_average": 0.25
+  },
+  {
+   "topic": "Climate and environment",
+   "per_10k": 0.7,
+   "vs_average": 0.2
   }
  ],
  "episodes": [
+  {
+   "id": "52eeaad5cb16",
+   "title": "Hour 1 - Covino & Rich in for DP, family holiday traditions",
+   "date": "2026-12-24",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-1-covino-rich-in-for-dp-family-holiday-traditions",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/3c37e5c8-0fa5-4b5f-af5b-b52a0117b14b/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/3c37e5c8-0fa5-4b5f-af5b-b52a0117b14b/transcript?format=WebVTT&t=1798133130",
+   "minutes": 42.9,
+   "words": 8281,
+   "wpm": 192.8,
+   "questions_per_100_sentences": 10.9,
+   "variety": 0.4717
+  },
+  {
+   "id": "82232fd2f09f",
+   "title": "Hour 2 - The Art of Quarterback Gift Giving",
+   "date": "2026-12-24",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-2-the-art-of-quarterback-gift-giving",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/a072fcf0-88f0-4600-8f44-b52a012afe9c/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a072fcf0-88f0-4600-8f44-b52a012afe9c/transcript?format=WebVTT&t=1798136061",
+   "minutes": 42.3,
+   "words": 8148,
+   "wpm": 192.6,
+   "questions_per_100_sentences": 12.4,
+   "variety": 0.455
+  },
+  {
+   "id": "29aacc63b548",
+   "title": "Hour 3 - Clint Eastwood and Aging Gracefully",
+   "date": "2026-12-24",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-3-clint-eastwood-and-aging-gracefully",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/b384e45a-787e-45eb-bf0e-b52a012ed372/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/b384e45a-787e-45eb-bf0e-b52a012ed372/transcript?format=WebVTT&t=1798136907",
+   "minutes": 42.7,
+   "words": 8425,
+   "wpm": 197.4,
+   "questions_per_100_sentences": 9.9,
+   "variety": 0.4617
+  },
+  {
+   "id": "e50c87d3e7a2",
+   "title": "Hour 1 – Basketball Hall of Fame Class, RIP Clint Eastwood",
+   "date": "2026-12-23",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-1-basketball-hall-of-fame-class-rip-clint-eastwood",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/8c1063c5-e4ed-43b1-80b8-b529011a7921/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/8c1063c5-e4ed-43b1-80b8-b529011a7921/transcript?format=WebVTT&t=1798045970",
+   "minutes": 41.4,
+   "words": 7335,
+   "wpm": 177.2,
+   "questions_per_100_sentences": 9.3,
+   "variety": 0.4674
+  },
+  {
+   "id": "eb5ae6b05b86",
+   "title": "Hour 2 – Jerry Jones Looking for a New Coach, Ross Tucker",
+   "date": "2026-12-23",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-2-jerry-jones-looking-for-a-new-coach-ross-tucker",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/ae93d40b-d37f-48d7-95ee-b529011b5f6e/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/ae93d40b-d37f-48d7-95ee-b529011b5f6e/transcript?format=WebVTT&t=1798046165",
+   "minutes": 41.3,
+   "words": 6838,
+   "wpm": 165.7,
+   "questions_per_100_sentences": 10.3,
+   "variety": 0.4759
+  },
+  {
+   "id": "0b870015474d",
+   "title": "Hour 3 – Greg McElroy, Danette Awards",
+   "date": "2026-12-23",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-3-greg-mcelroy-danette-awards",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/a6e67291-f9b7-4f39-b224-b529011be7dd/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a6e67291-f9b7-4f39-b224-b529011be7dd/transcript?format=WebVTT&t=1798046285",
+   "minutes": 40.1,
+   "words": 7037,
+   "wpm": 175.3,
+   "questions_per_100_sentences": 10.3,
+   "variety": 0.4856
+  },
+  {
+   "id": "bc229cc76cfe",
+   "title": "Hour 1 – Chiefs Give One Away, Mike McCarthy Isn’t Right",
+   "date": "2026-12-22",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-1-chiefs-give-one-away-mike-mccarthy-isn-t-right",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/47ce563a-f01f-40c1-97b0-b528011646c3/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/47ce563a-f01f-40c1-97b0-b528011646c3/transcript?format=WebVTT&t=1797958614",
+   "minutes": 41.5,
+   "words": 7368,
+   "wpm": 177.4,
+   "questions_per_100_sentences": 6.5,
+   "variety": 0.47
+  },
+  {
+   "id": "2927b7e5e4a9",
+   "title": "Hour 2 – Texas Isn’t Popular, Nick Wright",
+   "date": "2026-12-22",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-2-texas-isn-t-popular-nick-wright",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/9760b256-16f9-42f8-88fe-b52801175b90/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/9760b256-16f9-42f8-88fe-b52801175b90/transcript?format=WebVTT&t=1797958818",
+   "minutes": 41.6,
+   "words": 7066,
+   "wpm": 169.7,
+   "questions_per_100_sentences": 12.0,
+   "variety": 0.4554
+  },
+  {
+   "id": "530fd75382eb",
+   "title": "Hour 3 – Nike Drops Kevin Durant, Mike Vrabel Deserves More Credit",
+   "date": "2026-12-22",
+   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-3-nike-drops-kevin-durant-mike-vrabel-deserves-more-credit",
+   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/926d0e3c-0ede-4f4e-a5a5-b52801193c34/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/926d0e3c-0ede-4f4e-a5a5-b52801193c34/transcript?format=WebVTT&t=1797959236",
+   "minutes": 41.5,
+   "words": 6857,
+   "wpm": 165.4,
+   "questions_per_100_sentences": 8.3,
+   "variety": 0.4828
+  },
   {
    "id": "b8b32b67a393",
    "title": "Hour 1 – Christmas Party Recap, NFL Sunday Reaction",
@@ -320,123 +437,6 @@
    "wpm": 170.9,
    "questions_per_100_sentences": 5.9,
    "variety": 0.4686
-  },
-  {
-   "id": "f28b109ba679",
-   "title": "Hour 2 – Aaron Rodgers Said the Quiet Part Out Loud, Rick Neuheisel",
-   "date": "2026-12-21",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-2-aaron-rodgers-said-the-quiet-part-out-loud-rick-neuheisel",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/35ac72b6-406a-4e03-8ec0-b52701195c3a/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/35ac72b6-406a-4e03-8ec0-b52701195c3a/transcript?format=WebVTT&t=1797872867",
-   "minutes": 40.9,
-   "words": 6955,
-   "wpm": 169.9,
-   "questions_per_100_sentences": 8.3,
-   "variety": 0.4714
-  },
-  {
-   "id": "74eeda237bb3",
-   "title": "Hour 3 – Going to the Game, Steve Young",
-   "date": "2026-12-21",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-3-going-to-the-game-steve-young",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/1f3ac013-8de1-4279-afda-b527011b7a18/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/1f3ac013-8de1-4279-afda-b527011b7a18/transcript?format=WebVTT&t=1797873387",
-   "minutes": 41.4,
-   "words": 7200,
-   "wpm": 174.0,
-   "questions_per_100_sentences": 10.5,
-   "variety": 0.4572
-  },
-  {
-   "id": "4b95771c368e",
-   "title": "Hour 1 – Thomas Castellanos Can Play, Joe Thomas",
-   "date": "2026-12-18",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-1-thomas-castellanos-can-play-joe-thomas",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/a62b1887-02b1-4544-856d-b524011baed9/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/a62b1887-02b1-4544-856d-b524011baed9/transcript?format=WebVTT&t=1797614188",
-   "minutes": 42.2,
-   "words": 7697,
-   "wpm": 182.4,
-   "questions_per_100_sentences": 9.3,
-   "variety": 0.4712
-  },
-  {
-   "id": "9c87b5d431fa",
-   "title": "Hour 2 – Brock Purdy Keeps Proving It, Most Must Win Games",
-   "date": "2026-12-18",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-2-brock-purdy-keeps-proving-it-most-must-win-games",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/7b33fc97-28cc-4d23-b654-b524011daa29/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/7b33fc97-28cc-4d23-b654-b524011daa29/transcript?format=WebVTT&t=1797614843",
-   "minutes": 41.1,
-   "words": 6647,
-   "wpm": 161.6,
-   "questions_per_100_sentences": 9.0,
-   "variety": 0.4802
-  },
-  {
-   "id": "d391088ade1b",
-   "title": "Hour 3 – Are There Any Real NFL Fans in LA?, Football Player or Marvel Character?",
-   "date": "2026-12-18",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-3-are-there-any-real-nfl-fans-in-la-football-player-or-marvel-character",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/10db3a83-bbf5-4b1c-976b-b524011ebdc0/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/10db3a83-bbf5-4b1c-976b-b524011ebdc0/transcript?format=WebVTT&t=1797615229",
-   "minutes": 39.5,
-   "words": 6400,
-   "wpm": 162.1,
-   "questions_per_100_sentences": 12.5,
-   "variety": 0.4743
-  },
-  {
-   "id": "11df0f3d8f21",
-   "title": "Hour 1 – NBA Expansion, Protect College Sports Act",
-   "date": "2026-12-17",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-1-nba-expansion-protect-college-sports-act",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/0b2d1b97-a067-4cc2-95fd-b52301127725/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/0b2d1b97-a067-4cc2-95fd-b52301127725/transcript?format=WebVTT&t=1797525856",
-   "minutes": 42.2,
-   "words": 7172,
-   "wpm": 169.9,
-   "questions_per_100_sentences": 13.5,
-   "variety": 0.4695
-  },
-  {
-   "id": "1c25054722eb",
-   "title": "Hour 2 – Shots Fired, Charles Davis",
-   "date": "2026-12-17",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-2-shots-fired-charles-davis",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/82e438e8-def7-472f-a72c-b5230112fb80/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/82e438e8-def7-472f-a72c-b5230112fb80/transcript?format=WebVTT&t=1797525864",
-   "minutes": 41.7,
-   "words": 7256,
-   "wpm": 174.1,
-   "questions_per_100_sentences": 10.8,
-   "variety": 0.4619
-  },
-  {
-   "id": "6694a4ddd32f",
-   "title": "Hour 3 – Doug Gottlieb, Pat Forde",
-   "date": "2026-12-17",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-3-doug-gottlieb-pat-forde",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/91c39d2f-881a-42a4-b2b2-b523011b3875/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/91c39d2f-881a-42a4-b2b2-b523011b3875/transcript?format=WebVTT&t=1797527655",
-   "minutes": 42.0,
-   "words": 6830,
-   "wpm": 162.6,
-   "questions_per_100_sentences": 10.1,
-   "variety": 0.4849
-  },
-  {
-   "id": "02be711cf613",
-   "title": "Hour 1 – College Football Upheaval, Bucky Irving Speculation",
-   "date": "2026-12-16",
-   "link": "https://omny.fm/shows/the-dan-patrick-show/hour-1-college-football-upheaval-bucky-irving-speculation",
-   "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/2c906e2b-2518-466c-a457-ae320005bafb/8219440c-eaa5-4f9a-b3be-b522011ba989/audio.mp3?utm_source=Podcast&in_playlist=4818243e-950b-4fc4-8a22-ae320005bb09",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/8219440c-eaa5-4f9a-b3be-b522011ba989/transcript?format=WebVTT&t=1797441482",
-   "minutes": 41.8,
-   "words": 6938,
-   "wpm": 166.0,
-   "questions_per_100_sentences": 8.6,
-   "variety": 0.4821
   }
  ]
 }

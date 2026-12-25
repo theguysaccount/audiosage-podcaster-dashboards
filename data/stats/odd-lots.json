@@ -1,71 +1,89 @@
 {
  "slug": "odd-lots",
  "name": "Odd Lots",
- "updated": "2026-12-22",
- "built": "2026-12-22",
+ "updated": "2026-12-25",
+ "built": "2026-12-25",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/podcast.rss",
  "website": "https://bloomberg.com/podcasts/odd_lots",
  "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/image.jpg?t=1681322812&size=Large",
  "episodes_analyzed": 10,
- "first_episode": "2026-12-03",
- "latest_episode": "2026-12-21",
- "words_analyzed": 83408,
- "pace_wpm": 178.3,
- "minutes_median": 49.4,
- "questions_per_100_sentences": 11.3,
- "variety": 0.4625,
+ "first_episode": "2026-12-07",
+ "latest_episode": "2026-12-25",
+ "words_analyzed": 76751,
+ "pace_wpm": 175.7,
+ "minutes_median": 46.5,
+ "questions_per_100_sentences": 11.9,
+ "variety": 0.4647,
  "signature_phrases": [
   {
    "phrase": "et cetera",
-   "count": 56,
+   "count": 45,
    "episodes": 9,
-   "z": 14.46,
+   "z": 13.27,
    "moments": [
     {
-     "episode": "f19a20c17ba7",
-     "at": 461,
-     "quote": "et cetera. And then you say, okay, it's going to"
+     "episode": "33dc752c8191",
+     "at": 1157,
+     "quote": "license fees, et cetera. And, and what a cool thing"
     },
     {
-     "episode": "668711c69036",
-     "at": 29,
-     "quote": "dollar question for markets, for finance, Wall Street, et cetera,"
+     "episode": "1c8f5b5951b3",
+     "at": 526,
+     "quote": "et cetera. This is sort of a, you know, you're"
     }
    ]
   },
   {
    "phrase": "follow me",
-   "count": 21,
+   "count": 20,
    "episodes": 10,
-   "z": 8.82,
+   "z": 8.85,
    "moments": [
     {
-     "episode": "5c7a2f663794",
-     "at": 2220,
-     "quote": "I'm Tracy Allaway. You can follow me at Tracy Allaway."
+     "episode": "33dc752c8191",
+     "at": 3156,
+     "quote": "I'm Tracy Alloway. You can follow me at Tracy Alloway."
     },
     {
-     "episode": "f19a20c17ba7",
-     "at": 3267,
-     "quote": "I'm Tracy Allaway. You can follow me at Tracy Allaway."
+     "episode": "1c8f5b5951b3",
+     "at": 1663,
+     "quote": "Tracy Alloway. You can follow me at Tracy Alloway."
     }
    ]
   },
   {
    "phrase": "if you look",
-   "count": 25,
-   "episodes": 9,
+   "count": 24,
+   "episodes": 8,
    "z": 8.02,
    "moments": [
+    {
+     "episode": "33dc752c8191",
+     "at": 2798,
+     "quote": "And it shows where people are. If you look at"
+    },
     {
      "episode": "5c7a2f663794",
      "at": 751,
      "quote": "global economy. And if you look at those, the thing"
+    }
+   ]
+  },
+  {
+   "phrase": "you mentioned",
+   "count": 21,
+   "episodes": 8,
+   "z": 7.99,
+   "moments": [
+    {
+     "episode": "33dc752c8191",
+     "at": 109,
+     "quote": "So first of all, you mentioned burritos, and I can"
     },
     {
-     "episode": "f19a20c17ba7",
-     "at": 264,
-     "quote": "So I think I'd appreciate it if you look over"
+     "episode": "1c8f5b5951b3",
+     "at": 302,
+     "quote": "you mentioned, I mean, the driving force behind a lot"
     }
    ]
   },
@@ -73,25 +91,61 @@
    "phrase": "can follow",
    "count": 19,
    "episodes": 10,
-   "z": 7.32,
+   "z": 7.45,
    "moments": [
     {
-     "episode": "5c7a2f663794",
-     "at": 2220,
-     "quote": "I'm Tracy Allaway. You can follow me at Tracy Allaway."
+     "episode": "33dc752c8191",
+     "at": 3156,
+     "quote": "I'm Tracy Alloway. You can follow me at Tracy Alloway."
     },
     {
-     "episode": "f19a20c17ba7",
-     "at": 3267,
-     "quote": "I'm Tracy Allaway. You can follow me at Tracy Allaway."
+     "episode": "1c8f5b5951b3",
+     "at": 1663,
+     "quote": "Tracy Alloway. You can follow me at Tracy Alloway."
+    }
+   ]
+  },
+  {
+   "phrase": "talk to us",
+   "count": 15,
+   "episodes": 7,
+   "z": 7.27,
+   "moments": [
+    {
+     "episode": "33dc752c8191",
+     "at": 327,
+     "quote": "talk to us about this title."
+    },
+    {
+     "episode": "1c8f5b5951b3",
+     "at": 84,
+     "quote": "I think they do. Well, OK, talk to us."
+    }
+   ]
+  },
+  {
+   "phrase": "us about",
+   "count": 13,
+   "episodes": 7,
+   "z": 6.81,
+   "moments": [
+    {
+     "episode": "33dc752c8191",
+     "at": 305,
+     "quote": "Tell us about how you chose the title of your book."
+    },
+    {
+     "episode": "1c8f5b5951b3",
+     "at": 1072,
+     "quote": "us about like, who is the average or modal listener, viewer?"
     }
    ]
   },
   {
    "phrase": "we've seen",
-   "count": 21,
-   "episodes": 6,
-   "z": 7.13,
+   "count": 18,
+   "episodes": 5,
+   "z": 6.55,
    "moments": [
     {
      "episode": "5c7a2f663794",
@@ -106,28 +160,10 @@
    ]
   },
   {
-   "phrase": "long time",
-   "count": 36,
-   "episodes": 10,
-   "z": 6.72,
-   "moments": [
-    {
-     "episode": "5c7a2f663794",
-     "at": 367,
-     "quote": "it took me a long time."
-    },
-    {
-     "episode": "f19a20c17ba7",
-     "at": 873,
-     "quote": "we've been working together a long time, so our brains"
-    }
-   ]
-  },
-  {
    "phrase": "quite a lot",
    "count": 11,
    "episodes": 4,
-   "z": 6.41,
+   "z": 6.51,
    "moments": [
     {
      "episode": "5c7a2f663794",
@@ -143,55 +179,19 @@
   },
   {
    "phrase": "leave it there",
-   "count": 15,
-   "episodes": 8,
-   "z": 6.29,
+   "count": 14,
+   "episodes": 7,
+   "z": 6.27,
    "moments": [
+    {
+     "episode": "33dc752c8191",
+     "at": 3151,
+     "quote": "Shall we leave it there?"
+    },
     {
      "episode": "f19a20c17ba7",
      "at": 3263,
      "quote": "Shall we leave it there?"
-    },
-    {
-     "episode": "668711c69036",
-     "at": 2941,
-     "quote": "shall we leave it there?"
-    }
-   ]
-  },
-  {
-   "phrase": "much for coming",
-   "count": 12,
-   "episodes": 9,
-   "z": 6.28,
-   "moments": [
-    {
-     "episode": "5c7a2f663794",
-     "at": 2195,
-     "quote": "though it's long. Thank you so much for coming to"
-    },
-    {
-     "episode": "668711c69036",
-     "at": 2766,
-     "quote": "hand helps. So thank you so much for coming on."
-    }
-   ]
-  },
-  {
-   "phrase": "you mentioned",
-   "count": 16,
-   "episodes": 7,
-   "z": 6.16,
-   "moments": [
-    {
-     "episode": "f19a20c17ba7",
-     "at": 310,
-     "quote": "So, Jan, you mentioned inflation. And when we spoke this"
-    },
-    {
-     "episode": "668711c69036",
-     "at": 510,
-     "quote": "You mentioned the hyperscalers there. And one thing I'm really"
     }
    ]
   },
@@ -199,35 +199,35 @@
    "phrase": "hello and welcome",
    "count": 10,
    "episodes": 10,
-   "z": 6.1,
+   "z": 6.24,
    "moments": [
     {
-     "episode": "5c7a2f663794",
-     "at": 9,
-     "quote": "Hello and welcome to a special live episode of the"
+     "episode": "33dc752c8191",
+     "at": 18,
+     "quote": "Hello and welcome to another episode of the Oddlots Podcast."
     },
     {
-     "episode": "f19a20c17ba7",
-     "at": 18,
-     "quote": "Hello and welcome to another episode of the Odd Lots podcast."
+     "episode": "1c8f5b5951b3",
+     "at": 9,
+     "quote": "Music Hello and welcome to a very special live recording"
     }
    ]
   },
   {
-   "phrase": "thanks for joining",
-   "count": 11,
-   "episodes": 10,
-   "z": 6.08,
+   "phrase": "much for coming",
+   "count": 10,
+   "episodes": 8,
+   "z": 5.99,
    "moments": [
     {
-     "episode": "5c7a2f663794",
-     "at": 2270,
-     "quote": "Thanks for joining. Thank you."
+     "episode": "33dc752c8191",
+     "at": 211,
+     "quote": "so much for coming."
     },
     {
-     "episode": "f19a20c17ba7",
-     "at": 3320,
-     "quote": "Thanks for joining."
+     "episode": "5c7a2f663794",
+     "at": 2195,
+     "quote": "though it's long. Thank you so much for coming to"
     }
    ]
   }
@@ -238,76 +238,102 @@
  "topics": [
   {
    "topic": "Business and money",
-   "per_10k": 76.0,
-   "vs_average": 3.06
+   "per_10k": 90.0,
+   "vs_average": 3.59
   },
   {
    "topic": "Technology and AI",
-   "per_10k": 66.9,
-   "vs_average": 4.15
+   "per_10k": 51.2,
+   "vs_average": 3.71
   },
   {
    "topic": "Politics and government",
-   "per_10k": 33.9,
-   "vs_average": 2.68
-  },
-  {
-   "topic": "Sports",
-   "per_10k": 15.2,
-   "vs_average": 0.61
+   "per_10k": 34.3,
+   "vs_average": 2.83
   },
   {
    "topic": "History",
-   "per_10k": 14.5,
-   "vs_average": 1.87
-  },
-  {
-   "topic": "Science",
-   "per_10k": 8.8,
-   "vs_average": 1.72
-  },
-  {
-   "topic": "Family and relationships",
-   "per_10k": 7.8,
-   "vs_average": 0.25
-  },
-  {
-   "topic": "Movies, TV and entertainment",
-   "per_10k": 7.2,
-   "vs_average": 0.39
-  },
-  {
-   "topic": "Crime and justice",
-   "per_10k": 6.0,
-   "vs_average": 0.64
-  },
-  {
-   "topic": "Climate and environment",
-   "per_10k": 5.9,
-   "vs_average": 1.62
-  },
-  {
-   "topic": "Health and medicine",
-   "per_10k": 5.8,
-   "vs_average": 0.62
-  },
-  {
-   "topic": "Music",
-   "per_10k": 1.8,
-   "vs_average": 0.18
+   "per_10k": 15.6,
+   "vs_average": 2.26
   },
   {
    "topic": "Food and drink",
-   "per_10k": 1.2,
-   "vs_average": 0.12
+   "per_10k": 11.1,
+   "vs_average": 1.06
+  },
+  {
+   "topic": "Sports",
+   "per_10k": 8.5,
+   "vs_average": 0.41
+  },
+  {
+   "topic": "Science",
+   "per_10k": 7.4,
+   "vs_average": 1.54
+  },
+  {
+   "topic": "Movies, TV and entertainment",
+   "per_10k": 6.8,
+   "vs_average": 0.35
+  },
+  {
+   "topic": "Crime and justice",
+   "per_10k": 6.5,
+   "vs_average": 0.7
+  },
+  {
+   "topic": "Family and relationships",
+   "per_10k": 5.5,
+   "vs_average": 0.17
+  },
+  {
+   "topic": "Climate and environment",
+   "per_10k": 3.4,
+   "vs_average": 0.99
+  },
+  {
+   "topic": "Health and medicine",
+   "per_10k": 2.6,
+   "vs_average": 0.29
+  },
+  {
+   "topic": "Music",
+   "per_10k": 1.6,
+   "vs_average": 0.16
   },
   {
    "topic": "Religion and spirituality",
-   "per_10k": 1.0,
-   "vs_average": 0.08
+   "per_10k": 0.5,
+   "vs_average": 0.05
   }
  ],
  "episodes": [
+  {
+   "id": "33dc752c8191",
+   "title": "Danny Meyer on What It Takes to Scale a Restaurant",
+   "date": "2026-12-25",
+   "link": "https://omny.fm/shows/odd-lots/danny-meyer-on-what-it-takes-to-scale-a-restaurant",
+   "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/5c702634-45d9-4e62-8f47-b52a014fe2e4/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/5c702634-45d9-4e62-8f47-b52a014fe2e4/transcript?format=WebVTT&t=1798144077",
+   "minutes": 53.8,
+   "words": 9163,
+   "wpm": 170.2,
+   "questions_per_100_sentences": 11.9,
+   "variety": 0.4554
+  },
+  {
+   "id": "1c8f5b5951b3",
+   "title": "How Pablo Torre Transformed Sports Media",
+   "date": "2026-12-24",
+   "link": "https://omny.fm/shows/odd-lots/how-pablo-torre-transformed-sports-media",
+   "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/24bffb37-1230-4bf7-b34b-b529013285e3/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/24bffb37-1230-4bf7-b34b-b529013285e3/transcript?format=WebVTT&t=1798051196",
+   "minutes": 28.8,
+   "words": 4769,
+   "wpm": 165.7,
+   "questions_per_100_sentences": 12.0,
+   "variety": 0.4851
+  },
   {
    "id": "5c7a2f663794",
    "title": "Adam Tooze on the 20th Anniversary of Wages of Destruction",
@@ -411,32 +437,6 @@
    "wpm": 171.5,
    "questions_per_100_sentences": 14.4,
    "variety": 0.4387
-  },
-  {
-   "id": "16a6729e6e40",
-   "title": "Bing Gordon on the Gamification of Everything (Correct)",
-   "date": "2026-12-04",
-   "link": "https://omny.fm/shows/odd-lots/bing-gordon-on-the-gamification-of-everything",
-   "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/fab5200e-5b47-4f34-913a-b51500f073b7/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/fab5200e-5b47-4f34-913a-b51500f073b7/transcript?format=WebVTT&t=1796932323",
-   "minutes": 51.3,
-   "words": 9161,
-   "wpm": 178.7,
-   "questions_per_100_sentences": 11.1,
-   "variety": 0.4609
-  },
-  {
-   "id": "3d0588bba7cc",
-   "title": "Ezra Klein on Bottlenecks and the AI Boom",
-   "date": "2026-12-03",
-   "link": "https://omny.fm/shows/odd-lots/ezra-klein-on-bottlenecks-and-the-ai-boom",
-   "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/4a732a07-ba06-4c09-b29b-b514016c98f3/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
-   "transcript": "https://api.omny.fm/orgs/e73c998e-6e60-432f-8610-ae210140c5b1/clips/4a732a07-ba06-4c09-b29b-b514016c98f3/transcript?format=WebVTT&t=1796249635",
-   "minutes": 61.9,
-   "words": 11428,
-   "wpm": 184.5,
-   "questions_per_100_sentences": 6.4,
-   "variety": 0.4531
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
  "slug": "the-breakfast-club",
  "name": "The Breakfast Club",
- "updated": "2026-12-22",
- "built": "2026-12-22",
+ "updated": "2026-12-25",
+ "built": "2026-12-25",
  "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/0660e13d-8aa3-45f5-90ef-ae33005f6621/podcast.rss",
  "website": "https://www.iheart.com/podcast/the-breakfast-club-24992238/",
  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/a6620428-68fa-4b5d-a5af-ae33005f660f/image.jpg?t=1749760462&size=Large",
@@ -19,7 +19,7 @@
    "phrase": "good morning",
    "count": 306,
    "episodes": 10,
-   "z": 22.11,
+   "z": 22.83,
    "moments": [
     {
      "episode": "95827f43994a",
@@ -37,7 +37,7 @@
    "phrase": "i'm saying",
    "count": 150,
    "episodes": 10,
-   "z": 16.33,
+   "z": 16.49,
    "moments": [
     {
      "episode": "95827f43994a",
@@ -55,7 +55,7 @@
    "phrase": "shout out",
    "count": 89,
    "episodes": 10,
-   "z": 13.34,
+   "z": 13.38,
    "moments": [
     {
      "episode": "95827f43994a",
@@ -73,7 +73,7 @@
    "phrase": "year old",
    "count": 118,
    "episodes": 9,
-   "z": 12.32,
+   "z": 11.72,
    "moments": [
     {
      "episode": "95827f43994a",
@@ -91,7 +91,7 @@
    "phrase": "santa claus",
    "count": 65,
    "episodes": 7,
-   "z": 11.42,
+   "z": 11.43,
    "moments": [
     {
      "episode": "95827f43994a",
@@ -109,7 +109,7 @@
    "phrase": "breakfast club",
    "count": 280,
    "episodes": 10,
-   "z": 10.54,
+   "z": 10.55,
    "moments": [
     {
      "episode": "95827f43994a",
@@ -124,28 +124,10 @@
    ]
   },
   {
-   "phrase": "we come",
-   "count": 49,
-   "episodes": 10,
-   "z": 9.88,
-   "moments": [
-    {
-     "episode": "95827f43994a",
-     "at": 2085,
-     "quote": "When we come back, Lil Rel will be joining us."
-    },
-    {
-     "episode": "fff697df4435",
-     "at": 1569,
-     "quote": "All right. When we come back, we got front page news."
-    }
-   ]
-  },
-  {
    "phrase": "joining us",
    "count": 52,
    "episodes": 10,
-   "z": 9.85,
+   "z": 9.87,
    "moments": [
     {
      "episode": "95827f43994a",
@@ -160,38 +142,20 @@
    ]
   },
   {
-   "phrase": "want to hear",
-   "count": 45,
+   "phrase": "we come",
+   "count": 49,
    "episodes": 10,
-   "z": 9.05,
+   "z": 9.82,
    "moments": [
     {
      "episode": "95827f43994a",
-     "at": 603,
-     "quote": "Pool we want to hear from you on the breakfast"
+     "at": 2085,
+     "quote": "When we come back, Lil Rel will be joining us."
     },
     {
      "episode": "fff697df4435",
-     "at": 577,
-     "quote": "We want to hear from you on The Breakfast Club. Hello,"
-    }
-   ]
-  },
-  {
-   "phrase": "last night",
-   "count": 55,
-   "episodes": 9,
-   "z": 9.02,
-   "moments": [
-    {
-     "episode": "95827f43994a",
-     "at": 256,
-     "quote": "Now, last night at Thursday Night Football, the 49ers beat"
-    },
-    {
-     "episode": "fff697df4435",
-     "at": 316,
-     "quote": "of New Mexico reacting to the news last night as"
+     "at": 1569,
+     "quote": "All right. When we come back, we got front page news."
     }
    ]
   },
@@ -199,7 +163,7 @@
    "phrase": "hip hop",
    "count": 44,
    "episodes": 7,
-   "z": 9.0,
+   "z": 9.13,
    "moments": [
     {
      "episode": "95827f43994a",
@@ -214,10 +178,46 @@
    ]
   },
   {
+   "phrase": "come back",
+   "count": 70,
+   "episodes": 10,
+   "z": 9.1,
+   "moments": [
+    {
+     "episode": "95827f43994a",
+     "at": 2085,
+     "quote": "When we come back, Lil Rel will be joining us."
+    },
+    {
+     "episode": "fff697df4435",
+     "at": 1569,
+     "quote": "All right. When we come back, we got front page news."
+    }
+   ]
+  },
+  {
+   "phrase": "want to hear",
+   "count": 45,
+   "episodes": 10,
+   "z": 8.97,
+   "moments": [
+    {
+     "episode": "95827f43994a",
+     "at": 603,
+     "quote": "Pool we want to hear from you on the breakfast"
+    },
+    {
+     "episode": "fff697df4435",
+     "at": 577,
+     "quote": "We want to hear from you on The Breakfast Club. Hello,"
+    }
+   ]
+  },
+  {
    "phrase": "let's take",
    "count": 40,
    "episodes": 10,
-   "z": 8.9,
+   "z": 8.89,
    "moments": [
     {
      "episode": "95827f43994a",
@@ -239,17 +239,17 @@
   {
    "topic": "Family and relationships",
    "per_10k": 50.4,
-   "vs_average": 1.61
+   "vs_average": 1.53
   },
   {
    "topic": "Movies, TV and entertainment",
    "per_10k": 27.7,
-   "vs_average": 1.49
+   "vs_average": 1.45
   },
   {
    "topic": "Politics and government",
    "per_10k": 22.1,
-   "vs_average": 1.74
+   "vs_average": 1.83
   },
   {
    "topic": "Business and money",
@@ -259,12 +259,12 @@
   {
    "topic": "Religion and spirituality",
    "per_10k": 19.6,
-   "vs_average": 1.68
+   "vs_average": 1.76
   },
   {
    "topic": "Music",
    "per_10k": 15.2,
-   "vs_average": 1.51
+   "vs_average": 1.58
   },
   {
    "topic": "Crime and justice",
@@ -274,37 +274,37 @@
   {
    "topic": "Sports",
    "per_10k": 12.8,
-   "vs_average": 0.51
+   "vs_average": 0.61
   },
   {
    "topic": "Food and drink",
    "per_10k": 7.8,
-   "vs_average": 0.78
+   "vs_average": 0.75
   },
   {
    "topic": "Health and medicine",
    "per_10k": 7.2,
-   "vs_average": 0.78
+   "vs_average": 0.79
   },
   {
    "topic": "Technology and AI",
    "per_10k": 6.6,
-   "vs_average": 0.41
+   "vs_average": 0.48
   },
   {
    "topic": "History",
    "per_10k": 2.8,
-   "vs_average": 0.36
+   "vs_average": 0.4
   },
   {
    "topic": "Science",
    "per_10k": 1.6,
-   "vs_average": 0.31
+   "vs_average": 0.32
   },
   {
    "topic": "Climate and environment",
    "per_10k": 1.5,
-   "vs_average": 0.42
+   "vs_average": 0.44
   }
  ],
  "episodes": [
